@@ -222,6 +222,21 @@
             <BuildableReference BuildableIdentifier="primary" BlueprintIdentifier="84752E8A26ED0FFE009FD801" BuildableName="OmniBLETests.xctest" BlueprintName="OmniBLETests" ReferencedContainer="container:OmniBLE/OmniBLE.xcodeproj">
             </BuildableReference>
          </TestableReference>
+         <TestableReference skipped="NO">
+            <BuildableReference BuildableIdentifier="primary" BlueprintIdentifier="84752E8A26ED0FFE009FD801" BuildableName="ApexKitBLETests.xctest" BlueprintName="ApexKitBLETests" ReferencedContainer="container:ApexKitBLE/ApexKitBLE.xcodeproj" />
+         </TestableReference>
+         <TestableReference skipped="NO">
+            <BuildableReference BuildableIdentifier="primary" BlueprintIdentifier="84752E8A26ED0FFE009FD801" BuildableName="EmbectaKitBLETests.xctest" BlueprintName="EmbectaKitBLETests" ReferencedContainer="container:EmbectaKitBLE/EmbectaKitBLE.xcodeproj" />
+         </TestableReference>
+         <TestableReference skipped="NO">
+            <BuildableReference BuildableIdentifier="primary" BlueprintIdentifier="A91BAC2322BC691A00ABF1BB" BuildableName="WTScoutServiceKitTests.xctest" BlueprintName="WTScoutServiceKitTests" ReferencedContainer="container:WTScoutService/WTScoutService.xcodeproj" />
+         </TestableReference>
+         <TestableReference skipped="NO">
+            <BuildableReference BuildableIdentifier="primary" BlueprintIdentifier="84762E9F26ED0FFE009FD801" BuildableName="DanaKitTests.xctest" BlueprintName="DanaKitTests" ReferencedContainer="container:DanaKit/DanaKit.xcodeproj" />
+         </TestableReference>
+         <TestableReference skipped="NO">
+            <BuildableReference BuildableIdentifier="primary" BlueprintIdentifier="C12ED9C929C7DBA900435701" BuildableName="OmniKitTests.xctest" BlueprintName="OmniKitTests" ReferencedContainer="container:OmniKit/OmniKit.xcodeproj" />
+         </TestableReference>
       </Testables>
    </TestAction>
    <LaunchAction buildConfiguration="Debug" selectedDebuggerIdentifier="Xcode.DebuggerFoundation.Debugger.LLDB" selectedLauncherIdentifier="Xcode.DebuggerFoundation.Launcher.LLDB" launchStyle="0" useCustomWorkingDirectory="NO" ignoresPersistentStateOnLaunch="NO" debugDocumentVersioning="YES" debugServiceExtension="internal" allowLocationSimulation="YES">
