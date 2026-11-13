@@ -1,0 +1,138 @@
+diff --git a/LoopOnboarding.xcodeproj/project.pbxproj b/LoopOnboarding.xcodeproj/project.pbxproj
+index 9007cfd..650b699 100644
+--- a/LoopOnboarding.xcodeproj/project.pbxproj
++++ b/LoopOnboarding.xcodeproj/project.pbxproj
+@@ -7,6 +7,9 @@
+ 	objects = {
+ 
+ /* Begin PBXBuildFile section */
++		1322B2122C522C7E002DAA37 /* NightscoutServiceKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 1322B2112C522C7E002DAA37 /* NightscoutServiceKit.framework */; };
++		1322B2132C522C8D002DAA37 /* NightscoutServiceKit.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 1322B2112C522C7E002DAA37 /* NightscoutServiceKit.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
++		1322B2142C522C9E002DAA37 /* NightscoutServiceKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 1322B2112C522C7E002DAA37 /* NightscoutServiceKit.framework */; };
+ 		4B67E2D1289B4EDB002D92AF /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = 4B67E2CF289B4EDB002D92AF /* Localizable.strings */; };
+ 		A936A8C925BC99240085119C /* LoopOnboardingKit.h in Headers */ = {isa = PBXBuildFile; fileRef = A936A8BB25BC99240085119C /* LoopOnboardingKit.h */; settings = {ATTRIBUTES = (Public, ); }; };
+ 		A936A8E725BC99330085119C /* LoopOnboardingKitUI.h in Headers */ = {isa = PBXBuildFile; fileRef = A936A8D925BC99320085119C /* LoopOnboardingKitUI.h */; settings = {ATTRIBUTES = (Public, ); }; };
+@@ -35,9 +38,6 @@
+ 		C1463F7C2868B54200CFD57F /* LoopOnboardingKit.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = A936A8B925BC99240085119C /* LoopOnboardingKit.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+ 		C14A7E78295E563D00CD87B4 /* LoopSupportKitUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = C14A7E77295E563D00CD87B4 /* LoopSupportKitUI.framework */; };
+ 		C16121EB27C457C400BCDE2A /* ImportSettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C16121EA27C457C400BCDE2A /* ImportSettingsView.swift */; };
+-		C1C1349A27DD37C80097B5AD /* NightscoutServiceKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = C1C1349927DD37C80097B5AD /* NightscoutServiceKit.framework */; };
+-		C1C134A327DD38310097B5AD /* NightscoutServiceKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = C1C134A227DD38310097B5AD /* NightscoutServiceKit.framework */; };
+-		C1C134A427DD38310097B5AD /* NightscoutServiceKit.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = C1C134A227DD38310097B5AD /* NightscoutServiceKit.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+ 		C1D0B62E2986C8730098D215 /* TimeZone.swift in Sources */ = {isa = PBXBuildFile; fileRef = C1D0B62D2986C8730098D215 /* TimeZone.swift */; };
+ 		C1D936DB27D166BF00926313 /* HKUnit.swift in Sources */ = {isa = PBXBuildFile; fileRef = C1D936DA27D166BF00926313 /* HKUnit.swift */; };
+ 		C1D936DC27D166BF00926313 /* HKUnit.swift in Sources */ = {isa = PBXBuildFile; fileRef = C1D936DA27D166BF00926313 /* HKUnit.swift */; };
+@@ -90,8 +90,8 @@
+ 			dstPath = "";
+ 			dstSubfolderSpec = 10;
+ 			files = (
++				1322B2132C522C8D002DAA37 /* NightscoutServiceKit.framework in Embed Frameworks */,
+ 				C1463F782868B51700CFD57F /* LoopOnboardingKitUI.framework in Embed Frameworks */,
+-				C1C134A427DD38310097B5AD /* NightscoutServiceKit.framework in Embed Frameworks */,
+ 				C1463F7C2868B54200CFD57F /* LoopOnboardingKit.framework in Embed Frameworks */,
+ 			);
+ 			name = "Embed Frameworks";
+@@ -100,6 +100,8 @@
+ /* End PBXCopyFilesBuildPhase section */
+ 
+ /* Begin PBXFileReference section */
++		1322B2112C522C7E002DAA37 /* NightscoutServiceKit.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; path = NightscoutServiceKit.framework; sourceTree = BUILT_PRODUCTS_DIR; };
++		13B65A8B2C3D13AD00A27921 /* zh-Hans */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "zh-Hans"; path = "zh-Hans.lproj/Localizable.strings"; sourceTree = "<group>"; };
+ 		4B67E2D0289B4EDB002D92AF /* de */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = de; path = de.lproj/Localizable.strings; sourceTree = "<group>"; };
+ 		A936A8B925BC99240085119C /* LoopOnboardingKit.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = LoopOnboardingKit.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+ 		A936A8BB25BC99240085119C /* LoopOnboardingKit.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = LoopOnboardingKit.h; sourceTree = "<group>"; };
+@@ -142,8 +144,6 @@
+ 		C1B0CFDC29C786BF0045B04D /* ja */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ja; path = ja.lproj/Localizable.strings; sourceTree = "<group>"; };
+ 		C1B267A02995824000BCB7C1 /* tr */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = tr; path = tr.lproj/Localizable.strings; sourceTree = "<group>"; };
+ 		C1BCB5BD298309C4001C50FF /* it */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = it; path = it.lproj/Localizable.strings; sourceTree = "<group>"; };
+-		C1C1349927DD37C80097B5AD /* NightscoutServiceKit.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; path = NightscoutServiceKit.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+-		C1C134A227DD38310097B5AD /* NightscoutServiceKit.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; path = NightscoutServiceKit.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+ 		C1D0B62D2986C8730098D215 /* TimeZone.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimeZone.swift; sourceTree = "<group>"; };
+ 		C1D936DA27D166BF00926313 /* HKUnit.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HKUnit.swift; sourceTree = "<group>"; };
+ 		C1D936DE27D264D600926313 /* AppleHealthAuthView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppleHealthAuthView.swift; sourceTree = "<group>"; };
+@@ -172,7 +172,7 @@
+ 				A9B3CDDB25BCB4D3002D9E92 /* LoopKit.framework in Frameworks */,
+ 				A9B3CDDD25BCB4D3002D9E92 /* LoopKitUI.framework in Frameworks */,
+ 				A9CE802725BCAF9800C04F9B /* LoopOnboardingKit.framework in Frameworks */,
+-				C1C1349A27DD37C80097B5AD /* NightscoutServiceKit.framework in Frameworks */,
++				1322B2142C522C9E002DAA37 /* NightscoutServiceKit.framework in Frameworks */,
+ 			);
+ 			runOnlyForDeploymentPostprocessing = 0;
+ 		};
+@@ -181,7 +181,7 @@
+ 			buildActionMask = 2147483647;
+ 			files = (
+ 				C1463F772868B51700CFD57F /* LoopOnboardingKitUI.framework in Frameworks */,
+-				C1C134A327DD38310097B5AD /* NightscoutServiceKit.framework in Frameworks */,
++				1322B2122C522C7E002DAA37 /* NightscoutServiceKit.framework in Frameworks */,
+ 				C1463F7B2868B54200CFD57F /* LoopOnboardingKit.framework in Frameworks */,
+ 			);
+ 			runOnlyForDeploymentPostprocessing = 0;
+@@ -296,8 +296,7 @@
+ 			isa = PBXGroup;
+ 			children = (
+ 				C14A7E77295E563D00CD87B4 /* LoopSupportKitUI.framework */,
+-				C1C134A227DD38310097B5AD /* NightscoutServiceKit.framework */,
+-				C1C1349927DD37C80097B5AD /* NightscoutServiceKit.framework */,
++				1322B2112C522C7E002DAA37 /* NightscoutServiceKit.framework */,
+ 				A9B3CDF725BCB6E6002D9E92 /* LoopKit.framework */,
+ 				A9B3CDF925BCB6E6002D9E92 /* LoopKitUI.framework */,
+ 				A9B3CDF425BCB65D002D9E92 /* LoopKit.framework */,
+@@ -586,6 +585,7 @@
+ 				C1FDCC0C29C786F90056E652 /* sk */,
+ 				C1E5A6E029C7870100703C90 /* sv */,
+ 				C192C60629C78711001EFEA6 /* vi */,
++				13B65A8B2C3D13AD00A27921 /* zh-Hans */,
+ 			);
+ 			name = Localizable.strings;
+ 			sourceTree = "<group>";
+diff --git a/LoopOnboardingKitUI/zh-Hans.lproj/Localizable.strings b/LoopOnboardingKitUI/zh-Hans.lproj/Localizable.strings
+new file mode 100644
+index 0000000..4e9cb9c
+--- /dev/null
++++ b/LoopOnboardingKitUI/zh-Hans.lproj/Localizable.strings
+@@ -0,0 +1,44 @@
++/* Title on AppleHealthAuthView */
++"Apple Health" = "Apple Health";
++
++/* Onboarding, Apple Health Permissions intro paragraph */
++"Apple Health can be used to store blood glucose, insulin and carbohydrate data from Loop.\n\nIf you give Loop permission, Loop can also read glucose and insulin data from glucometers and insulin pens that support Apple Health" = "Apple Health 可以用于存储来自 Loop 的血糖、胰岛素和碳水化合物数据。\n\n如果您授予 Loop 权限，Loop 还可以读取支持 Apple Health 的血糖仪和胰岛素笔的数据";
++
++/* Descriptive text on WelcomeView */
++"Before using Loop you need to configure a few settings. These settings should be entered with precision and care; they are a critical part of how Loop determines the right amount of insulin to deliver.\n\nIf you are new to Loop, work with your diabetes support team to determine the settings that work best for you." = "在使用 Loop 之前，您需要配置一些设置。请仔细准确地输入这些设置；它们是 Loop 确定输送正确胰岛素量的关键部分。\n\n如果您是 Loop 的新用户，请与您的糖尿病支持团队合作，确定最适合您的设置。";
++
++/* Button title for skipping setting import from nightscout */
++"Do Not Import Settings" = "不要导入设置";
++
++/* Button title for choosing to import settings from nightscout */
++"Import Saved Settings" = "导入已保存的设置";
++
++/* Button title for starting setup */
++"Let's Go!" = "开始吧！";
++
++/* Descriptive text on OnboardingChooserView */
++"Loop can work with Nightscout to provide remote caregivers a way to see what Loop is doing. Nightscout use is completely optional with Loop, and you can always set it up later." = "Loop 可以与 Nightscout 一起工作，为远程护理人员提供查看 Loop 操作的方式。使用 Nightscout 是完全可选的，您可以随时设置。";
++
++/* Title on OnboardingChooserView */
++"Nightscout" = "Nightscout";
++
++/* Therapy settings save button title */
++"Save Settings" = "保存设置";
++
++/* Title on ImportSettingsView */
++"Settings Found" = "找到设置";
++
++/* Button title for choosing onboarding without nightscout */
++"Setup Loop without Nightscout" = "设置 Loop（不使用 Nightscout）";
++
++/* Button title for starting apple health permissions request */
++"Share With Apple Health" = "与 Apple Health 共享";
++
++/* Button title for choosing onboarding with nightscout */
++"Use Nightscout with Loop" = "使用 Nightscout 与 Loop 结合";
++
++/* Format string for main guidance text on ImportSettingsView (1: age of settings) */
++"We've detected Loop settings stored in your Nightscout! They were last updated %1$@. Would you like to import them?\n\nAfter importing, you will still need to review the imported settings in the following screens and verify that they are correct." = "我们检测到存储在您的 Nightscout 中的 Loop 设置！它们最后一次更新是在 %1$@。您想要导入它们吗？\n\n导入后，您仍需在接下来的屏幕中审核导入的设置并确认它们是正确的。";
++
++/* Title on WelcomeView */
++"Welcome to Loop" = "欢迎使用 Loop";

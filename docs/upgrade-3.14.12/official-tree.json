@@ -1,0 +1,822 @@
+{
+  "sha": "913a8254202369d6c54e48f24801d79a7ecfc0dc",
+  "url": "https://api.github.com/repos/LoopKit/LoopWorkspace/git/trees/913a8254202369d6c54e48f24801d79a7ecfc0dc",
+  "tree": [
+    {
+      "path": ".circleci",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "e42a613c1eb63c7647eb61042b1dd3a0f1805904",
+      "url": "https://api.github.com/repos/LoopKit/LoopWorkspace/git/trees/e42a613c1eb63c7647eb61042b1dd3a0f1805904"
+    },
+    {
+      "path": ".circleci/config.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "832673dc8eb0c2fe0f77a748ff4e9ae51170cbc9",
+      "size": 1261,
+      "url": "https://api.github.com/repos/LoopKit/LoopWorkspace/git/blobs/832673dc8eb0c2fe0f77a748ff4e9ae51170cbc9"
+    },
+    {
+      "path": ".github",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "17563045d099fb8ea58ffd870bbfaa1d1e36e239",
+      "url": "https://api.github.com/repos/LoopKit/LoopWorkspace/git/trees/17563045d099fb8ea58ffd870bbfaa1d1e36e239"
+    },
+    {
+      "path": ".github/workflows",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "315008bacb89beff5df1f78b888db4973af9f467",
+      "url": "https://api.github.com/repos/LoopKit/LoopWorkspace/git/trees/315008bacb89beff5df1f78b888db4973af9f467"
+    },
+    {
+      "path": ".github/workflows/add_identifiers.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2bc22dbfb71321ac62f72de36e42d7f4c436d619",
+      "size": 1673,
+      "url": "https://api.github.com/repos/LoopKit/LoopWorkspace/git/blobs/2bc22dbfb71321ac62f72de36e42d7f4c436d619"
+    },
+    {
+      "path": ".github/workflows/build_loop.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f0fcabcdd27678f0c4caf396b106d45806d95a80",
+      "size": 13584,
+      "url": "https://api.github.com/repos/LoopKit/LoopWorkspace/git/blobs/f0fcabcdd27678f0c4caf396b106d45806d95a80"
+    },
+    {
+      "path": ".github/workflows/build_loop_auto.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d7afdf27654d98047cc563bb65a791ddae9f1090",
+      "size": 12289,
+      "url": "https://api.github.com/repos/LoopKit/LoopWorkspace/git/blobs/d7afdf27654d98047cc563bb65a791ddae9f1090"
+    },
+    {
+      "path": ".github/workflows/create_certs.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "69c2f10a297ca820be039d51867dcbee624f4aeb",
+      "size": 6557,
+      "url": "https://api.github.com/repos/LoopKit/LoopWorkspace/git/blobs/69c2f10a297ca820be039d51867dcbee624f4aeb"
+    },
+    {
+      "path": ".github/workflows/validate_secrets.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1718bcd7f8aa5313d6e6e89d613b2cf44564b87b",
+      "size": 10929,
+      "url": "https://api.github.com/repos/LoopKit/LoopWorkspace/git/blobs/1718bcd7f8aa5313d6e6e89d613b2cf44564b87b"
+    },
+    {
+      "path": ".gitignore",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "02b598dfb46f688f733fcc00d4e3a9b1d74b6e9d",
+      "size": 355,
+      "url": "https://api.github.com/repos/LoopKit/LoopWorkspace/git/blobs/02b598dfb46f688f733fcc00d4e3a9b1d74b6e9d"
+    },
+    {
+      "path": ".gitmodules",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f3472ea060e86d9c5db232d2d4d169a82648635f",
+      "size": 2106,
+      "url": "https://api.github.com/repos/LoopKit/LoopWorkspace/git/blobs/f3472ea060e86d9c5db232d2d4d169a82648635f"
+    },
+    {
+      "path": "AmplitudeService",
+      "mode": "160000",
+      "type": "commit",
+      "sha": "f786858870fde95ea558f766e94be790ef4c903b"
+    },
+    {
+      "path": "CGMBLEKit",
+      "mode": "160000",
+      "type": "commit",
+      "sha": "776543fca902ad74e3a068a3ec402d62d716a322"
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ed1796ba7fe33d02478fb3e3043062c445b71244",
+      "size": 7360,
+      "url": "https://api.github.com/repos/LoopKit/LoopWorkspace/git/blobs/ed1796ba7fe33d02478fb3e3043062c445b71244"
+    },
+    {
+      "path": "EversenseKit",
+      "mode": "160000",
+      "type": "commit",
+      "sha": "9a3f3ec6f5f707071d52d52ec1db975f0c2a390d"
+    },
+    {
+      "path": "G7SensorKit",
+      "mode": "160000",
+      "type": "commit",
+      "sha": "dccdcfeea988c2b542cebb3bca91418f5d5a63da"
+    },
+    {
+      "path": "Gemfile",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "599db6eabf7e12608f4a697aac4497813b0d1cd2",
+      "size": 56,
+      "url": "https://api.github.com/repos/LoopKit/LoopWorkspace/git/blobs/599db6eabf7e12608f4a697aac4497813b0d1cd2"
+    },
+    {
+      "path": "Gemfile.lock",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "67110040a41dbdd4c296a677e4ec16c360c0d414",
+      "size": 6719,
+      "url": "https://api.github.com/repos/LoopKit/LoopWorkspace/git/blobs/67110040a41dbdd4c296a677e4ec16c360c0d414"
+    },
+    {
+      "path": "InfoCustomizations.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dc3509c649ec3b61142d8e5b388e0ff23f88cb5f",
+      "size": 33,
+      "url": "https://api.github.com/repos/LoopKit/LoopWorkspace/git/blobs/dc3509c649ec3b61142d8e5b388e0ff23f88cb5f"
+    },
+    {
+      "path": "LibreTransmitter",
+      "mode": "160000",
+      "type": "commit",
+      "sha": "41105123c3c4fb5c55ce89a38630cea2f8f7a17a"
+    },
+    {
+      "path": "LogglyService",
+      "mode": "160000",
+      "type": "commit",
+      "sha": "d5f93ff356e8df247107bdd7456adab44ec343e9"
+    },
+    {
+      "path": "Loop",
+      "mode": "160000",
+      "type": "commit",
+      "sha": "813f07cb18bf0d31c2dbd720b68703e454d9691e"
+    },
+    {
+      "path": "LoopConfigOverride.xcconfig",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2969db28823c64080e403f67edb50f6dbd9ab4e2",
+      "size": 647,
+      "url": "https://api.github.com/repos/LoopKit/LoopWorkspace/git/blobs/2969db28823c64080e403f67edb50f6dbd9ab4e2"
+    },
+    {
+      "path": "LoopKit",
+      "mode": "160000",
+      "type": "commit",
+      "sha": "a7b43f4d8e3cfcafe287c96303be13aff23492cd"
+    },
+    {
+      "path": "LoopOnboarding",
+      "mode": "160000",
+      "type": "commit",
+      "sha": "22fac801b77b92158052613144894bf7a84385f0"
+    },
+    {
+      "path": "LoopSupport",
+      "mode": "160000",
+      "type": "commit",
+      "sha": "aad2874e31151ccaa30b5dbcc96348e1191a24e4"
+    },
+    {
+      "path": "LoopWorkspace.xcworkspace",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "5427707328292427d9ddd48a136d1301a7802717",
+      "url": "https://api.github.com/repos/LoopKit/LoopWorkspace/git/trees/5427707328292427d9ddd48a136d1301a7802717"
+    },
+    {
+      "path": "LoopWorkspace.xcworkspace/contents.xcworkspacedata",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fed13e7d2417fd3a138445d720697c91961b4f1b",
+      "size": 3879,
+      "url": "https://api.github.com/repos/LoopKit/LoopWorkspace/git/blobs/fed13e7d2417fd3a138445d720697c91961b4f1b"
+    },
+    {
+      "path": "LoopWorkspace.xcworkspace/xcshareddata",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "3da86532531f5c0188ae3212cd7d478418ce35f9",
+      "url": "https://api.github.com/repos/LoopKit/LoopWorkspace/git/trees/3da86532531f5c0188ae3212cd7d478418ce35f9"
+    },
+    {
+      "path": "LoopWorkspace.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "18d981003d68d0546c4804ac2ff47dd97c6e7921",
+      "size": 238,
+      "url": "https://api.github.com/repos/LoopKit/LoopWorkspace/git/blobs/18d981003d68d0546c4804ac2ff47dd97c6e7921"
+    },
+    {
+      "path": "LoopWorkspace.xcworkspace/xcshareddata/WorkspaceSettings.xcsettings",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ff23ebc8177fe5df4f340df68f8c7ab5b0209e28",
+      "size": 302,
+      "url": "https://api.github.com/repos/LoopKit/LoopWorkspace/git/blobs/ff23ebc8177fe5df4f340df68f8c7ab5b0209e28"
+    },
+    {
+      "path": "LoopWorkspace.xcworkspace/xcshareddata/swiftpm",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "ab094551626b58212c56fb4fc54c610845690e04",
+      "url": "https://api.github.com/repos/LoopKit/LoopWorkspace/git/trees/ab094551626b58212c56fb4fc54c610845690e04"
+    },
+    {
+      "path": "LoopWorkspace.xcworkspace/xcshareddata/swiftpm/Package.resolved",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7c29bfd5f50c9102ff355c69ba191d627ee6aad3",
+      "size": 5242,
+      "url": "https://api.github.com/repos/LoopKit/LoopWorkspace/git/blobs/7c29bfd5f50c9102ff355c69ba191d627ee6aad3"
+    },
+    {
+      "path": "LoopWorkspace.xcworkspace/xcshareddata/xcschemes",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "5a389d3b49cdab5009747e885a8f6ef4cf2cf012",
+      "url": "https://api.github.com/repos/LoopKit/LoopWorkspace/git/trees/5a389d3b49cdab5009747e885a8f6ef4cf2cf012"
+    },
+    {
+      "path": "LoopWorkspace.xcworkspace/xcshareddata/xcschemes/LoopWorkspace.xcscheme",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "19f95ce326c92cd56e99eb9786a8cd3307af71ec",
+      "size": 25421,
+      "url": "https://api.github.com/repos/LoopKit/LoopWorkspace/git/blobs/19f95ce326c92cd56e99eb9786a8cd3307af71ec"
+    },
+    {
+      "path": "MedtrumKit",
+      "mode": "160000",
+      "type": "commit",
+      "sha": "043bcec5b5656dddcd6273a85a1b4577703c631b"
+    },
+    {
+      "path": "MinimedKit",
+      "mode": "160000",
+      "type": "commit",
+      "sha": "cce1a492f5d8e1501681b3ddf0c6383670e778fc"
+    },
+    {
+      "path": "Minizip",
+      "mode": "160000",
+      "type": "commit",
+      "sha": "66483b42479a86d095ec642b2f6819e1abbe30d3"
+    },
+    {
+      "path": "MixpanelService",
+      "mode": "160000",
+      "type": "commit",
+      "sha": "b33debdac37d6ef3be955eebb0c42495a1f19232"
+    },
+    {
+      "path": "NightscoutRemoteCGM",
+      "mode": "160000",
+      "type": "commit",
+      "sha": "45b4efd3ffee943832dbeb608b4cb4baeb53fb12"
+    },
+    {
+      "path": "NightscoutService",
+      "mode": "160000",
+      "type": "commit",
+      "sha": "2cef4896f0704fb112575ab34b596ee7de78e48d"
+    },
+    {
+      "path": "OmnipodKit",
+      "mode": "160000",
+      "type": "commit",
+      "sha": "8df3d7bea37dead538acba735901cebd29f0f668"
+    },
+    {
+      "path": "OverrideAssetsLoop.xcassets",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "cc6b953063e8b11a867b9c736506210ede01919a",
+      "url": "https://api.github.com/repos/LoopKit/LoopWorkspace/git/trees/cc6b953063e8b11a867b9c736506210ede01919a"
+    },
+    {
+      "path": "OverrideAssetsLoop.xcassets/AppIcon.appiconset",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "e714623a95415f11202c672447a35b364b57d179",
+      "url": "https://api.github.com/repos/LoopKit/LoopWorkspace/git/trees/e714623a95415f11202c672447a35b364b57d179"
+    },
+    {
+      "path": "OverrideAssetsLoop.xcassets/AppIcon.appiconset/Contents.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "29d91251dfd87edfe54e91684d2d88f86e689bdb",
+      "size": 2278,
+      "url": "https://api.github.com/repos/LoopKit/LoopWorkspace/git/blobs/29d91251dfd87edfe54e91684d2d88f86e689bdb"
+    },
+    {
+      "path": "OverrideAssetsLoop.xcassets/AppIcon.appiconset/Icon.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9a01fc7a8aef33245c3bc17b53c8a35698d294ff",
+      "size": 302924,
+      "url": "https://api.github.com/repos/LoopKit/LoopWorkspace/git/blobs/9a01fc7a8aef33245c3bc17b53c8a35698d294ff"
+    },
+    {
+      "path": "OverrideAssetsLoop.xcassets/AppIcon.appiconset/icon_20pt.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9e63277b698ea6100f5d93a59e003b8de1e29965",
+      "size": 876,
+      "url": "https://api.github.com/repos/LoopKit/LoopWorkspace/git/blobs/9e63277b698ea6100f5d93a59e003b8de1e29965"
+    },
+    {
+      "path": "OverrideAssetsLoop.xcassets/AppIcon.appiconset/icon_20pt@2x-1.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "46b16ff10e209aba01af4588659790ce8172a55e",
+      "size": 2110,
+      "url": "https://api.github.com/repos/LoopKit/LoopWorkspace/git/blobs/46b16ff10e209aba01af4588659790ce8172a55e"
+    },
+    {
+      "path": "OverrideAssetsLoop.xcassets/AppIcon.appiconset/icon_20pt@2x.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "46b16ff10e209aba01af4588659790ce8172a55e",
+      "size": 2110,
+      "url": "https://api.github.com/repos/LoopKit/LoopWorkspace/git/blobs/46b16ff10e209aba01af4588659790ce8172a55e"
+    },
+    {
+      "path": "OverrideAssetsLoop.xcassets/AppIcon.appiconset/icon_20pt@3x.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e802e8ac2ee2925fb168120280da7be46571f69b",
+      "size": 3783,
+      "url": "https://api.github.com/repos/LoopKit/LoopWorkspace/git/blobs/e802e8ac2ee2925fb168120280da7be46571f69b"
+    },
+    {
+      "path": "OverrideAssetsLoop.xcassets/AppIcon.appiconset/icon_29pt.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "65516e2b2c6bf437628472e3934ce8bb5207f5df",
+      "size": 1376,
+      "url": "https://api.github.com/repos/LoopKit/LoopWorkspace/git/blobs/65516e2b2c6bf437628472e3934ce8bb5207f5df"
+    },
+    {
+      "path": "OverrideAssetsLoop.xcassets/AppIcon.appiconset/icon_29pt@2x-1.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d47b20b3711a40aa27f2041a6055dca572c68b3e",
+      "size": 3667,
+      "url": "https://api.github.com/repos/LoopKit/LoopWorkspace/git/blobs/d47b20b3711a40aa27f2041a6055dca572c68b3e"
+    },
+    {
+      "path": "OverrideAssetsLoop.xcassets/AppIcon.appiconset/icon_29pt@2x.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d47b20b3711a40aa27f2041a6055dca572c68b3e",
+      "size": 3667,
+      "url": "https://api.github.com/repos/LoopKit/LoopWorkspace/git/blobs/d47b20b3711a40aa27f2041a6055dca572c68b3e"
+    },
+    {
+      "path": "OverrideAssetsLoop.xcassets/AppIcon.appiconset/icon_29pt@3x.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "05b0a95ad4a8232e59cd3b0755ba60d00a89ad30",
+      "size": 6581,
+      "url": "https://api.github.com/repos/LoopKit/LoopWorkspace/git/blobs/05b0a95ad4a8232e59cd3b0755ba60d00a89ad30"
+    },
+    {
+      "path": "OverrideAssetsLoop.xcassets/AppIcon.appiconset/icon_40pt.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "46b16ff10e209aba01af4588659790ce8172a55e",
+      "size": 2110,
+      "url": "https://api.github.com/repos/LoopKit/LoopWorkspace/git/blobs/46b16ff10e209aba01af4588659790ce8172a55e"
+    },
+    {
+      "path": "OverrideAssetsLoop.xcassets/AppIcon.appiconset/icon_40pt@2x-1.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3ea02f17f587b3114f3abc0fcdb8b7c07fe05631",
+      "size": 5780,
+      "url": "https://api.github.com/repos/LoopKit/LoopWorkspace/git/blobs/3ea02f17f587b3114f3abc0fcdb8b7c07fe05631"
+    },
+    {
+      "path": "OverrideAssetsLoop.xcassets/AppIcon.appiconset/icon_40pt@2x.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3ea02f17f587b3114f3abc0fcdb8b7c07fe05631",
+      "size": 5780,
+      "url": "https://api.github.com/repos/LoopKit/LoopWorkspace/git/blobs/3ea02f17f587b3114f3abc0fcdb8b7c07fe05631"
+    },
+    {
+      "path": "OverrideAssetsLoop.xcassets/AppIcon.appiconset/icon_40pt@3x.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "68f41228f27e0b684d1bfcd8fa2fe7452e519b10",
+      "size": 10507,
+      "url": "https://api.github.com/repos/LoopKit/LoopWorkspace/git/blobs/68f41228f27e0b684d1bfcd8fa2fe7452e519b10"
+    },
+    {
+      "path": "OverrideAssetsLoop.xcassets/AppIcon.appiconset/icon_60pt@2x.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "68f41228f27e0b684d1bfcd8fa2fe7452e519b10",
+      "size": 10507,
+      "url": "https://api.github.com/repos/LoopKit/LoopWorkspace/git/blobs/68f41228f27e0b684d1bfcd8fa2fe7452e519b10"
+    },
+    {
+      "path": "OverrideAssetsLoop.xcassets/AppIcon.appiconset/icon_60pt@3x.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ad599ec4349670b4177baebfe0cd3361672d8176",
+      "size": 19624,
+      "url": "https://api.github.com/repos/LoopKit/LoopWorkspace/git/blobs/ad599ec4349670b4177baebfe0cd3361672d8176"
+    },
+    {
+      "path": "OverrideAssetsLoop.xcassets/AppIcon.appiconset/icon_76pt.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0826a168d22f2eaa61b13a10e7667603373fc39d",
+      "size": 5348,
+      "url": "https://api.github.com/repos/LoopKit/LoopWorkspace/git/blobs/0826a168d22f2eaa61b13a10e7667603373fc39d"
+    },
+    {
+      "path": "OverrideAssetsLoop.xcassets/AppIcon.appiconset/icon_76pt@2x.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5bab5b21cdf0bd49bdbaa2268010b069fe77624a",
+      "size": 15300,
+      "url": "https://api.github.com/repos/LoopKit/LoopWorkspace/git/blobs/5bab5b21cdf0bd49bdbaa2268010b069fe77624a"
+    },
+    {
+      "path": "OverrideAssetsLoop.xcassets/AppIcon.appiconset/icon_83.5@2x.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b89cd4ed57db50c9e85711d13fd84d97adc4aa41",
+      "size": 17350,
+      "url": "https://api.github.com/repos/LoopKit/LoopWorkspace/git/blobs/b89cd4ed57db50c9e85711d13fd84d97adc4aa41"
+    },
+    {
+      "path": "OverrideAssetsLoop.xcassets/Contents.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "73c00596a7fca3f3d4bdd64053b69d86745f9e10",
+      "size": 63,
+      "url": "https://api.github.com/repos/LoopKit/LoopWorkspace/git/blobs/73c00596a7fca3f3d4bdd64053b69d86745f9e10"
+    },
+    {
+      "path": "OverrideAssetsWatchApp.xcassets",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "a48c4bf9d4c246aca87aff4197da977a65d9a2d9",
+      "url": "https://api.github.com/repos/LoopKit/LoopWorkspace/git/trees/a48c4bf9d4c246aca87aff4197da977a65d9a2d9"
+    },
+    {
+      "path": "OverrideAssetsWatchApp.xcassets/AppIcon.appiconset",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "7b0a100afe9bef2e37d787f2eb859f951c10f015",
+      "url": "https://api.github.com/repos/LoopKit/LoopWorkspace/git/trees/7b0a100afe9bef2e37d787f2eb859f951c10f015"
+    },
+    {
+      "path": "OverrideAssetsWatchApp.xcassets/AppIcon.appiconset/Contents.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e41963c636fcc653268d1c7236d8cab03e003213",
+      "size": 2808,
+      "url": "https://api.github.com/repos/LoopKit/LoopWorkspace/git/blobs/e41963c636fcc653268d1c7236d8cab03e003213"
+    },
+    {
+      "path": "OverrideAssetsWatchApp.xcassets/AppIcon.appiconset/Icon.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9a01fc7a8aef33245c3bc17b53c8a35698d294ff",
+      "size": 302924,
+      "url": "https://api.github.com/repos/LoopKit/LoopWorkspace/git/blobs/9a01fc7a8aef33245c3bc17b53c8a35698d294ff"
+    },
+    {
+      "path": "OverrideAssetsWatchApp.xcassets/AppIcon.appiconset/icon_108pt@2x.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "660a9fa3d369cdc6789f849d8c2bbf310294f03d",
+      "size": 25629,
+      "url": "https://api.github.com/repos/LoopKit/LoopWorkspace/git/blobs/660a9fa3d369cdc6789f849d8c2bbf310294f03d"
+    },
+    {
+      "path": "OverrideAssetsWatchApp.xcassets/AppIcon.appiconset/icon_24pt@2x.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8a2b5202bba67c30e9d6eda774a005a78966c55a",
+      "size": 3891,
+      "url": "https://api.github.com/repos/LoopKit/LoopWorkspace/git/blobs/8a2b5202bba67c30e9d6eda774a005a78966c55a"
+    },
+    {
+      "path": "OverrideAssetsWatchApp.xcassets/AppIcon.appiconset/icon_27.5pt@2x.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "57fe85f89f5243be388e0f2402dfd34deb9b5ed8",
+      "size": 4720,
+      "url": "https://api.github.com/repos/LoopKit/LoopWorkspace/git/blobs/57fe85f89f5243be388e0f2402dfd34deb9b5ed8"
+    },
+    {
+      "path": "OverrideAssetsWatchApp.xcassets/AppIcon.appiconset/icon_29pt@2x.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "64f465126b97d326800425bf072b9d2535147d80",
+      "size": 5154,
+      "url": "https://api.github.com/repos/LoopKit/LoopWorkspace/git/blobs/64f465126b97d326800425bf072b9d2535147d80"
+    },
+    {
+      "path": "OverrideAssetsWatchApp.xcassets/AppIcon.appiconset/icon_29pt@3x.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c0e104251947dcaececc76b6efd992b6dc7da58d",
+      "size": 7546,
+      "url": "https://api.github.com/repos/LoopKit/LoopWorkspace/git/blobs/c0e104251947dcaececc76b6efd992b6dc7da58d"
+    },
+    {
+      "path": "OverrideAssetsWatchApp.xcassets/AppIcon.appiconset/icon_40pt@2x.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "42461280e50e9af9ed3aeb9da7b2de12239ab752",
+      "size": 6417,
+      "url": "https://api.github.com/repos/LoopKit/LoopWorkspace/git/blobs/42461280e50e9af9ed3aeb9da7b2de12239ab752"
+    },
+    {
+      "path": "OverrideAssetsWatchApp.xcassets/AppIcon.appiconset/icon_44pt@2x.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "242f88c5778012790096c3e13c76f9c37876ac13",
+      "size": 7712,
+      "url": "https://api.github.com/repos/LoopKit/LoopWorkspace/git/blobs/242f88c5778012790096c3e13c76f9c37876ac13"
+    },
+    {
+      "path": "OverrideAssetsWatchApp.xcassets/AppIcon.appiconset/icon_50pt@2x.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "428a927df34013e3b07d0a41eecc306cddf1e4ff",
+      "size": 9105,
+      "url": "https://api.github.com/repos/LoopKit/LoopWorkspace/git/blobs/428a927df34013e3b07d0a41eecc306cddf1e4ff"
+    },
+    {
+      "path": "OverrideAssetsWatchApp.xcassets/AppIcon.appiconset/icon_86pt@2x.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3d71febd9e9df01c7b2b96e144cbb862cdc56c0b",
+      "size": 17656,
+      "url": "https://api.github.com/repos/LoopKit/LoopWorkspace/git/blobs/3d71febd9e9df01c7b2b96e144cbb862cdc56c0b"
+    },
+    {
+      "path": "OverrideAssetsWatchApp.xcassets/AppIcon.appiconset/icon_98pt@2x.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ad82e87ff7975641955e59ed97c4d77706a442db",
+      "size": 22507,
+      "url": "https://api.github.com/repos/LoopKit/LoopWorkspace/git/blobs/ad82e87ff7975641955e59ed97c4d77706a442db"
+    },
+    {
+      "path": "OverrideAssetsWatchApp.xcassets/Contents.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "73c00596a7fca3f3d4bdd64053b69d86745f9e10",
+      "size": 63,
+      "url": "https://api.github.com/repos/LoopKit/LoopWorkspace/git/blobs/73c00596a7fca3f3d4bdd64053b69d86745f9e10"
+    },
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0cdf6dfedd3b75b8acd1b67c0018694dd55ed094",
+      "size": 1628,
+      "url": "https://api.github.com/repos/LoopKit/LoopWorkspace/git/blobs/0cdf6dfedd3b75b8acd1b67c0018694dd55ed094"
+    },
+    {
+      "path": "RileyLinkKit",
+      "mode": "160000",
+      "type": "commit",
+      "sha": "049f0d51b2fb90fa5180f3f62555d8c661b55968"
+    },
+    {
+      "path": "Scripts",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "50a7a056cc33a923ffbff2c6aa334dc796ca2506",
+      "url": "https://api.github.com/repos/LoopKit/LoopWorkspace/git/trees/50a7a056cc33a923ffbff2c6aa334dc796ca2506"
+    },
+    {
+      "path": "Scripts/LocalizationInstructions.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d3ec622e94f717df393b704d049b1ebb8c885a9c",
+      "size": 20163,
+      "url": "https://api.github.com/repos/LoopKit/LoopWorkspace/git/blobs/d3ec622e94f717df393b704d049b1ebb8c885a9c"
+    },
+    {
+      "path": "Scripts/archive_translations.sh",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "823525bd10a86cf8421714c0260246919582d2b1",
+      "size": 1126,
+      "url": "https://api.github.com/repos/LoopKit/LoopWorkspace/git/blobs/823525bd10a86cf8421714c0260246919582d2b1"
+    },
+    {
+      "path": "Scripts/define_common.sh",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "9d074196fc6d3d42bd20bd652ac232332c9ed979",
+      "size": 2863,
+      "url": "https://api.github.com/repos/LoopKit/LoopWorkspace/git/blobs/9d074196fc6d3d42bd20bd652ac232332c9ed979"
+    },
+    {
+      "path": "Scripts/export_localizations.sh",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "3a7cd8ea4ad11c416c7215d06d140f2ddd57fc04",
+      "size": 435,
+      "url": "https://api.github.com/repos/LoopKit/LoopWorkspace/git/blobs/3a7cd8ea4ad11c416c7215d06d140f2ddd57fc04"
+    },
+    {
+      "path": "Scripts/import_localizations.sh",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "2a3a497eebce341a562cd7f01abc5ccef4bc5f1e",
+      "size": 2391,
+      "url": "https://api.github.com/repos/LoopKit/LoopWorkspace/git/blobs/2a3a497eebce341a562cd7f01abc5ccef4bc5f1e"
+    },
+    {
+      "path": "Scripts/manual_LoopWorkspace_prepare_pr.sh",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "40f695a1232984db1f756550016991c73c282ed3",
+      "size": 2157,
+      "url": "https://api.github.com/repos/LoopKit/LoopWorkspace/git/blobs/40f695a1232984db1f756550016991c73c282ed3"
+    },
+    {
+      "path": "Scripts/manual_cleanup.sh",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "4c4eeca51b08abbe8c5b39ba3e4fcaec9caff45f",
+      "size": 1742,
+      "url": "https://api.github.com/repos/LoopKit/LoopWorkspace/git/blobs/4c4eeca51b08abbe8c5b39ba3e4fcaec9caff45f"
+    },
+    {
+      "path": "Scripts/manual_download_from_lokalise.sh",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "c5204b2ef417a86b269f78bf89750225d60d4140",
+      "size": 1736,
+      "url": "https://api.github.com/repos/LoopKit/LoopWorkspace/git/blobs/c5204b2ef417a86b269f78bf89750225d60d4140"
+    },
+    {
+      "path": "Scripts/manual_export_localizations.sh",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "b182989e2f6cf861ac64cd78f0ee87a2cfd42558",
+      "size": 656,
+      "url": "https://api.github.com/repos/LoopKit/LoopWorkspace/git/blobs/b182989e2f6cf861ac64cd78f0ee87a2cfd42558"
+    },
+    {
+      "path": "Scripts/manual_finalize_translations.sh",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "c99dfeafce27f4d1ca644e9c270d0ccecd05fbe6",
+      "size": 1761,
+      "url": "https://api.github.com/repos/LoopKit/LoopWorkspace/git/blobs/c99dfeafce27f4d1ca644e9c270d0ccecd05fbe6"
+    },
+    {
+      "path": "Scripts/manual_import_localizations.sh",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "7043ab1dc5040813e1c108310bcb1d6aa820e49d",
+      "size": 2866,
+      "url": "https://api.github.com/repos/LoopKit/LoopWorkspace/git/blobs/7043ab1dc5040813e1c108310bcb1d6aa820e49d"
+    },
+    {
+      "path": "Scripts/manual_review_translations.sh",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "b77c5997349a65f5369f5c6a9442cca9a37820f2",
+      "size": 1430,
+      "url": "https://api.github.com/repos/LoopKit/LoopWorkspace/git/blobs/b77c5997349a65f5369f5c6a9442cca9a37820f2"
+    },
+    {
+      "path": "Scripts/manual_upload_to_lokalise.sh",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "06b6bc24493ee23c2fbdbdd4686f44b732c6df30",
+      "size": 2186,
+      "url": "https://api.github.com/repos/LoopKit/LoopWorkspace/git/blobs/06b6bc24493ee23c2fbdbdd4686f44b732c6df30"
+    },
+    {
+      "path": "Scripts/sync.swift",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "2553551e0b88928ec7f67def0070999ab3ddd7f1",
+      "size": 5111,
+      "url": "https://api.github.com/repos/LoopKit/LoopWorkspace/git/blobs/2553551e0b88928ec7f67def0070999ab3ddd7f1"
+    },
+    {
+      "path": "Scripts/update_submodule_refs.sh",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "3fb71658a045126c7ab3987065dda8731fe1e149",
+      "size": 614,
+      "url": "https://api.github.com/repos/LoopKit/LoopWorkspace/git/blobs/3fb71658a045126c7ab3987065dda8731fe1e149"
+    },
+    {
+      "path": "TidepoolService",
+      "mode": "160000",
+      "type": "commit",
+      "sha": "99ac3544f8462973f6ea886d1a46c2954ad0cc0f"
+    },
+    {
+      "path": "TrueTime.swift",
+      "mode": "160000",
+      "type": "commit",
+      "sha": "5dc1285f3ea85fed3d132fb226c969d6a06b1208"
+    },
+    {
+      "path": "VersionOverride.xcconfig",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5addab6eb6a9ab2347b8eff00bc90cd5b113fae0",
+      "size": 278,
+      "url": "https://api.github.com/repos/LoopKit/LoopWorkspace/git/blobs/5addab6eb6a9ab2347b8eff00bc90cd5b113fae0"
+    },
+    {
+      "path": "dexcom-share-client-swift",
+      "mode": "160000",
+      "type": "commit",
+      "sha": "ff0d71433447af3c93dac450d95c14b63f58f417"
+    },
+    {
+      "path": "docs",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "7a20a74ce532fa1f694c455c89e8a3622ccf0fc0",
+      "url": "https://api.github.com/repos/LoopKit/LoopWorkspace/git/trees/7a20a74ce532fa1f694c455c89e8a3622ccf0fc0"
+    },
+    {
+      "path": "docs/scheme-selection.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "672c1840d15ad439b8d2c26c0b76cd1c233d07cf",
+      "size": 401603,
+      "url": "https://api.github.com/repos/LoopKit/LoopWorkspace/git/blobs/672c1840d15ad439b8d2c26c0b76cd1c233d07cf"
+    },
+    {
+      "path": "fastlane",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "414f259a03e0b8ae7454fc4f0244adf59b1b43e0",
+      "url": "https://api.github.com/repos/LoopKit/LoopWorkspace/git/trees/414f259a03e0b8ae7454fc4f0244adf59b1b43e0"
+    },
+    {
+      "path": "fastlane/Fastfile",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3e16b5bd9e8e6d24e3db45023261d9aa07b757a2",
+      "size": 10471,
+      "url": "https://api.github.com/repos/LoopKit/LoopWorkspace/git/blobs/3e16b5bd9e8e6d24e3db45023261d9aa07b757a2"
+    },
+    {
+      "path": "fastlane/Matchfile",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0892d1d54b838fa1de4b52c73215c34f91a2ba61",
+      "size": 246,
+      "url": "https://api.github.com/repos/LoopKit/LoopWorkspace/git/blobs/0892d1d54b838fa1de4b52c73215c34f91a2ba61"
+    },
+    {
+      "path": "fastlane/testflight.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5786a33ef9acd3ef35928e4d0c60c6b87338f371",
+      "size": 19584,
+      "url": "https://api.github.com/repos/LoopKit/LoopWorkspace/git/blobs/5786a33ef9acd3ef35928e4d0c60c6b87338f371"
+    },
+    {
+      "path": "patches",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "a2b358a3e7eda671c8ff8c04be8b7ab797edd363",
+      "url": "https://api.github.com/repos/LoopKit/LoopWorkspace/git/trees/a2b358a3e7eda671c8ff8c04be8b7ab797edd363"
+    },
+    {
+      "path": "patches/save_patches_here.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3320e10411295a2581118c0e3dbb821d9fbfd34d",
+      "size": 84,
+      "url": "https://api.github.com/repos/LoopKit/LoopWorkspace/git/blobs/3320e10411295a2581118c0e3dbb821d9fbfd34d"
+    }
+  ],
+  "truncated": false
+}

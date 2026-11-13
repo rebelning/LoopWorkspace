@@ -1,0 +1,278 @@
+{
+  "url": "https://api.github.com/repos/rebelning/LoopSupport/compare/LoopKit:aad2874e31151ccaa30b5dbcc96348e1191a24e4...b62b3da901bc5f0658a90ae2f06f549c847b0fda",
+  "html_url": "https://github.com/rebelning/LoopSupport/compare/LoopKit:aad2874e31151ccaa30b5dbcc96348e1191a24e4...b62b3da901bc5f0658a90ae2f06f549c847b0fda",
+  "permalink_url": "https://github.com/LoopKit/LoopSupport/compare/LoopKit:aad2874...rebelning:b62b3da",
+  "diff_url": "https://github.com/rebelning/LoopSupport/compare/LoopKit:aad2874e31151ccaa30b5dbcc96348e1191a24e4...b62b3da901bc5f0658a90ae2f06f549c847b0fda.diff",
+  "patch_url": "https://github.com/rebelning/LoopSupport/compare/LoopKit:aad2874e31151ccaa30b5dbcc96348e1191a24e4...b62b3da901bc5f0658a90ae2f06f549c847b0fda.patch",
+  "base_commit": {
+    "sha": "aad2874e31151ccaa30b5dbcc96348e1191a24e4",
+    "node_id": "C_kwDOHuKN49oAKGFhZDI4NzRlMzExNTFjY2FhMzBiNWRiY2M5NjM0OGUxMTkxYTI0ZTQ",
+    "commit": {
+      "author": {
+        "name": "Marion Barker",
+        "email": "19607791+marionbarker@users.noreply.github.com",
+        "date": "2026-11-11T15:16:02Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2026-11-11T15:16:02Z"
+      },
+      "message": "Updated translations from lokalise on Tue Nov 10 16:15:24 PST 2026 (#48)",
+      "tree": {
+        "sha": "0972931158213260047bd1145c2830888d39ff82",
+        "url": "https://api.github.com/repos/rebelning/LoopSupport/git/trees/0972931158213260047bd1145c2830888d39ff82"
+      },
+      "url": "https://api.github.com/repos/rebelning/LoopSupport/git/commits/aad2874e31151ccaa30b5dbcc96348e1191a24e4",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq9IayCRC1aQ7uu5UhlAAAkbcQAKoP4Ew6i/Bk/b/XvsIly617\neYs6jZggU+ymFr3nx+KGM3+JkuADUocJLx1EWVVpbyWGKJEmbY0asPxjD3lgxTFe\nuidbkoGNn+J9AQbUQraoouwG5AacuuRUnEmQ10aaqOsEAslBQc7Z82lTZH5CduGj\nkp3W42cqDlMBxDPoWMBnBj6el5u8sfw336hn/kRAN967r6Sl8qYzQdYuD0crxAl3\ntkaMj6RNFE9W1pPoB+FUlGjvCOZqJ6k47SNUE5klvUD8Mme4vfyzPyI9l2a7s4pw\nvHoeOsMtARqLei/Nk0Zq80FAX8r4vINltecxlbqjw15gFptSOQ7MEOdK3oLfBD+9\nqAAYg9PFv3Afua8XLJ2MLFroBCCWeP08Jz7Eu0o1B8voHK/IHK0NfBTkFGsErXcw\nxZ1n8tjzB495jPbK9HwqqJci6LIeR4OmpmMa0g+a0aZuwROztpi7I01UZnvQJ2MM\n1nMgIT9KT+6iwOKL2WgpYr0R+HbrwGVQN29+Eu4EPpOIzVLqckTW4wYoCR6Tz1h7\njr64U439RnJjfg/dFMIYy5Yw7DQi/rzWm2OmbVUyh2bQQNI4iDwa6F6/etcKaB8/\nqu1wSpkPBA8tgVy2tCZwZwpUAwcvQKix3rxthmMPbDbqyTkM2bcPJoZThGOZMO9o\nfgrxWWVtfZxe8GTvN8Mu\n=cXH9\n-----END PGP SIGNATURE-----\n",
+        "payload": "tree 0972931158213260047bd1145c2830888d39ff82\nparent 929bee8bd484cc915fa6c303e7fdade61db34c0e\nauthor Marion Barker <19607791+marionbarker@users.noreply.github.com> 1794410162 -0800\ncommitter GitHub <noreply@github.com> 1794410162 -0800\n\nUpdated translations from lokalise on Tue Nov 10 16:15:24 PST 2026 (#48)",
+        "verified_at": "2026-11-11T15:16:03Z"
+      }
+    },
+    "url": "https://api.github.com/repos/rebelning/LoopSupport/commits/aad2874e31151ccaa30b5dbcc96348e1191a24e4",
+    "html_url": "https://github.com/rebelning/LoopSupport/commit/aad2874e31151ccaa30b5dbcc96348e1191a24e4",
+    "comments_url": "https://api.github.com/repos/rebelning/LoopSupport/commits/aad2874e31151ccaa30b5dbcc96348e1191a24e4/comments",
+    "author": {
+      "login": "marionbarker",
+      "id": 19607791,
+      "node_id": "MDQ6VXNlcjE5NjA3Nzkx",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19607791?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/marionbarker",
+      "html_url": "https://github.com/marionbarker",
+      "followers_url": "https://api.github.com/users/marionbarker/followers",
+      "following_url": "https://api.github.com/users/marionbarker/following{/other_user}",
+      "gists_url": "https://api.github.com/users/marionbarker/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/marionbarker/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/marionbarker/subscriptions",
+      "organizations_url": "https://api.github.com/users/marionbarker/orgs",
+      "repos_url": "https://api.github.com/users/marionbarker/repos",
+      "events_url": "https://api.github.com/users/marionbarker/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/marionbarker/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "929bee8bd484cc915fa6c303e7fdade61db34c0e",
+        "url": "https://api.github.com/repos/rebelning/LoopSupport/commits/929bee8bd484cc915fa6c303e7fdade61db34c0e",
+        "html_url": "https://github.com/rebelning/LoopSupport/commit/929bee8bd484cc915fa6c303e7fdade61db34c0e"
+      }
+    ]
+  },
+  "merge_base_commit": {
+    "sha": "4728c67836e6a60118fcf6cc262010e9b3d14e68",
+    "node_id": "C_kwDOMTbig9oAKDQ3MjhjNjc4MzZlNmE2MDExOGZjZjZjYzI2MjAxMGU5YjNkMTRlNjg",
+    "commit": {
+      "author": {
+        "name": "Pete Schwamb",
+        "email": "pete@schwamb.net",
+        "date": "2023-10-22T17:39:30Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2023-10-22T17:39:30Z"
+      },
+      "message": "Merge pull request #18 from LoopKit/translations\n\nUpdated translations from Lokalise on Sun Oct 22 11:55:50 CDT 2023",
+      "tree": {
+        "sha": "c1234dee3c0a2a6d74715725e1403b33c2025122",
+        "url": "https://api.github.com/repos/rebelning/LoopSupport/git/trees/c1234dee3c0a2a6d74715725e1403b33c2025122"
+      },
+      "url": "https://api.github.com/repos/rebelning/LoopSupport/git/commits/4728c67836e6a60118fcf6cc262010e9b3d14e68",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsBcBAABCAAQBQJlNV5SCRBK7hj4Ov3rIwAAId0IAHNTtG/VUx5XRW/CahQyRMJY\nKqZyIE3dKqk0TlLhhEh88ryJKqFkzmcm2NZ9pz9niMNd8z4OWgaXRheLPxV25jpf\nQuSh7ctap1XNaXbgUJuypJVdRjk5pHveA0EXcOo/D6SLQq6mefBBaNLsgBLzzD5S\njUtQdxAEpzWEEV1HeDSGgJMOyBzqsxjDEM5NnsDWkx17oaRLWM8/GmhnpJULtogv\n0a4dGaoDMaT5Un/dDou8V/l7QVmClaFSTDe+L85ibtDKPikghj3KFq4ZAzsYR+Um\nl8bjzA0a4sXrh9mqe8KWWJugySCQagtAiaf/LQhsLu1r7cc8Cjreo3LO+SZViws=\n=t9KK\n-----END PGP SIGNATURE-----\n",
+        "payload": "tree c1234dee3c0a2a6d74715725e1403b33c2025122\nparent 360f4eba3fecd159287a79aeb61686ca96bd823c\nparent f003030e60ad5605afaf788505e213b78073c69c\nauthor Pete Schwamb <pete@schwamb.net> 1697996370 -0500\ncommitter GitHub <noreply@github.com> 1697996370 -0500\n\nMerge pull request #18 from LoopKit/translations\n\nUpdated translations from Lokalise on Sun Oct 22 11:55:50 CDT 2023",
+        "verified_at": "2024-01-16T19:59:59Z"
+      }
+    },
+    "url": "https://api.github.com/repos/rebelning/LoopSupport/commits/4728c67836e6a60118fcf6cc262010e9b3d14e68",
+    "html_url": "https://github.com/rebelning/LoopSupport/commit/4728c67836e6a60118fcf6cc262010e9b3d14e68",
+    "comments_url": "https://api.github.com/repos/rebelning/LoopSupport/commits/4728c67836e6a60118fcf6cc262010e9b3d14e68/comments",
+    "author": {
+      "login": "ps2",
+      "id": 14649,
+      "node_id": "MDQ6VXNlcjE0NjQ5",
+      "avatar_url": "https://avatars.githubusercontent.com/u/14649?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/ps2",
+      "html_url": "https://github.com/ps2",
+      "followers_url": "https://api.github.com/users/ps2/followers",
+      "following_url": "https://api.github.com/users/ps2/following{/other_user}",
+      "gists_url": "https://api.github.com/users/ps2/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/ps2/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/ps2/subscriptions",
+      "organizations_url": "https://api.github.com/users/ps2/orgs",
+      "repos_url": "https://api.github.com/users/ps2/repos",
+      "events_url": "https://api.github.com/users/ps2/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/ps2/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "360f4eba3fecd159287a79aeb61686ca96bd823c",
+        "url": "https://api.github.com/repos/rebelning/LoopSupport/commits/360f4eba3fecd159287a79aeb61686ca96bd823c",
+        "html_url": "https://github.com/rebelning/LoopSupport/commit/360f4eba3fecd159287a79aeb61686ca96bd823c"
+      },
+      {
+        "sha": "f003030e60ad5605afaf788505e213b78073c69c",
+        "url": "https://api.github.com/repos/rebelning/LoopSupport/commits/f003030e60ad5605afaf788505e213b78073c69c",
+        "html_url": "https://github.com/rebelning/LoopSupport/commit/f003030e60ad5605afaf788505e213b78073c69c"
+      }
+    ]
+  },
+  "status": "diverged",
+  "ahead_by": 1,
+  "behind_by": 27,
+  "total_commits": 1,
+  "commits": [
+    {
+      "sha": "b62b3da901bc5f0658a90ae2f06f549c847b0fda",
+      "node_id": "C_kwDOMTbig9oAKGI2MmIzZGE5MDFiYzVmMDY1OGE5MGFlMmYwNmY1NDljODQ3YjBmZGE",
+      "commit": {
+        "author": {
+          "name": "rebelning",
+          "email": "shaxiaoan@gmail.com",
+          "date": "2024-07-05T03:49:02Z"
+        },
+        "committer": {
+          "name": "rebelning",
+          "email": "shaxiaoan@gmail.com",
+          "date": "2024-07-05T03:49:02Z"
+        },
+        "message": "locale",
+        "tree": {
+          "sha": "93d3e90703cda0bea5b5432a41b041637c1922fc",
+          "url": "https://api.github.com/repos/rebelning/LoopSupport/git/trees/93d3e90703cda0bea5b5432a41b041637c1922fc"
+        },
+        "url": "https://api.github.com/repos/rebelning/LoopSupport/git/commits/b62b3da901bc5f0658a90ae2f06f549c847b0fda",
+        "comment_count": 0,
+        "verification": {
+          "verified": false,
+          "reason": "unsigned",
+          "signature": null,
+          "payload": null,
+          "verified_at": null
+        }
+      },
+      "url": "https://api.github.com/repos/rebelning/LoopSupport/commits/b62b3da901bc5f0658a90ae2f06f549c847b0fda",
+      "html_url": "https://github.com/rebelning/LoopSupport/commit/b62b3da901bc5f0658a90ae2f06f549c847b0fda",
+      "comments_url": "https://api.github.com/repos/rebelning/LoopSupport/commits/b62b3da901bc5f0658a90ae2f06f549c847b0fda/comments",
+      "author": {
+        "login": "rebelning",
+        "id": 8705805,
+        "node_id": "MDQ6VXNlcjg3MDU4MDU=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/8705805?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/rebelning",
+        "html_url": "https://github.com/rebelning",
+        "followers_url": "https://api.github.com/users/rebelning/followers",
+        "following_url": "https://api.github.com/users/rebelning/following{/other_user}",
+        "gists_url": "https://api.github.com/users/rebelning/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/rebelning/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/rebelning/subscriptions",
+        "organizations_url": "https://api.github.com/users/rebelning/orgs",
+        "repos_url": "https://api.github.com/users/rebelning/repos",
+        "events_url": "https://api.github.com/users/rebelning/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/rebelning/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "rebelning",
+        "id": 8705805,
+        "node_id": "MDQ6VXNlcjg3MDU4MDU=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/8705805?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/rebelning",
+        "html_url": "https://github.com/rebelning",
+        "followers_url": "https://api.github.com/users/rebelning/followers",
+        "following_url": "https://api.github.com/users/rebelning/following{/other_user}",
+        "gists_url": "https://api.github.com/users/rebelning/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/rebelning/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/rebelning/subscriptions",
+        "organizations_url": "https://api.github.com/users/rebelning/orgs",
+        "repos_url": "https://api.github.com/users/rebelning/repos",
+        "events_url": "https://api.github.com/users/rebelning/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/rebelning/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "4728c67836e6a60118fcf6cc262010e9b3d14e68",
+          "url": "https://api.github.com/repos/rebelning/LoopSupport/commits/4728c67836e6a60118fcf6cc262010e9b3d14e68",
+          "html_url": "https://github.com/rebelning/LoopSupport/commit/4728c67836e6a60118fcf6cc262010e9b3d14e68"
+        }
+      ]
+    }
+  ],
+  "files": [
+    {
+      "sha": "9d7f6b8235fe69ec462642b5a76f93dfdd38c66c",
+      "filename": "LoopSupportKitUI/zh-Hans.lproj/Localizable.strings",
+      "status": "modified",
+      "additions": 15,
+      "deletions": 12,
+      "changes": 27,
+      "blob_url": "https://github.com/rebelning/LoopSupport/blob/b62b3da901bc5f0658a90ae2f06f549c847b0fda/LoopSupportKitUI%2Fzh-Hans.lproj%2FLocalizable.strings",
+      "raw_url": "https://github.com/rebelning/LoopSupport/raw/b62b3da901bc5f0658a90ae2f06f549c847b0fda/LoopSupportKitUI%2Fzh-Hans.lproj%2FLocalizable.strings",
+      "contents_url": "https://api.github.com/repos/rebelning/LoopSupport/contents/LoopSupportKitUI%2Fzh-Hans.lproj%2FLocalizable.strings?ref=b62b3da901bc5f0658a90ae2f06f549c847b0fda",
+      "patch": "@@ -1,36 +1,39 @@\n /* Description in UsageDataPrivacyPreferenceView for shareInstallationStatsOnly */\n-\"Anonymously share minimal data about this Loop version, to help developers know how many people are using Loop. Which device, and operating system version will also be shared.\" = \"Anonymously share minimal data about this Loop version, to help developers know how many people are using Loop. Which device, and operating system version will also be shared.\";\n-\n+\"Anonymously share minimal data about this Loop version, to help developers know how many people are using Loop. Which device, and operating system version will also be shared.\" = \"匿名分享关于此Loop版本的最少数据，以帮助开发人员了解有多少人在使用Loop。还将分享设备类型和操作系统版本信息。\";\n /* Button title for choosing onboarding without nightscout */\n \"Continue\" = \"继续\";\n \n /* Description in UsageDataPrivacyPreferenceView for no sharing */\n-\"Do not share any data.\" = \"Do not share any data.\";\n+\"Do not share any data.\" = \"不共享任何数据。\";\n \n /* Description in UsageDataPrivacyPreferenceView for shareUsageDetailsWithDevelopers */\n-\"In addition to version information, anonymously share data about how Loop is being used on your phone. Usage data includes events like opening loop, bolusing, adding carbs, and navigating between screens. It does not include health data like glucose values or dosing amounts.\" = \"In addition to version information, anonymously share data about how Loop is being used on your phone. Usage data includes events like opening loop, bolusing, adding carbs, and navigating between screens. It does not include health data like glucose values or dosing amounts.\";\n+\"In addition to version information, anonymously share data about how Loop is being used on your phone. Usage data includes events like opening loop, bolusing, adding carbs, and navigating between screens. It does not include health data like glucose values or dosing amounts.\" = \"除了版本信息外，还将匿名分享关于如何在手机上使用Loop的数据。使用数据包括打开Loop、注射胰岛素、添加碳水化合物和在屏幕之间导航等事件。不包括血糖值或剂量等健康数据。\";\n \n /* Title for LoopKit Analytics */\n-\"LoopKit Analytics\" = \"LoopKit Analytics\";\n+\"LoopKit Analytics\" = \"LoopKit 分析\";\n \n /* Title in UsageDataPrivacyPreferenceView for no sharing */\n-\"No Sharing\" = \"No Sharing\";\n+\"No Sharing\" = \"不共享\";\n \n /* Title on UsageDataPrivacyPreferenceView */\n-\"Share Data\" = \"Share Data\";\n+\"Share Data\" = \"共享数据\";\n \n /* Title in UsageDataPrivacyPreferenceView for shareUsageDetailsWithDevelopers */\n-\"Share Usage Data\" = \"Share Usage Data\";\n+\"Share Usage Data\" = \"共享使用数据\";\n \n /* Title in UsageDataPrivacyPreferenceView for shareInstallationStatsOnly */\n-\"Share Version Only\" = \"Share Version Only\";\n+\"Share Version Only\" = \"仅共享版本信息\";\n \n /* Navigation link title for Submit Bug Report */\n-\"Submit Bug Report\" = \"Submit Bug Report\";\n+\"Submit Bug Report\" = \"提交错误报告\";\n \n /* Navigation Link Title for Usage Data Sharing */\n-\"Usage Data Sharing\" = \"Usage Data Sharing\";\n+\"Usage Data Sharing\" = \"使用数据共享\";\n \n /* Main summary text for UsageDataPrivacyPreferenceView */\n-\"You can optionally choose to share usage data with Loop developers to improve Loop. Sharing is not required, and Loop will function fully no matter which option you choose. Usage data will not be shared with third parties.\" = \"You can optionally choose to share usage data with Loop developers to improve Loop. Sharing is not required, and Loop will function fully no matter which option you choose. Usage data will not be shared with third parties.\";\n+\"You can optionally choose to share usage data with Loop developers to improve Loop. Sharing is not required, and Loop will function fully no matter which option you choose. Usage data will not be shared with third parties.\" = \"您可以选择与Loop开发人员分享使用数据，以改进Loop。分享不是必需的，无论您选择哪种选项，Loop都将正常运行。使用数据不会与第三方共享。\";\n+\n+\n+\n+\n "
+    }
+  ]
+}

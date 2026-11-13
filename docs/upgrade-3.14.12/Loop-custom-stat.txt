@@ -1,0 +1,29 @@
+ Common/Base.lproj/Localizable.strings              |  24 +
+ Common/zh-Hans.lproj/Localizable.strings           |   1 +
+ Loop.xcodeproj/project.pbxproj                     |  64 +-
+ .../xcshareddata/swiftpm/Package.resolved          |  33 +
+ Loop/AppDelegate.swift                             |  31 +
+ Loop/Base.lproj/Localizable.strings                | 470 +++++++++++++-
+ Loop/Extensions/ApplicationManager.swift           |  91 +++
+ .../DeviceDataManager+DeviceStatus.swift           |   5 +
+ Loop/Extensions/RepeatingTimer.swift               |  63 ++
+ Loop/Extensions/UIAlertController.swift            |   4 +-
+ Loop/Info.plist                                    |   3 +
+ Loop/Managers/DeviceDataManager.swift              | 199 +++++-
+ Loop/Managers/LoopAppManager.swift                 |  11 +-
+ Loop/Resources/sounds/1-millisecond-of-silence.caf | Bin 0 -> 48540 bytes
+ Loop/Views/AddEditFavoriteFoodView.swift           |  20 +-
+ Loop/Views/BolusEntryView.swift                    | 106 ++--
+ Loop/Views/CarbEntryView.swift                     |  38 +-
+ Loop/Views/CriticalEventLogExportView.swift        |  12 +-
+ Loop/Views/SettingsView.swift                      |   8 +-
+ Loop/Views/SimpleBolusView.swift                   |  75 +--
+ Loop/zh-Hans.lproj/InfoPlist.strings               |   1 -
+ Loop/zh-Hans.lproj/Localizable.strings             | 683 +++++++++++++++++++--
+ Loop/zh-Hans.lproj/Main.strings                    | 158 ++++-
+ LoopCore/zh-Hans.lproj/Localizable.strings         |   8 +
+ LoopUI/Base.lproj/Localizable.strings              |  22 +
+ LoopUI/Views/DeviceStatusHUDView.swift             |  13 +-
+ LoopUI/zh-Hans.lproj/Localizable.strings           |  22 +
+ Version.xcconfig                                   |   2 +-
+ 28 files changed, 1918 insertions(+), 249 deletions(-)

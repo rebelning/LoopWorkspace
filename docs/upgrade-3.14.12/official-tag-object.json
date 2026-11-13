@@ -1,0 +1,24 @@
+{
+  "node_id": "TA_kwDOC8yU_9oAKDlmMWQ1Y2JjNjg4Y2I1ZDgwMTFiOTEzYzVlZDE1NzU3OTZhMjk2MWU",
+  "sha": "9f1d5cbc688cb5d8011b913c5ed1575796a2961e",
+  "url": "https://api.github.com/repos/LoopKit/LoopWorkspace/git/tags/9f1d5cbc688cb5d8011b913c5ed1575796a2961e",
+  "tagger": {
+    "name": "marionbarker",
+    "email": "marionbarker@earthlink.net",
+    "date": "2026-11-11T22:56:14Z"
+  },
+  "object": {
+    "sha": "913a8254202369d6c54e48f24801d79a7ecfc0dc",
+    "type": "commit",
+    "url": "https://api.github.com/repos/LoopKit/LoopWorkspace/git/commits/913a8254202369d6c54e48f24801d79a7ecfc0dc"
+  },
+  "tag": "v3.14.12",
+  "message": "v3.14.12\n",
+  "verification": {
+    "verified": false,
+    "reason": "unsigned",
+    "signature": null,
+    "payload": null,
+    "verified_at": null
+  }
+}

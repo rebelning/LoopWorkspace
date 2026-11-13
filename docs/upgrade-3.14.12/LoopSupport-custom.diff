@@ -1,0 +1,56 @@
+diff --git a/LoopSupportKitUI/zh-Hans.lproj/Localizable.strings b/LoopSupportKitUI/zh-Hans.lproj/Localizable.strings
+index 2208cd9..9d7f6b8 100644
+--- a/LoopSupportKitUI/zh-Hans.lproj/Localizable.strings
++++ b/LoopSupportKitUI/zh-Hans.lproj/Localizable.strings
+@@ -1,36 +1,39 @@
+ /* Description in UsageDataPrivacyPreferenceView for shareInstallationStatsOnly */
+-"Anonymously share minimal data about this Loop version, to help developers know how many people are using Loop. Which device, and operating system version will also be shared." = "Anonymously share minimal data about this Loop version, to help developers know how many people are using Loop. Which device, and operating system version will also be shared.";
+-
++"Anonymously share minimal data about this Loop version, to help developers know how many people are using Loop. Which device, and operating system version will also be shared." = "匿名分享关于此Loop版本的最少数据，以帮助开发人员了解有多少人在使用Loop。还将分享设备类型和操作系统版本信息。";
+ /* Button title for choosing onboarding without nightscout */
+ "Continue" = "继续";
+ 
+ /* Description in UsageDataPrivacyPreferenceView for no sharing */
+-"Do not share any data." = "Do not share any data.";
++"Do not share any data." = "不共享任何数据。";
+ 
+ /* Description in UsageDataPrivacyPreferenceView for shareUsageDetailsWithDevelopers */
+-"In addition to version information, anonymously share data about how Loop is being used on your phone. Usage data includes events like opening loop, bolusing, adding carbs, and navigating between screens. It does not include health data like glucose values or dosing amounts." = "In addition to version information, anonymously share data about how Loop is being used on your phone. Usage data includes events like opening loop, bolusing, adding carbs, and navigating between screens. It does not include health data like glucose values or dosing amounts.";
++"In addition to version information, anonymously share data about how Loop is being used on your phone. Usage data includes events like opening loop, bolusing, adding carbs, and navigating between screens. It does not include health data like glucose values or dosing amounts." = "除了版本信息外，还将匿名分享关于如何在手机上使用Loop的数据。使用数据包括打开Loop、注射胰岛素、添加碳水化合物和在屏幕之间导航等事件。不包括血糖值或剂量等健康数据。";
+ 
+ /* Title for LoopKit Analytics */
+-"LoopKit Analytics" = "LoopKit Analytics";
++"LoopKit Analytics" = "LoopKit 分析";
+ 
+ /* Title in UsageDataPrivacyPreferenceView for no sharing */
+-"No Sharing" = "No Sharing";
++"No Sharing" = "不共享";
+ 
+ /* Title on UsageDataPrivacyPreferenceView */
+-"Share Data" = "Share Data";
++"Share Data" = "共享数据";
+ 
+ /* Title in UsageDataPrivacyPreferenceView for shareUsageDetailsWithDevelopers */
+-"Share Usage Data" = "Share Usage Data";
++"Share Usage Data" = "共享使用数据";
+ 
+ /* Title in UsageDataPrivacyPreferenceView for shareInstallationStatsOnly */
+-"Share Version Only" = "Share Version Only";
++"Share Version Only" = "仅共享版本信息";
+ 
+ /* Navigation link title for Submit Bug Report */
+-"Submit Bug Report" = "Submit Bug Report";
++"Submit Bug Report" = "提交错误报告";
+ 
+ /* Navigation Link Title for Usage Data Sharing */
+-"Usage Data Sharing" = "Usage Data Sharing";
++"Usage Data Sharing" = "使用数据共享";
+ 
+ /* Main summary text for UsageDataPrivacyPreferenceView */
+-"You can optionally choose to share usage data with Loop developers to improve Loop. Sharing is not required, and Loop will function fully no matter which option you choose. Usage data will not be shared with third parties." = "You can optionally choose to share usage data with Loop developers to improve Loop. Sharing is not required, and Loop will function fully no matter which option you choose. Usage data will not be shared with third parties.";
++"You can optionally choose to share usage data with Loop developers to improve Loop. Sharing is not required, and Loop will function fully no matter which option you choose. Usage data will not be shared with third parties." = "您可以选择与Loop开发人员分享使用数据，以改进Loop。分享不是必需的，无论您选择哪种选项，Loop都将正常运行。使用数据不会与第三方共享。";
++
++
++
++
+ 

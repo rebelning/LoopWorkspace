@@ -1,0 +1,3 @@
+ LoopOnboarding.xcodeproj/project.pbxproj           | 20 +++++-----
+ .../zh-Hans.lproj/Localizable.strings              | 44 ++++++++++++++++++++++
+ 2 files changed, 54 insertions(+), 10 deletions(-)

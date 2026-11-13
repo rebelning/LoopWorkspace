@@ -1,0 +1,164 @@
+[
+  {
+    "path": ".",
+    "sha": "3a7e6787c2d381f636736a2f5ab9769398059a0b",
+    "branch": "dev",
+    "status": ""
+  },
+  {
+    "path": "AmplitudeService",
+    "sha": "98f9759b17e8716c65257c24a652564ead3c5183",
+    "branch": "",
+    "status": ""
+  },
+  {
+    "path": "ApexKitBLE",
+    "sha": "93d981d3897554166d9ac7c50c4645417d1728af",
+    "branch": "master",
+    "status": ""
+  },
+  {
+    "path": "CGMBLEKit",
+    "sha": "4eb3c940b0e99ae2715fc6462babd2597d46a845",
+    "branch": "",
+    "status": ""
+  },
+  {
+    "path": "DanaKit",
+    "sha": "489c3107f078432478beb15adcfc932fbfc20971",
+    "branch": "",
+    "status": ""
+  },
+  {
+    "path": "EmbectaKitBLE",
+    "sha": "e29bc3ec30799d2136bf4b17342a446172f919ed",
+    "branch": "master",
+    "status": ""
+  },
+  {
+    "path": "G7SensorKit",
+    "sha": "83d8aafd7fc7630e51d7292bbb287d865aba72c7",
+    "branch": "",
+    "status": ""
+  },
+  {
+    "path": "LibreTransmitter",
+    "sha": "c01eba63e94e9f6f2841a8835680c4e39c61b18d",
+    "branch": "",
+    "status": ""
+  },
+  {
+    "path": "LogglyService",
+    "sha": "1bb8223748003e51770875200489cce83f74c570",
+    "branch": "",
+    "status": ""
+  },
+  {
+    "path": "Loop",
+    "sha": "edb06fbdaf71dd715ffed4829aa4c93f80d4c3d0",
+    "branch": "dev",
+    "status": ""
+  },
+  {
+    "path": "LoopKit",
+    "sha": "5f91d07960adfc599a5ca69b4541a9297b307574",
+    "branch": "dev",
+    "status": ""
+  },
+  {
+    "path": "LoopOnboarding",
+    "sha": "02af6677967ce18bfcbbba04d72dfb11498c7ad8",
+    "branch": "dev",
+    "status": ""
+  },
+  {
+    "path": "LoopSupport",
+    "sha": "b62b3da901bc5f0658a90ae2f06f549c847b0fda",
+    "branch": "dev",
+    "status": ""
+  },
+  {
+    "path": "MinimedKit",
+    "sha": "d29ee3611a31be1096c3886835e5fef081f8b211",
+    "branch": "",
+    "status": ""
+  },
+  {
+    "path": "Minizip",
+    "sha": "66483b42479a86d095ec642b2f6819e1abbe30d3",
+    "branch": "master",
+    "status": ""
+  },
+  {
+    "path": "MixpanelService",
+    "sha": "b33debdac37d6ef3be955eebb0c42495a1f19232",
+    "branch": "main",
+    "status": ""
+  },
+  {
+    "path": "NightscoutRemoteCGM",
+    "sha": "3b220185d0bea9f5f49c2d8d99db95cfe4c636c0",
+    "branch": "dev",
+    "status": ""
+  },
+  {
+    "path": "NightscoutService",
+    "sha": "8b916d0ee00a95c472f3e6d2fd86f45c61df3011",
+    "branch": "dev",
+    "status": ""
+  },
+  {
+    "path": "OmniBLE",
+    "sha": "f584959365dde84e732e41ae7aace8871f1cd890",
+    "branch": "",
+    "status": ""
+  },
+  {
+    "path": "OmniKit",
+    "sha": "a78fdcd96deb22638f8a3451468b0b18b70fd1d9",
+    "branch": "",
+    "status": ""
+  },
+  {
+    "path": "RileyLinkKit",
+    "sha": "a0e419da314d0ad42b41ccb04af73cd1fbf41257",
+    "branch": "dev",
+    "status": ""
+  },
+  {
+    "path": "TidepoolService",
+    "sha": "f7d46701f24356e8ff387087cb4f687268ae0f3d",
+    "branch": "dev",
+    "status": ""
+  },
+  {
+    "path": "TrueTime.swift",
+    "sha": "47d5fe2f84f257af01d57f09de4702c152a623fa",
+    "branch": "",
+    "status": ""
+  },
+  {
+    "path": "TrueTime.swift/External/xcconfigs",
+    "sha": "d78854b22b9567e7f30d748bdd4966c86bcc93a5",
+    "branch": "",
+    "status": ""
+  },
+  {
+    "path": "WTScoutRemoteCGM",
+    "sha": "492ce569bfe23641582df60e21c3b7128473923c",
+    "branch": "master",
+    "status": ""
+  },
+  {
+    "path": "WTScoutService",
+    "sha": "067b574d8de4ce01ce00f61e645e1150be1b2a8c",
+    "branch": "master",
+    "status": ""
+  },
+  {
+    "path": "dexcom-share-client-swift",
+    "sha": "0f93513d5c306342c4d3ce85f5ab062da1e1b145",
+    "branch": "",
+    "status": ""
+  }
+]

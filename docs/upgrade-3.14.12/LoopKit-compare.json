@@ -1,0 +1,1078 @@
+{
+  "url": "https://api.github.com/repos/rebelning/LoopKit/compare/LoopKit:a7b43f4d8e3cfcafe287c96303be13aff23492cd...5f91d07960adfc599a5ca69b4541a9297b307574",
+  "html_url": "https://github.com/rebelning/LoopKit/compare/LoopKit:a7b43f4d8e3cfcafe287c96303be13aff23492cd...5f91d07960adfc599a5ca69b4541a9297b307574",
+  "permalink_url": "https://github.com/LoopKit/LoopKit/compare/LoopKit:a7b43f4...rebelning:5f91d07",
+  "diff_url": "https://github.com/rebelning/LoopKit/compare/LoopKit:a7b43f4d8e3cfcafe287c96303be13aff23492cd...5f91d07960adfc599a5ca69b4541a9297b307574.diff",
+  "patch_url": "https://github.com/rebelning/LoopKit/compare/LoopKit:a7b43f4d8e3cfcafe287c96303be13aff23492cd...5f91d07960adfc599a5ca69b4541a9297b307574.patch",
+  "base_commit": {
+    "sha": "a7b43f4d8e3cfcafe287c96303be13aff23492cd",
+    "node_id": "C_kwDOAwOBLtoAKGE3YjQzZjRkOGUzY2ZjYWZlMjg3Yzk2MzAzYmUxM2FmZjIzNDkyY2Q",
+    "commit": {
+      "author": {
+        "name": "Marion Barker",
+        "email": "19607791+marionbarker@users.noreply.github.com",
+        "date": "2026-11-11T15:15:39Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2026-11-11T15:15:39Z"
+      },
+      "message": "Merge pull request #697 from LoopKit/translations_20261110\n\nUpdated translations from lokalise on Tue Nov 10 16:15:24 PST 2026",
+      "tree": {
+        "sha": "d0754b7f747c18e0e4397ead814f7c6f31b48ca4",
+        "url": "https://api.github.com/repos/rebelning/LoopKit/git/trees/d0754b7f747c18e0e4397ead814f7c6f31b48ca4"
+      },
+      "url": "https://api.github.com/repos/rebelning/LoopKit/git/commits/a7b43f4d8e3cfcafe287c96303be13aff23492cd",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq9IabCRC1aQ7uu5UhlAAAaGkQADFaVQTmRge1lRdGOpyAiyJ2\nE1BIVxEwUYpEYE8To+FL713lwDv82rbgRsY09M7oXjY/cacn7qQgcc1MNbF7L3pt\nGqUZYqKL0tXUaja0Z3+pgpPWnMtpImDqpRHdeV3Ce0eGxH9zE6BK2UDFXF0Q912X\nsxu7J+urm+XEmhwg27p+087UjMuNocjS6cSwoOyiCFLRboMJF/7FMG6UP6fmo1S+\nPnvr/waDChb9we2tigXfU7Nq8L/2h0mtwvv1PpBsjv9JaigDP2njG5yk7d29fWD6\njL05OCEPMzJLyTAvvcxL9RFtLRqy/s2zdp83ZX3ckSWH3X51zSFhUvx9rczxLdeU\nQ+p9BpM8UUA9dhf6SwKb/DSaaGTpYHF6YmffkMUjaX5aNiAKfdrI9GiQkSc94Niq\nJzgTTKaAa7UlTPpH6fOnYXbh5ivpNpvqrqXC6cgQjOiWzdjBUJTVLtOJDSMqEXD7\nmh+IJWH3cQGFfqUK+pgPkhxrFbxG4PMx4voOCZdEJuDw1VWXFCQ2O1ztGoDiF/wx\nfelKojo10jjJ6LR2f4J/xEHECpt2RhpY0sRPl67RcHMIpckRmrKkEFUwOY8W3NZx\nKf8sNJSKnli0V6WV3ys7pxuxuCNrIxgnIANGJ8TLEiuR8s88BE105d+9oZu3sy6F\n1ncq6UB2ws/BLxq05BpQ\n=H8ep\n-----END PGP SIGNATURE-----\n",
+        "payload": "tree d0754b7f747c18e0e4397ead814f7c6f31b48ca4\nparent 79f4291b226222b8b08a7e75af618ca496c63831\nparent 559d9ca3b656061ad388e621f6923f9571bfa0e0\nauthor Marion Barker <19607791+marionbarker@users.noreply.github.com> 1794410139 -0800\ncommitter GitHub <noreply@github.com> 1794410139 -0800\n\nMerge pull request #697 from LoopKit/translations_20261110\n\nUpdated translations from lokalise on Tue Nov 10 16:15:24 PST 2026",
+        "verified_at": "2026-11-11T15:15:40Z"
+      }
+    },
+    "url": "https://api.github.com/repos/rebelning/LoopKit/commits/a7b43f4d8e3cfcafe287c96303be13aff23492cd",
+    "html_url": "https://github.com/rebelning/LoopKit/commit/a7b43f4d8e3cfcafe287c96303be13aff23492cd",
+    "comments_url": "https://api.github.com/repos/rebelning/LoopKit/commits/a7b43f4d8e3cfcafe287c96303be13aff23492cd/comments",
+    "author": {
+      "login": "marionbarker",
+      "id": 19607791,
+      "node_id": "MDQ6VXNlcjE5NjA3Nzkx",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19607791?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/marionbarker",
+      "html_url": "https://github.com/marionbarker",
+      "followers_url": "https://api.github.com/users/marionbarker/followers",
+      "following_url": "https://api.github.com/users/marionbarker/following{/other_user}",
+      "gists_url": "https://api.github.com/users/marionbarker/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/marionbarker/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/marionbarker/subscriptions",
+      "organizations_url": "https://api.github.com/users/marionbarker/orgs",
+      "repos_url": "https://api.github.com/users/marionbarker/repos",
+      "events_url": "https://api.github.com/users/marionbarker/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/marionbarker/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "79f4291b226222b8b08a7e75af618ca496c63831",
+        "url": "https://api.github.com/repos/rebelning/LoopKit/commits/79f4291b226222b8b08a7e75af618ca496c63831",
+        "html_url": "https://github.com/rebelning/LoopKit/commit/79f4291b226222b8b08a7e75af618ca496c63831"
+      },
+      {
+        "sha": "559d9ca3b656061ad388e621f6923f9571bfa0e0",
+        "url": "https://api.github.com/repos/rebelning/LoopKit/commits/559d9ca3b656061ad388e621f6923f9571bfa0e0",
+        "html_url": "https://github.com/rebelning/LoopKit/commit/559d9ca3b656061ad388e621f6923f9571bfa0e0"
+      }
+    ]
+  },
+  "merge_base_commit": {
+    "sha": "2f535b3ca46825e82e0dd1b5ef9daccd53a3f0ca",
+    "node_id": "C_kwDOMFq5PdoAKDJmNTM1YjNjYTQ2ODI1ZTgyZTBkZDFiNWVmOWRhY2NkNTNhM2YwY2E",
+    "commit": {
+      "author": {
+        "name": "Marion Barker",
+        "email": "marionbarker@earthlink.net",
+        "date": "2024-02-19T18:24:21Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2024-02-19T18:24:21Z"
+      },
+      "message": "Add Simulator Settings Row to DIY version for pump and CGM simulators (#525)\n\n* reduce long press duration to default, add instructions to mock pump/cgm\r\n\r\n* Revert \"reduce long press duration to default, add instructions to mock pump/cgm\"\r\n\r\nThis reverts commit 1ceb6fb73089619039a3cefcd828474fde394bc4.\r\n\r\n* Device Details\r\n\r\n* Simulator Settings\r\n\r\n* add simulator settings to MockPump\r\n\r\n---------\r\n\r\nCo-authored-by: Jonas Björkert <jonas@bjorkert.se>",
+      "tree": {
+        "sha": "46682824937c231085fce2716a96103f3b4faccf",
+        "url": "https://api.github.com/repos/rebelning/LoopKit/git/trees/46682824937c231085fce2716a96103f3b4faccf"
+      },
+      "url": "https://api.github.com/repos/rebelning/LoopKit/git/commits/2f535b3ca46825e82e0dd1b5ef9daccd53a3f0ca",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJl05zVCRC1aQ7uu5UhlAAACJUQAIcm6cSLs5NvmZnQY9FdyEcr\ntnT+XvCIWf1nOKwGty+IdY+wiQnKahg/2V3C3ps1Ba06p1oTRXA/rC4IINV0qLKm\nU/oktyK23ES3mdy29VWMXsLldu4KP4wan6aALHDC0bFUoRXzJdXHv/rBr2PJ3wKp\noYiS0BSwSjtHnpRY+ErfiB4mLNiOuOJBdZJ7pigP32JV5o77q7WXWqPhmLpSx1fx\niguAcNmr4ZHfousoVt25fCXDAbK51po+gSxrYKgXcdI8G8NrgC6V7LwRmERzC2AU\nhkiOIaC6nNByzbe3ICzSaj/il2Ol6EXW/5VdsR8lb7ckc0ty9/NbctXldQjKD9pH\nywpS1evYbG7bn8CbkYy2Aa0aRD4LLu+lYyOZJI/pUMqrzeyOGk31AE5IiitMHEUu\npZxcFFWJDLFLoXt5rNWfIZh6LKpEgTiiLVMaJm+QeveMNM2UowH6fOOAGXzdqCpZ\nwwe9Prq+NpS+0+DlAQVpwZV93/i1RWghxcPBIpL5ScFz0CJR8x5kNL+60fg+p14k\nrz8tB4N6CZ4El1cn+mXv5pKh9Kmw/LmVgi3KT9Kjp75HbjrlK0fzkIJ6RZfpeDr/\n1zsAvubJLe7EwHloPaHQoUXVRXaLrsD4T/cqGhlz5TiQfKFZ5I0NmVONM/BbVR3O\n4HDgtwv4vi4Tg5urnodw\n=aL4g\n-----END PGP SIGNATURE-----\n",
+        "payload": "tree 46682824937c231085fce2716a96103f3b4faccf\nparent 7b639a5cf779447cbd61b857c43ca8eca9dcd16b\nauthor Marion Barker <marionbarker@earthlink.net> 1708367061 -0800\ncommitter GitHub <noreply@github.com> 1708367061 -0600\n\nAdd Simulator Settings Row to DIY version for pump and CGM simulators (#525)\n\n* reduce long press duration to default, add instructions to mock pump/cgm\r\n\r\n* Revert \"reduce long press duration to default, add instructions to mock pump/cgm\"\r\n\r\nThis reverts commit 1ceb6fb73089619039a3cefcd828474fde394bc4.\r\n\r\n* Device Details\r\n\r\n* Simulator Settings\r\n\r\n* add simulator settings to MockPump\r\n\r\n---------\r\n\r\nCo-authored-by: Jonas Björkert <jonas@bjorkert.se>",
+        "verified_at": "2024-11-11T16:07:33Z"
+      }
+    },
+    "url": "https://api.github.com/repos/rebelning/LoopKit/commits/2f535b3ca46825e82e0dd1b5ef9daccd53a3f0ca",
+    "html_url": "https://github.com/rebelning/LoopKit/commit/2f535b3ca46825e82e0dd1b5ef9daccd53a3f0ca",
+    "comments_url": "https://api.github.com/repos/rebelning/LoopKit/commits/2f535b3ca46825e82e0dd1b5ef9daccd53a3f0ca/comments",
+    "author": {
+      "login": "marionbarker",
+      "id": 19607791,
+      "node_id": "MDQ6VXNlcjE5NjA3Nzkx",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19607791?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/marionbarker",
+      "html_url": "https://github.com/marionbarker",
+      "followers_url": "https://api.github.com/users/marionbarker/followers",
+      "following_url": "https://api.github.com/users/marionbarker/following{/other_user}",
+      "gists_url": "https://api.github.com/users/marionbarker/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/marionbarker/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/marionbarker/subscriptions",
+      "organizations_url": "https://api.github.com/users/marionbarker/orgs",
+      "repos_url": "https://api.github.com/users/marionbarker/repos",
+      "events_url": "https://api.github.com/users/marionbarker/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/marionbarker/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "7b639a5cf779447cbd61b857c43ca8eca9dcd16b",
+        "url": "https://api.github.com/repos/rebelning/LoopKit/commits/7b639a5cf779447cbd61b857c43ca8eca9dcd16b",
+        "html_url": "https://github.com/rebelning/LoopKit/commit/7b639a5cf779447cbd61b857c43ca8eca9dcd16b"
+      }
+    ]
+  },
+  "status": "diverged",
+  "ahead_by": 9,
+  "behind_by": 81,
+  "total_commits": 9,
+  "commits": [
+    {
+      "sha": "0ae24d7123cf8ea073ed696003e658b13432ddcf",
+      "node_id": "C_kwDOMFq5PdoAKDBhZTI0ZDcxMjNjZjhlYTA3M2VkNjk2MDAzZTY1OGIxMzQzMmRkY2Y",
+      "commit": {
+        "author": {
+          "name": "rebelning",
+          "email": "shaxiaoan@gmail.com",
+          "date": "2024-06-24T02:57:07Z"
+        },
+        "committer": {
+          "name": "rebelning",
+          "email": "shaxiaoan@gmail.com",
+          "date": "2024-06-24T02:57:07Z"
+        },
+        "message": "basal schedule editor",
+        "tree": {
+          "sha": "265f4d8b7ba8b4fa20768e536b45cea8e7323f91",
+          "url": "https://api.github.com/repos/rebelning/LoopKit/git/trees/265f4d8b7ba8b4fa20768e536b45cea8e7323f91"
+        },
+        "url": "https://api.github.com/repos/rebelning/LoopKit/git/commits/0ae24d7123cf8ea073ed696003e658b13432ddcf",
+        "comment_count": 0,
+        "verification": {
+          "verified": false,
+          "reason": "unsigned",
+          "signature": null,
+          "payload": null,
+          "verified_at": null
+        }
+      },
+      "url": "https://api.github.com/repos/rebelning/LoopKit/commits/0ae24d7123cf8ea073ed696003e658b13432ddcf",
+      "html_url": "https://github.com/rebelning/LoopKit/commit/0ae24d7123cf8ea073ed696003e658b13432ddcf",
+      "comments_url": "https://api.github.com/repos/rebelning/LoopKit/commits/0ae24d7123cf8ea073ed696003e658b13432ddcf/comments",
+      "author": {
+        "login": "rebelning",
+        "id": 8705805,
+        "node_id": "MDQ6VXNlcjg3MDU4MDU=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/8705805?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/rebelning",
+        "html_url": "https://github.com/rebelning",
+        "followers_url": "https://api.github.com/users/rebelning/followers",
+        "following_url": "https://api.github.com/users/rebelning/following{/other_user}",
+        "gists_url": "https://api.github.com/users/rebelning/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/rebelning/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/rebelning/subscriptions",
+        "organizations_url": "https://api.github.com/users/rebelning/orgs",
+        "repos_url": "https://api.github.com/users/rebelning/repos",
+        "events_url": "https://api.github.com/users/rebelning/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/rebelning/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "rebelning",
+        "id": 8705805,
+        "node_id": "MDQ6VXNlcjg3MDU4MDU=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/8705805?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/rebelning",
+        "html_url": "https://github.com/rebelning",
+        "followers_url": "https://api.github.com/users/rebelning/followers",
+        "following_url": "https://api.github.com/users/rebelning/following{/other_user}",
+        "gists_url": "https://api.github.com/users/rebelning/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/rebelning/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/rebelning/subscriptions",
+        "organizations_url": "https://api.github.com/users/rebelning/orgs",
+        "repos_url": "https://api.github.com/users/rebelning/repos",
+        "events_url": "https://api.github.com/users/rebelning/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/rebelning/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "2f535b3ca46825e82e0dd1b5ef9daccd53a3f0ca",
+          "url": "https://api.github.com/repos/rebelning/LoopKit/commits/2f535b3ca46825e82e0dd1b5ef9daccd53a3f0ca",
+          "html_url": "https://github.com/rebelning/LoopKit/commit/2f535b3ca46825e82e0dd1b5ef9daccd53a3f0ca"
+        }
+      ]
+    },
+    {
+      "sha": "c908d3715e98a4a582f185f913f87f71b8dc7e2f",
+      "node_id": "C_kwDOMFq5PdoAKGM5MDhkMzcxNWU5OGE0YTU4MmYxODVmOTEzZjg3ZjcxYjhkYzdlMmY",
+      "commit": {
+        "author": {
+          "name": "rebelning",
+          "email": "shaxiaoan@gmail.com",
+          "date": "2024-07-04T10:53:51Z"
+        },
+        "committer": {
+          "name": "rebelning",
+          "email": "shaxiaoan@gmail.com",
+          "date": "2024-07-04T10:53:51Z"
+        },
+        "message": "localizable",
+        "tree": {
+          "sha": "1900156133e5c97564db6b54970e22d628b0290b",
+          "url": "https://api.github.com/repos/rebelning/LoopKit/git/trees/1900156133e5c97564db6b54970e22d628b0290b"
+        },
+        "url": "https://api.github.com/repos/rebelning/LoopKit/git/commits/c908d3715e98a4a582f185f913f87f71b8dc7e2f",
+        "comment_count": 0,
+        "verification": {
+          "verified": false,
+          "reason": "unsigned",
+          "signature": null,
+          "payload": null,
+          "verified_at": null
+        }
+      },
+      "url": "https://api.github.com/repos/rebelning/LoopKit/commits/c908d3715e98a4a582f185f913f87f71b8dc7e2f",
+      "html_url": "https://github.com/rebelning/LoopKit/commit/c908d3715e98a4a582f185f913f87f71b8dc7e2f",
+      "comments_url": "https://api.github.com/repos/rebelning/LoopKit/commits/c908d3715e98a4a582f185f913f87f71b8dc7e2f/comments",
+      "author": {
+        "login": "rebelning",
+        "id": 8705805,
+        "node_id": "MDQ6VXNlcjg3MDU4MDU=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/8705805?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/rebelning",
+        "html_url": "https://github.com/rebelning",
+        "followers_url": "https://api.github.com/users/rebelning/followers",
+        "following_url": "https://api.github.com/users/rebelning/following{/other_user}",
+        "gists_url": "https://api.github.com/users/rebelning/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/rebelning/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/rebelning/subscriptions",
+        "organizations_url": "https://api.github.com/users/rebelning/orgs",
+        "repos_url": "https://api.github.com/users/rebelning/repos",
+        "events_url": "https://api.github.com/users/rebelning/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/rebelning/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "rebelning",
+        "id": 8705805,
+        "node_id": "MDQ6VXNlcjg3MDU4MDU=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/8705805?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/rebelning",
+        "html_url": "https://github.com/rebelning",
+        "followers_url": "https://api.github.com/users/rebelning/followers",
+        "following_url": "https://api.github.com/users/rebelning/following{/other_user}",
+        "gists_url": "https://api.github.com/users/rebelning/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/rebelning/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/rebelning/subscriptions",
+        "organizations_url": "https://api.github.com/users/rebelning/orgs",
+        "repos_url": "https://api.github.com/users/rebelning/repos",
+        "events_url": "https://api.github.com/users/rebelning/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/rebelning/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "0ae24d7123cf8ea073ed696003e658b13432ddcf",
+          "url": "https://api.github.com/repos/rebelning/LoopKit/commits/0ae24d7123cf8ea073ed696003e658b13432ddcf",
+          "html_url": "https://github.com/rebelning/LoopKit/commit/0ae24d7123cf8ea073ed696003e658b13432ddcf"
+        }
+      ]
+    },
+    {
+      "sha": "e1dcd166009e2766a4a820664f825edb02904b86",
+      "node_id": "C_kwDOMFq5PdoAKGUxZGNkMTY2MDA5ZTI3NjZhNGE4MjA2NjRmODI1ZWRiMDI5MDRiODY",
+      "commit": {
+        "author": {
+          "name": "rebelning",
+          "email": "shaxiaoan@gmail.com",
+          "date": "2024-07-05T03:48:16Z"
+        },
+        "committer": {
+          "name": "rebelning",
+          "email": "shaxiaoan@gmail.com",
+          "date": "2024-07-05T03:48:16Z"
+        },
+        "message": "locale",
+        "tree": {
+          "sha": "334298458e4c180ac60750cb6459834bd1199a34",
+          "url": "https://api.github.com/repos/rebelning/LoopKit/git/trees/334298458e4c180ac60750cb6459834bd1199a34"
+        },
+        "url": "https://api.github.com/repos/rebelning/LoopKit/git/commits/e1dcd166009e2766a4a820664f825edb02904b86",
+        "comment_count": 0,
+        "verification": {
+          "verified": false,
+          "reason": "unsigned",
+          "signature": null,
+          "payload": null,
+          "verified_at": null
+        }
+      },
+      "url": "https://api.github.com/repos/rebelning/LoopKit/commits/e1dcd166009e2766a4a820664f825edb02904b86",
+      "html_url": "https://github.com/rebelning/LoopKit/commit/e1dcd166009e2766a4a820664f825edb02904b86",
+      "comments_url": "https://api.github.com/repos/rebelning/LoopKit/commits/e1dcd166009e2766a4a820664f825edb02904b86/comments",
+      "author": {
+        "login": "rebelning",
+        "id": 8705805,
+        "node_id": "MDQ6VXNlcjg3MDU4MDU=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/8705805?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/rebelning",
+        "html_url": "https://github.com/rebelning",
+        "followers_url": "https://api.github.com/users/rebelning/followers",
+        "following_url": "https://api.github.com/users/rebelning/following{/other_user}",
+        "gists_url": "https://api.github.com/users/rebelning/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/rebelning/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/rebelning/subscriptions",
+        "organizations_url": "https://api.github.com/users/rebelning/orgs",
+        "repos_url": "https://api.github.com/users/rebelning/repos",
+        "events_url": "https://api.github.com/users/rebelning/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/rebelning/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "rebelning",
+        "id": 8705805,
+        "node_id": "MDQ6VXNlcjg3MDU4MDU=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/8705805?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/rebelning",
+        "html_url": "https://github.com/rebelning",
+        "followers_url": "https://api.github.com/users/rebelning/followers",
+        "following_url": "https://api.github.com/users/rebelning/following{/other_user}",
+        "gists_url": "https://api.github.com/users/rebelning/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/rebelning/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/rebelning/subscriptions",
+        "organizations_url": "https://api.github.com/users/rebelning/orgs",
+        "repos_url": "https://api.github.com/users/rebelning/repos",
+        "events_url": "https://api.github.com/users/rebelning/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/rebelning/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "c908d3715e98a4a582f185f913f87f71b8dc7e2f",
+          "url": "https://api.github.com/repos/rebelning/LoopKit/commits/c908d3715e98a4a582f185f913f87f71b8dc7e2f",
+          "html_url": "https://github.com/rebelning/LoopKit/commit/c908d3715e98a4a582f185f913f87f71b8dc7e2f"
+        }
+      ]
+    },
+    {
+      "sha": "d9f61c20e3a93f3f93fb5cf64a58ed23d28765e2",
+      "node_id": "C_kwDOMFq5PdoAKGQ5ZjYxYzIwZTNhOTNmM2Y5M2ZiNWNmNjRhNThlZDIzZDI4NzY1ZTI",
+      "commit": {
+        "author": {
+          "name": "rebelning",
+          "email": "shaxiaoan@gmail.com",
+          "date": "2024-07-05T09:22:59Z"
+        },
+        "committer": {
+          "name": "rebelning",
+          "email": "shaxiaoan@gmail.com",
+          "date": "2024-07-05T09:22:59Z"
+        },
+        "message": "locale",
+        "tree": {
+          "sha": "0a15a73bfd1cf9589a76c402f9a6b175f042fafe",
+          "url": "https://api.github.com/repos/rebelning/LoopKit/git/trees/0a15a73bfd1cf9589a76c402f9a6b175f042fafe"
+        },
+        "url": "https://api.github.com/repos/rebelning/LoopKit/git/commits/d9f61c20e3a93f3f93fb5cf64a58ed23d28765e2",
+        "comment_count": 0,
+        "verification": {
+          "verified": false,
+          "reason": "unsigned",
+          "signature": null,
+          "payload": null,
+          "verified_at": null
+        }
+      },
+      "url": "https://api.github.com/repos/rebelning/LoopKit/commits/d9f61c20e3a93f3f93fb5cf64a58ed23d28765e2",
+      "html_url": "https://github.com/rebelning/LoopKit/commit/d9f61c20e3a93f3f93fb5cf64a58ed23d28765e2",
+      "comments_url": "https://api.github.com/repos/rebelning/LoopKit/commits/d9f61c20e3a93f3f93fb5cf64a58ed23d28765e2/comments",
+      "author": {
+        "login": "rebelning",
+        "id": 8705805,
+        "node_id": "MDQ6VXNlcjg3MDU4MDU=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/8705805?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/rebelning",
+        "html_url": "https://github.com/rebelning",
+        "followers_url": "https://api.github.com/users/rebelning/followers",
+        "following_url": "https://api.github.com/users/rebelning/following{/other_user}",
+        "gists_url": "https://api.github.com/users/rebelning/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/rebelning/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/rebelning/subscriptions",
+        "organizations_url": "https://api.github.com/users/rebelning/orgs",
+        "repos_url": "https://api.github.com/users/rebelning/repos",
+        "events_url": "https://api.github.com/users/rebelning/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/rebelning/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "rebelning",
+        "id": 8705805,
+        "node_id": "MDQ6VXNlcjg3MDU4MDU=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/8705805?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/rebelning",
+        "html_url": "https://github.com/rebelning",
+        "followers_url": "https://api.github.com/users/rebelning/followers",
+        "following_url": "https://api.github.com/users/rebelning/following{/other_user}",
+        "gists_url": "https://api.github.com/users/rebelning/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/rebelning/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/rebelning/subscriptions",
+        "organizations_url": "https://api.github.com/users/rebelning/orgs",
+        "repos_url": "https://api.github.com/users/rebelning/repos",
+        "events_url": "https://api.github.com/users/rebelning/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/rebelning/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "e1dcd166009e2766a4a820664f825edb02904b86",
+          "url": "https://api.github.com/repos/rebelning/LoopKit/commits/e1dcd166009e2766a4a820664f825edb02904b86",
+          "html_url": "https://github.com/rebelning/LoopKit/commit/e1dcd166009e2766a4a820664f825edb02904b86"
+        }
+      ]
+    },
+    {
+      "sha": "8e3f1be9e00da26e2b3b3f217540145c35166fb0",
+      "node_id": "C_kwDOMFq5PdoAKDhlM2YxYmU5ZTAwZGEyNmUyYjNiM2YyMTc1NDAxNDVjMzUxNjZmYjA",
+      "commit": {
+        "author": {
+          "name": "rebelning",
+          "email": "shaxiaoan@gmail.com",
+          "date": "2024-07-08T09:43:33Z"
+        },
+        "committer": {
+          "name": "rebelning",
+          "email": "shaxiaoan@gmail.com",
+          "date": "2024-07-08T09:43:33Z"
+        },
+        "message": "locale",
+        "tree": {
+          "sha": "b482cccc4eeb53ead152106110da1c4908cc7a01",
+          "url": "https://api.github.com/repos/rebelning/LoopKit/git/trees/b482cccc4eeb53ead152106110da1c4908cc7a01"
+        },
+        "url": "https://api.github.com/repos/rebelning/LoopKit/git/commits/8e3f1be9e00da26e2b3b3f217540145c35166fb0",
+        "comment_count": 0,
+        "verification": {
+          "verified": false,
+          "reason": "unsigned",
+          "signature": null,
+          "payload": null,
+          "verified_at": null
+        }
+      },
+      "url": "https://api.github.com/repos/rebelning/LoopKit/commits/8e3f1be9e00da26e2b3b3f217540145c35166fb0",
+      "html_url": "https://github.com/rebelning/LoopKit/commit/8e3f1be9e00da26e2b3b3f217540145c35166fb0",
+      "comments_url": "https://api.github.com/repos/rebelning/LoopKit/commits/8e3f1be9e00da26e2b3b3f217540145c35166fb0/comments",
+      "author": {
+        "login": "rebelning",
+        "id": 8705805,
+        "node_id": "MDQ6VXNlcjg3MDU4MDU=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/8705805?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/rebelning",
+        "html_url": "https://github.com/rebelning",
+        "followers_url": "https://api.github.com/users/rebelning/followers",
+        "following_url": "https://api.github.com/users/rebelning/following{/other_user}",
+        "gists_url": "https://api.github.com/users/rebelning/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/rebelning/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/rebelning/subscriptions",
+        "organizations_url": "https://api.github.com/users/rebelning/orgs",
+        "repos_url": "https://api.github.com/users/rebelning/repos",
+        "events_url": "https://api.github.com/users/rebelning/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/rebelning/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "rebelning",
+        "id": 8705805,
+        "node_id": "MDQ6VXNlcjg3MDU4MDU=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/8705805?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/rebelning",
+        "html_url": "https://github.com/rebelning",
+        "followers_url": "https://api.github.com/users/rebelning/followers",
+        "following_url": "https://api.github.com/users/rebelning/following{/other_user}",
+        "gists_url": "https://api.github.com/users/rebelning/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/rebelning/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/rebelning/subscriptions",
+        "organizations_url": "https://api.github.com/users/rebelning/orgs",
+        "repos_url": "https://api.github.com/users/rebelning/repos",
+        "events_url": "https://api.github.com/users/rebelning/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/rebelning/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "d9f61c20e3a93f3f93fb5cf64a58ed23d28765e2",
+          "url": "https://api.github.com/repos/rebelning/LoopKit/commits/d9f61c20e3a93f3f93fb5cf64a58ed23d28765e2",
+          "html_url": "https://github.com/rebelning/LoopKit/commit/d9f61c20e3a93f3f93fb5cf64a58ed23d28765e2"
+        }
+      ]
+    },
+    {
+      "sha": "cb8af931c907a6269dda4518ff33bbbfd993d616",
+      "node_id": "C_kwDOMFq5PdoAKGNiOGFmOTMxYzkwN2E2MjY5ZGRhNDUxOGZmMzNiYmJmZDk5M2Q2MTY",
+      "commit": {
+        "author": {
+          "name": "rebelning",
+          "email": "shaxiaoan@gmail.com",
+          "date": "2024-07-09T03:50:01Z"
+        },
+        "committer": {
+          "name": "rebelning",
+          "email": "shaxiaoan@gmail.com",
+          "date": "2024-07-09T03:50:01Z"
+        },
+        "message": "locale",
+        "tree": {
+          "sha": "ff4980259d7ef3db6c76071d12515584d5deb8a9",
+          "url": "https://api.github.com/repos/rebelning/LoopKit/git/trees/ff4980259d7ef3db6c76071d12515584d5deb8a9"
+        },
+        "url": "https://api.github.com/repos/rebelning/LoopKit/git/commits/cb8af931c907a6269dda4518ff33bbbfd993d616",
+        "comment_count": 0,
+        "verification": {
+          "verified": false,
+          "reason": "unsigned",
+          "signature": null,
+          "payload": null,
+          "verified_at": null
+        }
+      },
+      "url": "https://api.github.com/repos/rebelning/LoopKit/commits/cb8af931c907a6269dda4518ff33bbbfd993d616",
+      "html_url": "https://github.com/rebelning/LoopKit/commit/cb8af931c907a6269dda4518ff33bbbfd993d616",
+      "comments_url": "https://api.github.com/repos/rebelning/LoopKit/commits/cb8af931c907a6269dda4518ff33bbbfd993d616/comments",
+      "author": {
+        "login": "rebelning",
+        "id": 8705805,
+        "node_id": "MDQ6VXNlcjg3MDU4MDU=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/8705805?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/rebelning",
+        "html_url": "https://github.com/rebelning",
+        "followers_url": "https://api.github.com/users/rebelning/followers",
+        "following_url": "https://api.github.com/users/rebelning/following{/other_user}",
+        "gists_url": "https://api.github.com/users/rebelning/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/rebelning/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/rebelning/subscriptions",
+        "organizations_url": "https://api.github.com/users/rebelning/orgs",
+        "repos_url": "https://api.github.com/users/rebelning/repos",
+        "events_url": "https://api.github.com/users/rebelning/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/rebelning/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "rebelning",
+        "id": 8705805,
+        "node_id": "MDQ6VXNlcjg3MDU4MDU=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/8705805?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/rebelning",
+        "html_url": "https://github.com/rebelning",
+        "followers_url": "https://api.github.com/users/rebelning/followers",
+        "following_url": "https://api.github.com/users/rebelning/following{/other_user}",
+        "gists_url": "https://api.github.com/users/rebelning/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/rebelning/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/rebelning/subscriptions",
+        "organizations_url": "https://api.github.com/users/rebelning/orgs",
+        "repos_url": "https://api.github.com/users/rebelning/repos",
+        "events_url": "https://api.github.com/users/rebelning/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/rebelning/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "8e3f1be9e00da26e2b3b3f217540145c35166fb0",
+          "url": "https://api.github.com/repos/rebelning/LoopKit/commits/8e3f1be9e00da26e2b3b3f217540145c35166fb0",
+          "html_url": "https://github.com/rebelning/LoopKit/commit/8e3f1be9e00da26e2b3b3f217540145c35166fb0"
+        }
+      ]
+    },
+    {
+      "sha": "d0f845eff7526a05c9ebb9244844dcc7bf0056a9",
+      "node_id": "C_kwDOMFq5PdoAKGQwZjg0NWVmZjc1MjZhMDVjOWViYjkyNDQ4NDRkY2M3YmYwMDU2YTk",
+      "commit": {
+        "author": {
+          "name": "rebelning",
+          "email": "shaxiaoan@gmail.com",
+          "date": "2024-07-09T06:54:03Z"
+        },
+        "committer": {
+          "name": "rebelning",
+          "email": "shaxiaoan@gmail.com",
+          "date": "2024-07-09T06:54:03Z"
+        },
+        "message": "locale",
+        "tree": {
+          "sha": "7b08ccd5be7adfe013ed2ce66e3507ac53bd03e8",
+          "url": "https://api.github.com/repos/rebelning/LoopKit/git/trees/7b08ccd5be7adfe013ed2ce66e3507ac53bd03e8"
+        },
+        "url": "https://api.github.com/repos/rebelning/LoopKit/git/commits/d0f845eff7526a05c9ebb9244844dcc7bf0056a9",
+        "comment_count": 0,
+        "verification": {
+          "verified": false,
+          "reason": "unsigned",
+          "signature": null,
+          "payload": null,
+          "verified_at": null
+        }
+      },
+      "url": "https://api.github.com/repos/rebelning/LoopKit/commits/d0f845eff7526a05c9ebb9244844dcc7bf0056a9",
+      "html_url": "https://github.com/rebelning/LoopKit/commit/d0f845eff7526a05c9ebb9244844dcc7bf0056a9",
+      "comments_url": "https://api.github.com/repos/rebelning/LoopKit/commits/d0f845eff7526a05c9ebb9244844dcc7bf0056a9/comments",
+      "author": {
+        "login": "rebelning",
+        "id": 8705805,
+        "node_id": "MDQ6VXNlcjg3MDU4MDU=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/8705805?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/rebelning",
+        "html_url": "https://github.com/rebelning",
+        "followers_url": "https://api.github.com/users/rebelning/followers",
+        "following_url": "https://api.github.com/users/rebelning/following{/other_user}",
+        "gists_url": "https://api.github.com/users/rebelning/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/rebelning/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/rebelning/subscriptions",
+        "organizations_url": "https://api.github.com/users/rebelning/orgs",
+        "repos_url": "https://api.github.com/users/rebelning/repos",
+        "events_url": "https://api.github.com/users/rebelning/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/rebelning/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "rebelning",
+        "id": 8705805,
+        "node_id": "MDQ6VXNlcjg3MDU4MDU=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/8705805?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/rebelning",
+        "html_url": "https://github.com/rebelning",
+        "followers_url": "https://api.github.com/users/rebelning/followers",
+        "following_url": "https://api.github.com/users/rebelning/following{/other_user}",
+        "gists_url": "https://api.github.com/users/rebelning/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/rebelning/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/rebelning/subscriptions",
+        "organizations_url": "https://api.github.com/users/rebelning/orgs",
+        "repos_url": "https://api.github.com/users/rebelning/repos",
+        "events_url": "https://api.github.com/users/rebelning/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/rebelning/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "cb8af931c907a6269dda4518ff33bbbfd993d616",
+          "url": "https://api.github.com/repos/rebelning/LoopKit/commits/cb8af931c907a6269dda4518ff33bbbfd993d616",
+          "html_url": "https://github.com/rebelning/LoopKit/commit/cb8af931c907a6269dda4518ff33bbbfd993d616"
+        }
+      ]
+    },
+    {
+      "sha": "8349b6797c6b06b3d6e837022794ec8789c8a5b0",
+      "node_id": "C_kwDOMFq5PdoAKDgzNDliNjc5N2M2YjA2YjNkNmU4MzcwMjI3OTRlYzg3ODljOGE1YjA",
+      "commit": {
+        "author": {
+          "name": "rebelning",
+          "email": "shaxiaoan@gmail.com",
+          "date": "2024-07-09T08:02:15Z"
+        },
+        "committer": {
+          "name": "rebelning",
+          "email": "shaxiaoan@gmail.com",
+          "date": "2024-07-09T08:02:15Z"
+        },
+        "message": "locale",
+        "tree": {
+          "sha": "f5a79d6e5f6542d81a20a214fe36e707f5ca8bc5",
+          "url": "https://api.github.com/repos/rebelning/LoopKit/git/trees/f5a79d6e5f6542d81a20a214fe36e707f5ca8bc5"
+        },
+        "url": "https://api.github.com/repos/rebelning/LoopKit/git/commits/8349b6797c6b06b3d6e837022794ec8789c8a5b0",
+        "comment_count": 0,
+        "verification": {
+          "verified": false,
+          "reason": "unsigned",
+          "signature": null,
+          "payload": null,
+          "verified_at": null
+        }
+      },
+      "url": "https://api.github.com/repos/rebelning/LoopKit/commits/8349b6797c6b06b3d6e837022794ec8789c8a5b0",
+      "html_url": "https://github.com/rebelning/LoopKit/commit/8349b6797c6b06b3d6e837022794ec8789c8a5b0",
+      "comments_url": "https://api.github.com/repos/rebelning/LoopKit/commits/8349b6797c6b06b3d6e837022794ec8789c8a5b0/comments",
+      "author": {
+        "login": "rebelning",
+        "id": 8705805,
+        "node_id": "MDQ6VXNlcjg3MDU4MDU=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/8705805?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/rebelning",
+        "html_url": "https://github.com/rebelning",
+        "followers_url": "https://api.github.com/users/rebelning/followers",
+        "following_url": "https://api.github.com/users/rebelning/following{/other_user}",
+        "gists_url": "https://api.github.com/users/rebelning/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/rebelning/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/rebelning/subscriptions",
+        "organizations_url": "https://api.github.com/users/rebelning/orgs",
+        "repos_url": "https://api.github.com/users/rebelning/repos",
+        "events_url": "https://api.github.com/users/rebelning/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/rebelning/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "rebelning",
+        "id": 8705805,
+        "node_id": "MDQ6VXNlcjg3MDU4MDU=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/8705805?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/rebelning",
+        "html_url": "https://github.com/rebelning",
+        "followers_url": "https://api.github.com/users/rebelning/followers",
+        "following_url": "https://api.github.com/users/rebelning/following{/other_user}",
+        "gists_url": "https://api.github.com/users/rebelning/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/rebelning/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/rebelning/subscriptions",
+        "organizations_url": "https://api.github.com/users/rebelning/orgs",
+        "repos_url": "https://api.github.com/users/rebelning/repos",
+        "events_url": "https://api.github.com/users/rebelning/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/rebelning/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "d0f845eff7526a05c9ebb9244844dcc7bf0056a9",
+          "url": "https://api.github.com/repos/rebelning/LoopKit/commits/d0f845eff7526a05c9ebb9244844dcc7bf0056a9",
+          "html_url": "https://github.com/rebelning/LoopKit/commit/d0f845eff7526a05c9ebb9244844dcc7bf0056a9"
+        }
+      ]
+    },
+    {
+      "sha": "5f91d07960adfc599a5ca69b4541a9297b307574",
+      "node_id": "C_kwDOMFq5PdoAKDVmOTFkMDc5NjBhZGZjNTk5YTVjYTY5YjQ1NDFhOTI5N2IzMDc1NzQ",
+      "commit": {
+        "author": {
+          "name": "rebelning",
+          "email": "shaxiaoan@gmail.com",
+          "date": "2024-08-09T05:08:29Z"
+        },
+        "committer": {
+          "name": "rebelning",
+          "email": "shaxiaoan@gmail.com",
+          "date": "2024-08-09T05:08:29Z"
+        },
+        "message": "alert localizable",
+        "tree": {
+          "sha": "af0371ae794f20b2a11495c4c9df5e9249924577",
+          "url": "https://api.github.com/repos/rebelning/LoopKit/git/trees/af0371ae794f20b2a11495c4c9df5e9249924577"
+        },
+        "url": "https://api.github.com/repos/rebelning/LoopKit/git/commits/5f91d07960adfc599a5ca69b4541a9297b307574",
+        "comment_count": 0,
+        "verification": {
+          "verified": false,
+          "reason": "unsigned",
+          "signature": null,
+          "payload": null,
+          "verified_at": null
+        }
+      },
+      "url": "https://api.github.com/repos/rebelning/LoopKit/commits/5f91d07960adfc599a5ca69b4541a9297b307574",
+      "html_url": "https://github.com/rebelning/LoopKit/commit/5f91d07960adfc599a5ca69b4541a9297b307574",
+      "comments_url": "https://api.github.com/repos/rebelning/LoopKit/commits/5f91d07960adfc599a5ca69b4541a9297b307574/comments",
+      "author": {
+        "login": "rebelning",
+        "id": 8705805,
+        "node_id": "MDQ6VXNlcjg3MDU4MDU=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/8705805?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/rebelning",
+        "html_url": "https://github.com/rebelning",
+        "followers_url": "https://api.github.com/users/rebelning/followers",
+        "following_url": "https://api.github.com/users/rebelning/following{/other_user}",
+        "gists_url": "https://api.github.com/users/rebelning/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/rebelning/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/rebelning/subscriptions",
+        "organizations_url": "https://api.github.com/users/rebelning/orgs",
+        "repos_url": "https://api.github.com/users/rebelning/repos",
+        "events_url": "https://api.github.com/users/rebelning/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/rebelning/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "rebelning",
+        "id": 8705805,
+        "node_id": "MDQ6VXNlcjg3MDU4MDU=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/8705805?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/rebelning",
+        "html_url": "https://github.com/rebelning",
+        "followers_url": "https://api.github.com/users/rebelning/followers",
+        "following_url": "https://api.github.com/users/rebelning/following{/other_user}",
+        "gists_url": "https://api.github.com/users/rebelning/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/rebelning/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/rebelning/subscriptions",
+        "organizations_url": "https://api.github.com/users/rebelning/orgs",
+        "repos_url": "https://api.github.com/users/rebelning/repos",
+        "events_url": "https://api.github.com/users/rebelning/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/rebelning/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "8349b6797c6b06b3d6e837022794ec8789c8a5b0",
+          "url": "https://api.github.com/repos/rebelning/LoopKit/commits/8349b6797c6b06b3d6e837022794ec8789c8a5b0",
+          "html_url": "https://github.com/rebelning/LoopKit/commit/8349b6797c6b06b3d6e837022794ec8789c8a5b0"
+        }
+      ]
+    }
+  ],
+  "files": [
+    {
+      "sha": "9bb108e9bb480dcc3ce293a618d89e81bbca2050",
+      "filename": "LoopKit Example/zh-Hans.lproj/Localizable.strings",
+      "status": "modified",
+      "additions": 3,
+      "deletions": 4,
+      "changes": 7,
+      "blob_url": "https://github.com/rebelning/LoopKit/blob/5f91d07960adfc599a5ca69b4541a9297b307574/LoopKit%20Example%2Fzh-Hans.lproj%2FLocalizable.strings",
+      "raw_url": "https://github.com/rebelning/LoopKit/raw/5f91d07960adfc599a5ca69b4541a9297b307574/LoopKit%20Example%2Fzh-Hans.lproj%2FLocalizable.strings",
+      "contents_url": "https://api.github.com/repos/rebelning/LoopKit/contents/LoopKit%20Example%2Fzh-Hans.lproj%2FLocalizable.strings?ref=5f91d07960adfc599a5ca69b4541a9297b307574",
+      "patch": "@@ -14,7 +14,7 @@\n \"Diagnostic\" = \"诊断\";\n \n /* The placeholder text instructing users how to enter a pump ID */\n-\"Enter the 6-digit pump ID\" = \"输入六位数字的泵ID\";\n+\"Enter the 6-digit pump ID\" = \"输入6位数字泵编号\";\n \n /* The title for the cell displaying data generation */\n \"Generate Data\" = \"创建日期\";\n@@ -24,10 +24,10 @@\n \"Insulin Sensitivity\" = \"胰岛素敏感系数\";\n \n /* The title text for the pump ID */\n-\"Pump ID\" = \"胰岛素泵序列号\";\n+\"Pump ID\" = \"泵编号\";\n \n /* The title for the cell navigating to the reservoir screen */\n-\"Reservoir\" = \"胰岛素容量\";\n+\"Reservoir\" = \"储药器\";\n \n /* Title for the cell resetting the data manager */\n \"Reset\" = \"重置\";\n@@ -37,4 +37,3 @@\n \n /* Instructions on where to find the pump ID on a Minimed pump */\n \"The pump ID can be found printed on the back, or near the bottom of the STATUS/Esc screen. It is the strictly numerical portion of the serial number (shown as SN or S/N).\" = \"The pump ID can be found printed on the back, or near the bottom of the STATUS/Esc screen. It is the strictly numerical portion of the serial number (shown as SN or S/N).\";\n-"
+    },
+    {
+      "sha": "d3f9e1ef71c864968109625ac7a1fdc8f39de2ff",
+      "filename": "LoopKit.xcodeproj/project.pbxproj",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1,
+      "changes": 2,
+      "blob_url": "https://github.com/rebelning/LoopKit/blob/5f91d07960adfc599a5ca69b4541a9297b307574/LoopKit.xcodeproj%2Fproject.pbxproj",
+      "raw_url": "https://github.com/rebelning/LoopKit/raw/5f91d07960adfc599a5ca69b4541a9297b307574/LoopKit.xcodeproj%2Fproject.pbxproj",
+      "contents_url": "https://api.github.com/repos/rebelning/LoopKit/contents/LoopKit.xcodeproj%2Fproject.pbxproj?ref=5f91d07960adfc599a5ca69b4541a9297b307574",
+      "patch": "@@ -5172,7 +5172,7 @@\n \t\t\t\tCODE_SIGN_ENTITLEMENTS = \"LoopKit Example/LoopKitExample.entitlements\";\n \t\t\t\tCODE_SIGN_IDENTITY = \"iPhone Developer\";\n \t\t\t\t\"CODE_SIGN_IDENTITY[sdk=iphoneos*]\" = \"iPhone Developer\";\n-\t\t\t\tDEVELOPMENT_TEAM = UY678SP37Q;\n+\t\t\t\tDEVELOPMENT_TEAM = 8FA26U74B9;\n \t\t\t\tFRAMEWORK_SEARCH_PATHS = \"$(inherited)\";\n \t\t\t\tINFOPLIST_FILE = \"LoopKit Example/Info.plist\";\n \t\t\t\tLD_RUNPATH_SEARCH_PATHS = ("
+    },
+    {
+      "sha": "c7bd14b0dabeb084805ab8e1ff0452ee81c9e1fd",
+      "filename": "LoopKit/InsulinKit/InsulinType.swift",
+      "status": "modified",
+      "additions": 17,
+      "deletions": 0,
+      "changes": 17,
+      "blob_url": "https://github.com/rebelning/LoopKit/blob/5f91d07960adfc599a5ca69b4541a9297b307574/LoopKit%2FInsulinKit%2FInsulinType.swift",
+      "raw_url": "https://github.com/rebelning/LoopKit/raw/5f91d07960adfc599a5ca69b4541a9297b307574/LoopKit%2FInsulinKit%2FInsulinType.swift",
+      "contents_url": "https://api.github.com/repos/rebelning/LoopKit/contents/LoopKit%2FInsulinKit%2FInsulinType.swift?ref=5f91d07960adfc599a5ca69b4541a9297b307574",
+      "patch": "@@ -50,6 +50,23 @@ public enum InsulinType: Int, Codable, CaseIterable {\n         }\n     }\n     \n+    public var brandIconName: String {\n+        switch self {\n+        case .novolog:\n+            return \"Novolog\"\n+        case .humalog:\n+            return \"Humalog\"\n+        case .apidra:\n+            return \"Apidra\"\n+        case .fiasp:\n+            return \"Fiasp\"\n+        case .lyumjev:\n+            return \"Lyumjev\"\n+        case .afrezza:\n+            return \"Afrezza\"\n+        }\n+    }\n+    \n     public var description: String {\n         switch self {\n         case .novolog:"
+    },
+    {
+      "sha": "f5425f0b7487e4c79768a312d4593ed54b6470b3",
+      "filename": "LoopKit/Resources/Base.lproj/Localizable.strings",
+      "status": "modified",
+      "additions": 125,
+      "deletions": 0,
+      "changes": 125,
+      "blob_url": "https://github.com/rebelning/LoopKit/blob/5f91d07960adfc599a5ca69b4541a9297b307574/LoopKit%2FResources%2FBase.lproj%2FLocalizable.strings",
+      "raw_url": "https://github.com/rebelning/LoopKit/raw/5f91d07960adfc599a5ca69b4541a9297b307574/LoopKit%2FResources%2FBase.lproj%2FLocalizable.strings",
+      "contents_url": "https://api.github.com/repos/rebelning/LoopKit/contents/LoopKit%2FResources%2FBase.lproj%2FLocalizable.strings?ref=5f91d07960adfc599a5ca69b4541a9297b307574",
+      "patch": "@@ -96,3 +96,128 @@\n \n /* The long unit display string for international units of insulin per hour */\n \"Units/hour\" = \"Units/hour\";\n+\n+/* Descriptive format string for glucose safety limit (1: app name) */\n+\"%1$@ will deliver basal and recommend bolus insulin only if your glucose is predicted to be above this limit for the next three hours.\" = \"%1$@ will deliver basal and recommend bolus insulin only if your glucose is predicted to be above this limit for the next three hours.\";\n+\n+/* The title of the glucose target range schedule screen\n+   The title text for the glucose target range schedule */\n+\"Correction Range\" = \"Correction Range\";\n+\n+/* Descriptive text for glucose target range (1: app name) */\n+\"Correction Range is the glucose value (or range of values) that you want %1$@ to aim for in adjusting your basal insulin and helping you calculate your boluses.\" = \"Correction Range is the glucose value (or range of values) that you want %1$@ to aim for in adjusting your basal insulin and helping you calculate your boluses.\";\n+\n+/* Descriptive text for pre-meal correction range override */\n+\"Temporarily lower your glucose target before a meal to impact post-meal glucose spikes.\" = \"Temporarily lower your glucose target before a meal to impact post-meal glucose spikes.\";\n+\n+/* Descriptive text for workout correction range override */\n+\"Temporarily raise your glucose target before, during, or after physical activity to reduce the risk of low glucose events.\" = \"Temporarily raise your glucose target before, during, or after physical activity to reduce the risk of low glucose events.\";\n+\n+/* Descriptive text for basal rate */\n+\"Your Basal Rate of insulin is the number of units per hour that you want to use to cover your background insulin needs.\" = \"Your Basal Rate of insulin is the number of units per hour that you want to use to cover your background insulin needs.\";\n+\n+/* Descriptive text for carb ratio */\n+\"Your Carb Ratio is the number of grams of carbohydrates covered by one unit of insulin.\" = \"Your Carb Ratio is the number of grams of carbohydrates covered by one unit of insulin.\";\n+\n+/* Descriptive text for insulin sensitivity */\n+\"Your Insulin Sensitivities refer to the drop in glucose expected from one unit of insulin.\" = \"Your Insulin Sensitivities refer to the drop in glucose expected from one unit of insulin.\";\n+\n+\n+/* Descriptive text for maximum basal rate (1: app name) */\n+\"Maximum Basal Rate is the highest temporary basal rate %1$@ is allowed to set.\" = \"Maximum Basal Rate is the highest temporary basal rate %1$@ is allowed to set.\";\n+\n+/* Descriptive text for maximum bolus */\n+\"Maximum Bolus is the highest bolus amount you can deliver at one time to cover carbs or bring down high glucose.\" = \"Maximum Bolus is the highest bolus amount you can deliver at one time to cover carbs or bring down high glucose.\";\n+\n+/* Title text for maximum basal rate configuration */\n+\"Maximum Basal Rate\" = \"Maximum Basal Rate\";\n+\n+/* Title text for maximum bolus configuration */\n+\"Maximum Bolus\" = \"Maximum Bolus\";\n+\n+/* Title text for insulin sensitivity */\n+\"Insulin Sensitivities\" = \"Insulin Sensitivities\";\n+\n+/* Title text for carb ratios */\n+\"Carb Ratios\" = \"Carb Ratios\";\n+\n+/* Brand name for novolog insulin type */\n+\"Novolog\" = \"Novolog\";\n+\n+/* Title for Novolog insulin type */\n+\"Novolog (insulin aspart)\" = \"Novolog (insulin aspart)\";\n+\n+/* Description for novolog insulin type */\n+\"NovoLog (insulin aspart) is a rapid-acting insulin made by Novo Nordisk\" = \"NovoLog (insulin aspart) is a rapid-acting insulin made by Novo Nordisk.\";\n+\n+/* Brand name for humalog insulin type */\n+\"Humalog\" = \"Humalog\";\n+\n+/* Title for Humalog insulin type */\n+\"Humalog (insulin lispro)\" = \"Humalog (insulin lispro)\";\n+\n+/* Description for humalog insulin type */\n+\"Humalog (insulin lispro) is a rapid-acting insulin made by Eli Lilly\" = \"Humalog (insulin lispro) is a rapid-acting insulin made by Eli Lilly\";\n+\n+/* Brand name for apidra insulin type */\n+\"Apidra\" = \"Apidra\";\n+\n+/* Title for Apidra insulin type */\n+\"Apidra (insulin glulisine)\" = \"Apidra (insulin glulisine)\";\n+\n+/* Description for apidra insulin type */\n+\"Apidra (insulin glulisine) is a rapid-acting insulin made by Sanofi-aventis \" = \"Apidra (insulin glulisine) is a rapid-acting insulin made by Sanofi-aventis \";\n+\n+/* Brand name for fiasp insulin type\n+   Title for Fiasp insulin type */\n+\"Fiasp\" = \"Fiasp\";\n+\n+/* Description for fiasp insulin type */\n+\"Fiasp is a mealtime insulin aspart formulation with the addition of nicotinamide (vitamin B3) made by Novo Nordisk\" = \"Fiasp is a mealtime insulin aspart formulation with the addition of nicotinamide (vitamin B3) made by Novo Nordisk\";\n+\n+/* Brand name for lyumjev insulin type\n+   Title for Lyumjev insulin type */\n+\"Lyumjev\" = \"Lyumjev\";\n+\n+/* Description for lyumjev insulin type */\n+\"Lyumjev is a mealtime insulin lispro formulation with the addition of citrate and treprostinil made by Eli Lilly\" = \"Lyumjev is a mealtime insulin lispro formulation with the addition of citrate and treprostinil made by Eli Lilly\";\n+\n+/* Title for sheet to enable/disable pre-meal on watch */\n+\"Pre-Meal\" = \"Pre-Meal\";\n+\n+/* Format for correction range override therapy setting card */\n+\"%@ Range\" = \"%@ Range\";\n+\n+/* Segmented button title for insulin delivery log event history */\n+\"Event History\" = \"Event History\";\n+\n+\"Non-Pump Insulin\" = \"Non-Pump Insulin\";\n+\n+/* Descriptive text for saving settings outside the recommended range */\n+\"One or more of the values you have entered is outside of what is typically recommended for most people.\" = \"One or more of the values you have entered is outside of what is typically recommended for most people.\";\n+\n+/* Descriptive text for fast acting insulin model (1: app name) */\n+\"For fast acting insulin, %1$@ assumes it is actively working for 6 hours. You can choose from different models for the peak activity.\" = \"For fast acting insulin, %1$@ assumes it is actively working for 6 hours. You can choose from different models for the peak activity.\";\n+\n+/* Descriptive text for guardrail high value warning for schedule interface */\n+\"A value you have entered is higher than what is typically recommended for most people.\" = \"A value you have entered is higher than what is typically recommended for most people.\";\n+\n+/* Descriptive text for guardrail low value warning for schedule interface */\n+\"A value you have entered is lower than what is typically recommended for most people.\" = \"A value you have entered is lower than what is typically recommended for most people.\";\n+\n+/* Descriptive text for workout correction range override */\n+\"Temporarily raise your glucose target before, during, or after physical activity to reduce the risk of low glucose events.\" = \"Temporarily raise your glucose target before, during, or after physical activity to reduce the risk of low glucose events.\";\n+\n+/* Descriptive text for guardrail high value warning */\n+\"The value you have entered is higher than what is typically recommended for most people.\" = \"The value you have entered is higher than what is typically recommended for most people.\";\n+\n+/* Descriptive text for guardrail low value warning */\n+\"The value you have entered is lower than what is typically recommended for most people.\" = \"The value you have entered is lower than what is typically recommended for most people.\";\n+\n+/* Descriptive text for guardrail high value warning */\n+\"The values you have entered are outside of what is typically recommended for most people.\" = \"The values you have entered are outside of what is typically recommended for most people.\";\n+\n+/* Descriptive text for guardrail high value warning for schedule interface */\n+\"Some of the values you have entered are outside of what is typically recommended for most people.\" = \"Some of the values you have entered are outside of what is typically recommended for most people.\";\n+\n+"
+    },
+    {
+      "sha": "3a977132e081cea45c7eddd10e4c4d6881e86b0c",
+      "filename": "LoopKit/Resources/zh-Hans.lproj/Localizable.strings",
+      "status": "modified",
+      "additions": 123,
+      "deletions": 0,
+      "changes": 123,
+      "blob_url": "https://github.com/rebelning/LoopKit/blob/5f91d07960adfc599a5ca69b4541a9297b307574/LoopKit%2FResources%2Fzh-Hans.lproj%2FLocalizable.strings",
+      "raw_url": "https://github.com/rebelning/LoopKit/raw/5f91d07960adfc599a5ca69b4541a9297b307574/LoopKit%2FResources%2Fzh-Hans.lproj%2FLocalizable.strings",
+      "contents_url": "https://api.github.com/repos/rebelning/LoopKit/contents/LoopKit%2FResources%2Fzh-Hans.lproj%2FLocalizable.strings?ref=5f91d07960adfc599a5ca69b4541a9297b307574",
+      "patch": "@@ -85,3 +85,126 @@\n /* The long unit display string for international units of insulin per hour */\n \"Units/hour\" = \"单位/小时\";\n \n+/* Title text for glucose safety limit */\n+\"Glucose Safety Limit\" = \"血糖安全限制\";\n+\n+/* Descriptive format string for glucose safety limit (1: app name) */\n+\"%1$@ will deliver basal and recommend bolus insulin only if your glucose is predicted to be above this limit for the next three hours.\" = \"%1$@ 仅在预测您的血糖在未来三小时内高于此限制时才会提供基础胰岛素和推荐胰岛素注射剂量。\";\n+\n+/* The title of the glucose target range schedule screen\n+   The title text for the glucose target range schedule */\n+\"Correction Range\" = \"修正范围\";\n+\n+/* Descriptive text for glucose target range (1: app name) */\n+\"Correction Range is the glucose value (or range of values) that you want %1$@ to aim for in adjusting your basal insulin and helping you calculate your boluses.\" = \"修正范围是您希望 %1$@ 在调整基础胰岛素和帮助计算胰岛素注射剂量时达到的血糖值（或范围）。\";\n+\n+/* Descriptive text for pre-meal correction range override */\n+\"Temporarily lower your glucose target before a meal to impact post-meal glucose spikes.\" = \"在饭前临时降低您的血糖目标，以影响饭后的血糖峰值。\";\n+\n+/* Descriptive text for workout correction range override */\n+\"Temporarily raise your glucose target before, during, or after physical activity to reduce the risk of low glucose events.\" = \"在体育活动前、期间或之后临时提高您的血糖目标，以降低低血糖事件的风险。\";\n+\n+/* Descriptive text for basal rate */\n+\"Your Basal Rate of insulin is the number of units per hour that you want to use to cover your background insulin needs.\" = \"您的基础胰岛素率是您希望每小时使用的单位数，以满足您的基础胰岛素需求。\";\n+\n+/* Descriptive text for carb ratio */\n+\"Your Carb Ratio is the number of grams of carbohydrates covered by one unit of insulin.\" = \"您的碳水化合物比例是每单位胰岛素覆盖的碳水化合物克数。\";\n+\n+/* Descriptive text for insulin sensitivity */\n+\"Your Insulin Sensitivities refer to the drop in glucose expected from one unit of insulin.\" = \"您的胰岛素敏感性是指预期每单位胰岛素引起的血糖下降值。\";\n+\n+/* Descriptive text for maximum basal rate (1: app name) */\n+\"Maximum Basal Rate is the highest temporary basal rate %1$@ is allowed to set.\" = \"最大基础率是 %1$@ 允许设置的最高临时基础率。\";\n+\n+/* Descriptive text for maximum bolus */\n+\"Maximum Bolus is the highest bolus amount you can deliver at one time to cover carbs or bring down high glucose.\" = \"最大胰岛素注射量是您一次可以注射的最高剂量，用于覆盖碳水化合物或降低高血糖。\";\n+\n+/* Title text for maximum basal rate configuration */\n+\"Maximum Basal Rate\" = \"基础率最大值\";\n+\n+/* Title text for maximum bolus configuration */\n+\"Maximum Bolus\" = \"大剂量最大值\";\n+\n+/* Title text for insulin sensitivity */\n+\"Insulin Sensitivities\" = \"胰岛素敏感性\";\n+\n+/* Title text for carb ratios */\n+\"Carb Ratios\" = \"碳水化合物比例\";\n+\n+/* Brand name for novolog insulin type */\n+\"Novolog\" = \"诺和诺德(Novolog)\";\n+\n+/* Title for Novolog insulin type */\n+\"Novolog (insulin aspart)\" = \"诺和诺德(Novolog)（门冬胰岛素）\";\n+\n+/* Description for novolog insulin type */\n+\"NovoLog (insulin aspart) is a rapid-acting insulin made by Novo Nordisk\" = \"诺和诺德（门冬胰岛素）是一种由诺和诺德公司生产的速效胰岛素。\";\n+\n+/* Brand name for humalog insulin type */\n+\"Humalog\" = \"优泌乐(Humalog)\";\n+\n+/* Title for Humalog insulin type */\n+\"Humalog (insulin lispro)\" = \"优泌乐(Humalog)（赖浦胰岛素）\";\n+\n+/* Description for humalog insulin type */\n+\"Humalog (insulin lispro) is a rapid-acting insulin made by Eli Lilly\" = \"优泌乐（赖浦胰岛素）是一种由礼来公司生产的速效胰岛素。\";\n+\n+/* Brand name for apidra insulin type */\n+\"Apidra\" = \"艾倍得(Apidra)\";\n+\n+/* Title for Apidra insulin type */\n+\"Apidra (insulin glulisine)\" = \"艾倍得(Apidra)（艾倍得胰岛素）\";\n+\n+/* Description for apidra insulin type */\n+\"Apidra (insulin glulisine) is a rapid-acting insulin made by Sanofi-aventis \" = \"艾倍得（胰岛素艾倍得）是一种由赛诺菲安万特公司生产的速效胰岛素。\";\n+\n+/* Brand name for fiasp insulin type\n+   Title for Fiasp insulin type */\n+\"Fiasp\" = \"超速效门冬(Fiasp)\";\n+\n+/* Description for fiasp insulin type */\n+\"Fiasp is a mealtime insulin aspart formulation with the addition of nicotinamide (vitamin B3) made by Novo Nordisk\" = \"超速效门冬是一种含有烟酰胺（维生素B3）的餐时胰岛素门冬胰岛素制剂，由诺和诺德公司生产。\";\n+\n+/* Brand name for lyumjev insulin type\n+   Title for Lyumjev insulin type */\n+\"Lyumjev\" = \"超速效赖浦(Lyumjev)\";\n+\n+/* Description for lyumjev insulin type */\n+\"Lyumjev is a mealtime insulin lispro formulation with the addition of citrate and treprostinil made by Eli Lilly\" = \"超速效赖浦是一种含有柠檬酸和曲前列尼尔的餐时胰岛素利司扑制剂，由礼来公司生产。\";\n+\n+/* Title for sheet to enable/disable pre-meal on watch */\n+\"Pre-Meal\" = \"餐前\";\n+\n+/* Format for correction range override therapy setting card */\n+\"%@ Range\" = \"%@ 范围\";\n+\n+/* Segmented button title for insulin delivery log event history */\n+\"Event History\" = \"事件历史\";\n+\n+\"Non-Pump Insulin\" = \"非泵胰岛素\";\n+\n+/* Descriptive text for saving settings outside the recommended range */\n+\"One or more of the values you have entered is outside of what is typically recommended for most people.\" = \"您输入的一个或多个值超出了大多数人通常推荐的范围。\";\n+\n+/* Descriptive text for fast acting insulin model (1: app name) */\n+\"For fast acting insulin, %1$@ assumes it is actively working for 6 hours. You can choose from different models for the peak activity.\" = \"对于速效胰岛素，%1$@ 假定其活性持续时间为 6 小时。您可以选择不同的模型来表示峰值活动时间。\";\n+\n+\n+/* Descriptive text for guardrail high value warning for schedule interface */\n+\"A value you have entered is higher than what is typically recommended for most people.\" = \"您输入的值高于大多数人通常推荐的值。\";\n+\n+/* Descriptive text for guardrail low value warning for schedule interface */\n+\"A value you have entered is lower than what is typically recommended for most people.\" = \"您输入的值低于大多数人通常推荐的值。\";\n+\n+\n+/* Descriptive text for workout correction range override */\n+\"Temporarily raise your glucose target before, during, or after physical activity to reduce the risk of low glucose events.\" = \"在身体活动前、期间或之后，临时提高您的血糖目标，以降低低血糖事件的风险。\";\n+\n+/* Descriptive text for guardrail high value warning */\n+\"The value you have entered is higher than what is typically recommended for most people.\" = \"您输入的值高于大多数人通常推荐的值。\";\n+\n+/* Descriptive text for guardrail low value warning */\n+\"The value you have entered is lower than what is typically recommended for most people.\" = \"您输入的值低于大多数人通常推荐的值。\";\n+\n+/* Descriptive text for guardrail high value warning */\n+\"The values you have entered are outside of what is typically recommended for most people.\" = \"您输入的值超出了大多数人通常推荐的范围。\";\n\\ No newline at end of file"
+    },
+    {
+      "sha": "829e1cba74949486432f9f8f363f1aeeeb4d31e8",
+      "filename": "LoopKitUI/CarbKit/DatePickerRow.swift",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1,
+      "changes": 2,
+      "blob_url": "https://github.com/rebelning/LoopKit/blob/5f91d07960adfc599a5ca69b4541a9297b307574/LoopKitUI%2FCarbKit%2FDatePickerRow.swift",
+      "raw_url": "https://github.com/rebelning/LoopKit/raw/5f91d07960adfc599a5ca69b4541a9297b307574/LoopKitUI%2FCarbKit%2FDatePickerRow.swift",
+      "contents_url": "https://api.github.com/repos/rebelning/LoopKit/contents/LoopKitUI%2FCarbKit%2FDatePickerRow.swift?ref=5f91d07960adfc599a5ca69b4541a9297b307574",
+      "patch": "@@ -52,7 +52,7 @@ public struct DatePickerRow: View {\n     public var body: some View {\n         VStack(alignment: .leading, spacing: 0) {\n             HStack {\n-                Text(\"Time\")\n+                Text(LocalizedString(\"Time\", comment: \"Label for displaying time-related information\"))\n                     .foregroundColor(.primary)\n                 \n                 Spacer()"
+    },
+    {
+      "sha": "5eadc8c982f11b302339d3362a28a1bcdb21b315",
+      "filename": "LoopKitUI/CarbKit/FoodTypeRow.swift",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1,
+      "changes": 2,
+      "blob_url": "https://github.com/rebelning/LoopKit/blob/5f91d07960adfc599a5ca69b4541a9297b307574/LoopKitUI%2FCarbKit%2FFoodTypeRow.swift",
+      "raw_url": "https://github.com/rebelning/LoopKit/raw/5f91d07960adfc599a5ca69b4541a9297b307574/LoopKitUI%2FCarbKit%2FFoodTypeRow.swift",
+      "contents_url": "https://api.github.com/repos/rebelning/LoopKit/contents/LoopKitUI%2FCarbKit%2FFoodTypeRow.swift?ref=5f91d07960adfc599a5ca69b4541a9297b307574",
+      "patch": "@@ -40,7 +40,7 @@ public struct FoodTypeRow: View {\n     \n     public var body: some View {\n         HStack {\n-            Text(\"Food Type\")\n+            Text(LocalizedString(\"Food Type\", comment: \"Label for displaying the type of food\"))\n                 .foregroundColor(.primary)\n             \n             Spacer()"
+    },
+    {
+      "sha": "af22257deb15d4fc9ad9e3f77150f71f26bc556d",
+      "filename": "LoopKitUI/Resources/Base.lproj/Localizable.strings",
+      "status": "modified",
+      "additions": 271,
+      "deletions": 0,
+      "changes": 271,
+      "blob_url": "https://github.com/rebelning/LoopKit/blob/5f91d07960adfc599a5ca69b4541a9297b307574/LoopKitUI%2FResources%2FBase.lproj%2FLocalizable.strings",
+      "raw_url": "https://github.com/rebelning/LoopKit/raw/5f91d07960adfc599a5ca69b4541a9297b307574/LoopKitUI%2FResources%2FBase.lproj%2FLocalizable.strings",
+      "contents_url": "https://api.github.com/repos/rebelning/LoopKit/contents/LoopKitUI%2FResources%2FBase.lproj%2FLocalizable.strings?ref=5f91d07960adfc599a5ca69b4541a9297b307574",
+      "patch": "@@ -35,6 +35,9 @@\n /* The title of the button to remove the credentials for a service */\n \"Delete Account\" = \"Delete Account\";\n \n+/* Delete values for Pre-Meal, inactivates Pre-Meal icon*/\n+\"Delete\" = \"Delete\";\n+\n /* Describes a percentage decrease in overall insulin needs */\n \"Basal, bolus, and correction insulin dose amounts are decreased by %@%%.\" = \"Basal, bolus, and correction insulin dose amounts are decreased by %@%%.\";\n \n@@ -250,3 +253,271 @@\n \n /* Title for the workout override range */\n \"Workout\" = \"Workout\";\n+\n+/* Therapy Settings screen title */\n+\"Therapy Settings\" = \"Therapy Settings\";\n+\n+/* Title text for glucose safety limit */\n+\"Glucose Safety Limit\" = \"Glucose Safety Limit\";\n+\n+/* Information about target range */\n+\"If you've used a CGM before, you're likely familiar with target range as a wide range of values you'd like for your glucose notification alerts, such as 70-180 mg/dL or 90-200 mg/dL.\" = \"If you've used a CGM before, you're likely familiar with target range as a wide range of values you'd like for your glucose notification alerts, such as 70-180 mg/dL or 90-200 mg/dL.\";\n+\n+/* Information about differences between target range and correction range */\n+\"A Correction Range is different. This will be a narrower range.\" = \"A Correction Range is different. This will be a narrower range.\";\n+\n+/* Information about correction range format (1: app name) */\n+\"For this range, choose the specific glucose value (or range of values) that you want %1$@ to aim for in adjusting your basal insulin.\" = \"For this range, choose the specific glucose value (or range of values) that you want %1$@ to aim for in adjusting your basal insulin.\";\n+\n+/* Disclaimer */\n+\"Your healthcare provider can help you choose a Correction Range that's right for you.\" = \"Your healthcare provider can help you choose a Correction Range that's right for you.\";\n+\n+/* Guardrail info text format */\n+\"It can be set as low as %1$@. It can be set as high as %2$@.\" = \"It can be set as low as %1$@. It can be set as high as %2$@.\";\n+\n+/* Information about pre-meal range format (1: app name) */\n+\"Your Pre-Meal Range should be the glucose value (or range of values) you want %1$@ to target by the time you take your first bite of your meal. This range will be in effect when you activate the Pre-Meal Preset button.\" = \"Your Pre-Meal Range should be the glucose value (or range of values) you want %1$@ to target by the time you take your first bite of your meal. This range will be in effect when you activate the Pre-Meal Preset button.\";\n+\n+\n+/* Information about pre-meal range relative to correction range\n+   Information about workout range relative to correction range */\n+\"This will typically be\" = \"This will typically be\";\n+\n+/*Information about pre-meal range relative to correction range*/\n+\"than your Correction Range.\" = \"than your Correction Range.\";\n+\n+/*Information about pre-meal range relative to correction range*/\n+\" lower \"=\" lower \";\n+\n+/*Information about workout range relative to correction range*/\n+\" higher \"=\" higher \";\n+\n+/* Lower bound pre-meal information text */\n+\"your Glucose Safety Limit\" = \"your Glucose Safety Limit\";\n+\n+/* Descriptive text for pre-meal correction range override */\n+\"Temporarily lower your glucose target before a meal to impact post-meal glucose spikes.\" = \"Temporarily lower your glucose target before a meal to impact post-meal glucose spikes.\";\n+\n+/* Title text for multi-value pre-meal value warning */\n+\"Pre-Meal Values\" = \"Pre-Meal Values\";\n+\n+/* Title text for multi-value workout value warning */\n+\"Workout Values\" = \"Workout Values\";\n+\n+/* Title text for the low insulin sensitivity warning */\n+\"Low Insulin Sensitivity\" = \"Low Insulin Sensitivity\";\n+\n+/* Title text for low maximum basal rate warning */\n+\"Low Maximum Basal Rate\" = \"Low Maximum Basal Rate\";\n+\n+/* Title text for low maximum bolus warning */\n+\"Low Maximum Bolus\" = \"Low Maximum Bolus\";\n+\n+/* Title text for the low pre-meal value warning */\n+\"Low Pre-Meal Value\" = \"Low Pre-Meal Value\";\n+\n+/* Title text for the low workout value warning */\n+\"Low Workout Value\" = \"Low Workout Value\";\n+\n+/* Alert title for confirming basal rates outside the recommended range */\n+\"Save Basal Rates?\" = \"Save Basal Rates?\";\n+\n+/* Alert title for confirming carb ratios outside the recommended range */\n+\"Save Carb Ratios?\" = \"Save Carb Ratios?\";\n+\n+/* Alert title for confirming correction ranges outside the recommended range */\n+\"Save Correction Range(s)?\" = \"Save Correction Range(s)?\";\n+\n+/* Alert title for confirming delivery limits outside the recommended range */\n+\"Save Delivery Limits?\" = \"Save Delivery Limits?\";\n+\n+/* Alert title for confirming a glucose safety limit outside the recommended range */\n+\"Save Glucose Safety Limit?\" = \"Save Glucose Safety Limit?\";\n+\n+/* Alert title for confirming insulin sensitivities outside the recommended range */\n+\"Save Insulin Sensitivities?\" = \"Save Insulin Sensitivities?\";\n+\n+/* Alert title for confirming pre-meal range overrides outside the recommended range */\n+\"Save Pre-Meal Range?\" = \"Save Pre-Meal Range?\";\n+\n+/* Alert title for confirming workout range overrides outside the recommended range */\n+\"Save Workout Range?\" = \"Save Workout Range?\";\n+\n+/* The button text during saving on a configuration page */\n+\"Saving...\" = \"Saving...\";\n+\n+/* Description of how to add a ratio */\n+\"You can add different carb ratios for different times of day by using the ➕.\" = \"You can add different carb ratios for different times of day by using the ➕.\";\n+\n+/* Description of how to add a ratio */\n+\"You can add different insulin sensitivities for different times of day by using the ➕.\" = \"You can add different insulin sensitivities for different times of day by using the ➕.\";\n+\n+/* Description of how to add a configuration range */\n+\"You can add different ranges for different times of day by using the ➕.\" = \"You can add different ranges for different times of day by using the ➕.\";\n+\n+/* Description of how to add a range */\n+\"You can add entries for different times of day by using the ➕.\" = \"You can add entries for different times of day by using the ➕.\";\n+\n+/* Information about insulin model (1: app name) */\n+\"You can choose how %1$@ measures rapid acting insulin's peak activity according to one of these two insulin models.\" = \"You can choose how %1$@ measures rapid acting insulin's peak activity according to one of these two insulin models.\";\n+\n+/* Description of how to edit setting */\n+\"You can edit a setting by tapping into any line item.\" = \"You can edit a setting by tapping into any line item.\";\n+\n+/* Description of how to edit setting */\n+\"You can edit the setting by tapping into the line item.\" = \"You can edit the setting by tapping into the line item.\";\n+\n+/* Information about basal rates */\n+\"Your Basal Rate of insulin is the number of units per hour that you want to use to cover your background insulin needs.\" = \"Your Basal Rate of insulin is the number of units per hour that you want to use to cover your background insulin needs.\";\n+\n+\n+/* Button text to close a modal\n+   Text to close informational page */\n+\"Close\" = \"Close\";\n+\n+/* Details for missing data error when carb effects are missing */\n+\"Carb effects\" = \"Carb effects\";\n+\n+/* The title of the carb ratios schedule screen\n+   The title text for the carb ratio schedule */\n+\"Carb Ratios\" = \"Carb Ratios\";\n+\n+/* Title for mini-modal to add a new schedule entry */\n+\"New Entry\" = \"New Entry\";\n+\n+/* Title text for the zero basal rate warning */\n+\"No Basal Insulin\" = \"No Basal Insulin\";\n+\n+/*Button text to confirm adding a new schedule item*/\n+\"Add\"=\"Add\";\n+\n+/* Information about maximum basal rate (1: app name) */\n+\"Maximum Basal Rate is the maximum automatically adjusted basal rate that %1$@ is allowed to enact to help reach your correction range.\" = \"Maximum Basal Rate is the maximum automatically adjusted basal rate that %1$@ is allowed to enact to help reach your correction range.\";\n+\n+\n+/* Information about maximum bolus (1: app name) */\n+\"Maximum Bolus is the highest bolus amount that you will allow %1$@ to recommend at one time to cover carbs or bring down high glucose.\" = \"Maximum Bolus is the highest bolus amount that you will allow %1$@ to recommend at one time to cover carbs or bring down high glucose.\";\n+\n+/* Information about maximum automated insulin on board (1: app name) */\n+\"This setting will also determine a safety limit for automatic dosing. %1$@ will limit automatic delivery to keep the amount of active insulin below twice your maximum bolus.\" = \"This setting will also determine a safety limit for automatic dosing. %1$@ will limit automatic delivery to keep the amount of active insulin below twice your maximum bolus.\";\n+\n+/* Disclaimer */\n+\"Work with your healthcare provider to choose a value that is higher than your highest scheduled basal rate, but as conservative or aggressive as you feel comfortable.\" = \"Work with your healthcare provider to choose a value that is higher than your highest scheduled basal rate, but as conservative or aggressive as you feel comfortable.\";\n+\n+/* Information about typical maximum basal rates */\n+\"Some users choose a value 2, 3, or 4 times their highest scheduled basal rate.\" = \"Some users choose a value 2, 3, or 4 times their highest scheduled basal rate.\";\n+\n+/* Title text for crossed thresholds guardrail warning */\n+\"Delivery Limits\" = \"Delivery Limits\";\n+\n+/* Information about delivery limits */\n+\"Delivery Limits are safety guardrails for your insulin delivery.\" = \"Delivery Limits are safety guardrails for your insulin delivery.\";\n+\n+/* The text for the custom preset disable button */\n+\"Disable Preset\" = \"Disable Preset\";\n+\n+/* Description of insulin sensitivity factor */\n+\"Your Insulin Sensitivity Factor (ISF) is the drop in glucose expected from one unit of insulin.\" = \"Your Insulin Sensitivity Factor (ISF) is the drop in glucose expected from one unit of insulin.\";\n+\n+/* Information about max number of basal rates (1: app name) (2: maximum schedule entry count) */\n+\"%1$@ supports 1 to %2$@ rates per day.\" = \"%1$@ supports 1 to %2$@ rates per day.\";\n+\n+/* Information about basal rate scheduling */\n+\"The schedule starts at midnight and cannot contain a rate of 0 U/hr.\" = \"The schedule starts at midnight and cannot contain a rate of 0 U/hr.\";\n+\n+/* Text for edit button\n+   The title for the enabled custom preset editing screen */\n+\"Edit\" = \"Edit\";\n+\n+/* Text for dismiss button\n+   Text for done button\n+   Video player done button label */\n+\"Done\" = \"Done\";\n+\n+/* Title for support section */\n+\"Support\" = \"Support\";\n+\n+/* Support button for Therapy Settings */\n+\"Get help with Therapy Settings\" = \"Get help with Therapy Settings\";\n+\n+/*Label for displaying time-related information*/\n+\"Time\"=\"Time\";\n+\n+/* No comment provided by engineer. */\n+\"Food Type\" = \"Food Type\";\n+\n+/* The text indicating Total for Daily Schedule Basal */\n+\"Total\" = \"Total\";\n+\n+/* Premeal override preset title */\n+\"🍽 Pre-Meal\" = \"🍽 Pre-Meal\";\n+\n+/* The title of the action used when rejecting the the amount of carbohydrates entered. */\n+\"No, edit amount\" = \"No, edit amount\";\n+\n+/* The title of the cell indicating a generic custom preset is enabled */\n+\"Custom Preset\" = \"Custom Preset\";\n+\n+/* The text for the override history */\n+\"History\" = \"History\";\n+\n+/* Title for override history view */\n+\"Override History\" = \"Override History\";\n+\n+/* Footer text for editing an enabled custom preset (1: preset name) */\n+\"Edits persist only until the preset is disabled. The default settings of %@ will not be affected.\" = \"Edits persist only until the preset is disabled. The default settings of %@ will not be affected.\";\n+\n+/* The button text for enabling a temporary override */\n+\"Enable\" = \"Enable\";\n+\n+/* The button text for confirming the setting */\n+\"Confirm Setting\" = \"Confirm Setting\";\n+\n+/* title for summary description section */\n+\"Review and Save Settings\" = \"Review and Save Settings\";\n+\n+/* Description of how to interact with summary screen */\n+\"Review your therapy settings below. If you’d like to edit any of these settings, tap Back to go back to that screen.\" = \"Review your therapy settings below. If you’d like to edit any of these settings, tap Back to go back to that screen.\";\n+\n+/* Description of how to interact with summary screen */\n+\"If these settings look good to you, tap Save Settings to continue.\" = \"If these settings look good to you, tap Save Settings to continue.\";\n+\n+/* Button text to return to editing a schedule after from alert popup when some schedule values are outside the recommended range\n+   Text for go back action on confirmation alert */\n+\"Go Back\" = \"Go Back\";\n+\n+\n+/* Back navigation button title */\n+\"Back\" = \"Back\";\n+\n+/* Title text for the high basal rate warning */\n+\"High Basal Rate\" = \"High Basal Rate\";\n+\n+/* Title text for the high carb ratio warning */\n+\"High Carb Ratio\" = \"High Carb Ratio\";\n+\n+/* Title text for the high correction value warning */\n+\"High Correction Value\" = \"High Correction Value\";\n+\n+/* Title text for the high glucose safety limit warning */\n+\"High Glucose Safety Limit\" = \"High Glucose Safety Limit\";\n+\n+/* Title text for the high insulin sensitivity warning */\n+\"High Insulin Sensitivity\" = \"High Insulin Sensitivity\";\n+\n+/* Title text for high maximum basal rate warning */\n+\"High Maximum Basal Rate\" = \"High Maximum Basal Rate\";\n+\n+/* Title text for high maximum bolus warning */\n+\"High Maximum Bolus\" = \"High Maximum Bolus\";\n+\n+/* Title text for the low pre-meal value warning */\n+\"High Pre-Meal Value\" = \"High Pre-Meal Value\";\n+\n+/* Title text for the high workout value warning */\n+\"High Workout Value\" = \"High Workout Value\";\n+\n+/* Descriptive text for workout correction range override */\n+\"Temporarily raise your glucose target before, during, or after physical activity to reduce the risk of low glucose events.\" = \"Temporarily raise your glucose target before, during, or after physical activity to reduce the risk of low glucose events.\";\n+\n+\"com.loudnate.LoopKit.errorAlertActionTitle\"=\"OK\";"
+    },
+    {
+      "sha": "319b808f834ca7585bd9cdb52b14b3a0353a55a8",
+      "filename": "LoopKitUI/Resources/zh-Hans.lproj/InsulinKit.strings",
+      "status": "modified",
+      "additions": 4,
+      "deletions": 0,
+      "changes": 4,
+      "blob_url": "https://github.com/rebelning/LoopKit/blob/5f91d07960adfc599a5ca69b4541a9297b307574/LoopKitUI%2FResources%2Fzh-Hans.lproj%2FInsulinKit.strings",
+      "raw_url": "https://github.com/rebelning/LoopKit/raw/5f91d07960adfc599a5ca69b4541a9297b307574/LoopKitUI%2FResources%2Fzh-Hans.lproj%2FInsulinKit.strings",
+      "contents_url": "https://api.github.com/repos/rebelning/LoopKit/contents/LoopKitUI%2FResources%2Fzh-Hans.lproj%2FInsulinKit.strings?ref=5f91d07960adfc599a5ca69b4541a9297b307574",
+      "patch": "@@ -22,3 +22,7 @@\n /* Class = \"UINavigationItem\"; title = \"Insulin Delivery\"; ObjectID = \"vls-EW-uwI\"; */\n \"vls-EW-uwI.title\" = \"已输注胰岛素\";\n \n+/* Class = \"UISegmentedControl\"; TyZ-xm-mVN.segmentTitles[2] = \"Non-Pump Insulin\"; ObjectID = \"TyZ-xm-mVN\"; */\n+\"TyZ-xm-mVN.segmentTitles[2]\" = \"非泵胰岛素\";\n+\n+"
+    },
+    {
+      "sha": "056c8ee304f47a325ecb7418d3eab612761fb1c8",
+      "filename": "LoopKitUI/Resources/zh-Hans.lproj/Localizable.strings",
+      "status": "modified",
+      "additions": 271,
+      "deletions": 0,
+      "changes": 271,
+      "blob_url": "https://github.com/rebelning/LoopKit/blob/5f91d07960adfc599a5ca69b4541a9297b307574/LoopKitUI%2FResources%2Fzh-Hans.lproj%2FLocalizable.strings",
+      "raw_url": "https://github.com/rebelning/LoopKit/raw/5f91d07960adfc599a5ca69b4541a9297b307574/LoopKitUI%2FResources%2Fzh-Hans.lproj%2FLocalizable.strings",
+      "contents_url": "https://api.github.com/repos/rebelning/LoopKit/contents/LoopKitUI%2FResources%2Fzh-Hans.lproj%2FLocalizable.strings?ref=5f91d07960adfc599a5ca69b4541a9297b307574",
+      "patch": "@@ -94,6 +94,10 @@\n /* Button title to delete all objects */\n \"Delete All\" = \"删除所有\";\n \n+\n+/* Delete values for Pre-Meal, inactivates Pre-Meal icon*/\n+\"Delete\" = \"删除\";\n+\n /* Title text for crossed thresholds guardrail warning */\n \"Delivery Limits\" = \"输注限制\";\n \n@@ -256,3 +260,270 @@\n /* Title for the workout override range */\n \"Workout\" = \"锻炼/运动模式\";\n \n+/* Therapy Settings screen title */\n+\"Therapy Settings\" = \"治疗设置\";\n+\n+/* Title text for glucose safety limit */\n+\"Glucose Safety Limit\" = \"血糖安全限制\";\n+\n+/* Information about target range */\n+\"If you've used a CGM before, you're likely familiar with target range as a wide range of values you'd like for your glucose notification alerts, such as 70-180 mg/dL or 90-200 mg/dL.\" = \"如果您以前使用过CGM，您可能熟悉目标范围，这是您希望血糖通知警报达到的一系列数值，例如70-180 mg/dL或90-200 mg/dL。\";\n+\n+/* Information about differences between target range and correction range */\n+\"A Correction Range is different. This will be a narrower range.\" = \"修正范围是不同的，这将是一个更窄的范围。\";\n+\n+/* Information about correction range format (1: app name) */\n+\"For this range, choose the specific glucose value (or range of values) that you want %1$@ to aim for in adjusting your basal insulin.\" = \"对于这个范围，请选择您希望 %1$@ 在调整基础胰岛素时达到的具体血糖值（或数值范围）。\";\n+\n+/* Disclaimer */\n+\"Your healthcare provider can help you choose a Correction Range that's right for you.\" = \"您的医疗提供者可以帮助您选择适合您的校正范围。\";\n+\n+/* Guardrail info text format */\n+\"It can be set as low as %1$@. It can be set as high as %2$@.\" = \"它可以设置为最低 %1$@。它可以设置为最高 %2$@。\";\n+\n+/* Information about pre-meal range format (1: app name) */\n+\"Your Pre-Meal Range should be the glucose value (or range of values) you want %1$@ to target by the time you take your first bite of your meal. This range will be in effect when you activate the Pre-Meal Preset button.\" = \"您的餐前范围应该是您希望 %1$@ 在您吃第一口饭时达到的血糖值（或数值范围）。此范围将在您激活餐前预设按钮时生效。\";\n+\n+/* Information about pre-meal range relative to correction range\n+   Information about workout range relative to correction range */\n+\"This will typically be\" = \"这通常是\";\n+\n+/* Information about pre-meal range relative to correction range */\n+\"than your Correction Range.\" = \"比您的校正范围更低。\";\n+\n+\n+/* Information about pre-meal range relative to correction range */\n+\" lower \" = \"较低\";\n+\n+/* Information about workout range relative to correction range */\n+\" higher \" = \"较高\";\n+\n+/* Lower bound pre-meal information text */\n+\"your Glucose Safety Limit\" = \"您的血糖安全限制\";\n+\n+/* Descriptive text for pre-meal correction range override */\n+\"Temporarily lower your glucose target before a meal to impact post-meal glucose spikes.\" = \"在饭前临时降低您的血糖目标，以影响饭后的血糖峰值。\";\n+\n+\n+/* Title text for multi-value pre-meal value warning */\n+\"Pre-Meal Values\" = \"餐前数值\";\n+\n+\n+/* Title text for multi-value workout value warning */\n+\"Workout Values\" = \"运动数值\";\n+\n+/* Title text for the low insulin sensitivity warning */\n+\"Low Insulin Sensitivity\" = \"低胰岛素敏感性\";\n+\n+/* Title text for low maximum basal rate warning */\n+\"Low Maximum Basal Rate\" = \"最大基础率过低\";\n+\n+/* Title text for low maximum bolus warning */\n+\"Low Maximum Bolus\" = \"最大胰岛素注射量过低\";\n+\n+/* Title text for the low pre-meal value warning */\n+\"Low Pre-Meal Value\" = \"餐前值过低\";\n+\n+/* Title text for the low workout value warning */\n+\"Low Workout Value\" = \"运动值过低\";\n+\n+/* Alert title for confirming basal rates outside the recommended range */\n+\"Save Basal Rates?\" = \"保存基础率？\";\n+\n+/* Alert title for confirming carb ratios outside the recommended range */\n+\"Save Carb Ratios?\" = \"保存碳水化合物比例？\";\n+\n+/* Alert title for confirming correction ranges outside the recommended range */\n+\"Save Correction Range(s)?\" = \"保存校正范围？\";\n+\n+/* Alert title for confirming delivery limits outside the recommended range */\n+\"Save Delivery Limits?\" = \"保存输送限制？\";\n+\n+/* Alert title for confirming a glucose safety limit outside the recommended range */\n+\"Save Glucose Safety Limit?\" = \"保存血糖安全限制？\";\n+\n+/* Alert title for confirming insulin sensitivities outside the recommended range */\n+\"Save Insulin Sensitivities?\" = \"保存胰岛素敏感性？\";\n+\n+/* Alert title for confirming pre-meal range overrides outside the recommended range */\n+\"Save Pre-Meal Range?\" = \"保存餐前范围？\";\n+\n+/* Alert title for confirming workout range overrides outside the recommended range */\n+\"Save Workout Range?\" = \"保存运动范围？\";\n+\n+/* The button text during saving on a configuration page */\n+\"Saving...\" = \"正在保存...\";\n+\n+/* Description of how to add a ratio */\n+\"You can add different carb ratios for different times of day by using the ➕.\" = \"您可以使用 ➕ 为一天中的不同时间添加不同的碳水化合物比例。\";\n+\n+/* Description of how to add a ratio */\n+\"You can add different insulin sensitivities for different times of day by using the ➕.\" = \"您可以使用 ➕ 为一天中的不同时间添加不同的胰岛素敏感性。\";\n+\n+/* Description of how to add a configuration range */\n+\"You can add different ranges for different times of day by using the ➕.\" = \"您可以使用 ➕ 为一天中的不同时间添加不同的范围。\";\n+\n+/* Description of how to add a range */\n+\"You can add entries for different times of day by using the ➕.\" = \"您可以使用 ➕ 为一天中的不同时间添加条目。\";\n+\n+/* Information about insulin model (1: app name) */\n+\"You can choose how %1$@ measures rapid acting insulin's peak activity according to one of these two insulin models.\" = \"您可以选择 %1$@ 如何根据以下两种胰岛素模型之一来测量速效胰岛素的峰值活性。\";\n+\n+/* Description of how to edit setting */\n+\"You can edit a setting by tapping into any line item.\" = \"您可以点击任何项目来编辑设置。\";\n+\n+/* Description of how to edit setting */\n+\"You can edit the setting by tapping into the line item.\" = \"您可以点击项目来编辑设置。\";\n+\n+/* Information about basal rates */\n+\"Your Basal Rate of insulin is the number of units per hour that you want to use to cover your background insulin needs.\" = \"您的基础胰岛素率是您希望每小时使用的单位数，以满足您的基础胰岛素需求。\";\n+\n+/* Button text to close a modal\n+   Text to close informational page */\n+\"Close\" = \"关闭\";\n+\n+/* Details for missing data error when carb effects are missing */\n+\"Carb effects\" = \"碳水化合物效应\";\n+\n+/* The title of the carb ratios schedule screen\n+   The title text for the carb ratio schedule */\n+\"Carb Ratios\" = \"碳水化合物比例\";\n+\n+/* Title for mini-modal to add a new schedule entry */\n+\"New Entry\" = \"新增\";\n+\n+/* Title text for the zero basal rate warning */\n+\"No Basal Insulin\" = \"无基础胰岛素\";\n+\n+/*Button text to confirm adding a new schedule item*/\n+\"Add\"=\"添加\";\n+\n+/* Information about maximum basal rate (1: app name) */\n+\"Maximum Basal Rate is the maximum automatically adjusted basal rate that %1$@ is allowed to enact to help reach your correction range.\" = \"最大基础率是 %1$@ 允许执行的最大自动调整基础率，以帮助达到您的校正范围。\";\n+\n+/* Information about maximum bolus (1: app name) */\n+\"Maximum Bolus is the highest bolus amount that you will allow %1$@ to recommend at one time to cover carbs or bring down high glucose.\" = \"最大胰岛素注射量是您允许 %1$@ 一次推荐的最高注射量，用于覆盖碳水化合物或降低高血糖。\";\n+\n+/* Information about maximum automated insulin on board (1: app name) */\n+\"This setting will also determine a safety limit for automatic dosing. %1$@ will limit automatic delivery to keep the amount of active insulin below twice your maximum bolus.\" = \"此设置还将确定自动给药的安全限制。%1$@ 将限制自动输送，以使活性胰岛素的量保持在最大胰岛素注射量的两倍以下。\";\n+\n+/* Disclaimer */\n+\"Work with your healthcare provider to choose a value that is higher than your highest scheduled basal rate, but as conservative or aggressive as you feel comfortable.\" = \"请与您的医疗提供者合作，选择一个高于您最高计划基础率的值，但该值可以根据您的舒适程度选择保守或激进。\";\n+\n+/* Information about typical maximum basal rates */\n+\"Some users choose a value 2, 3, or 4 times their highest scheduled basal rate.\" = \"有些用户选择高于其最高计划基础率2倍、3倍或4倍的值。\";\n+\n+/* Title text for crossed thresholds guardrail warning */\n+\"Delivery Limits\" = \"输注限制\";\n+\n+/* Information about delivery limits */\n+\"Delivery Limits are safety guardrails for your insulin delivery.\" = \"输注限制是胰岛素输送的安全范围。\";\n+\n+/* The text for the custom preset disable button */\n+\"Disable Preset\" = \"禁用预设\";\n+\n+/* Description of insulin sensitivity factor */\n+\"Your Insulin Sensitivity Factor (ISF) is the drop in glucose expected from one unit of insulin.\" = \"您的胰岛素敏感性因子（ISF）是预期每单位胰岛素引起的血糖下降值。\";\n+\n+/* Information about max number of basal rates (1: app name) (2: maximum schedule entry count) */\n+\"%1$@ supports 1 to %2$@ rates per day.\" = \"%1$@ 支持每天 1 到 %2$@ 个基础率。\";\n+\n+/* Information about basal rate scheduling */\n+\"The schedule starts at midnight and cannot contain a rate of 0 U/hr.\" = \"计划从午夜开始，且不能包含 0 U/小时的基础率。\";\n+\n+/* Text for edit button\n+   The title for the enabled custom preset editing screen */\n+\"Edit\" = \"编辑\";\n+\n+/* Text for dismiss button\n+   Text for done button\n+   Video player done button label */\n+\"Done\" = \"完成\";\n+\n+/* Title for support section */\n+\"Support\" = \"支持\";\n+\n+/* Support button for Therapy Settings */\n+\"Get help with Therapy Settings\" = \"获取治疗设置帮助\";\n+\n+/*Label for displaying time-related information*/\n+\"Time\"=\"时间\";\n+\n+/* Label for displaying food type information */\n+\"Food Type\" = \"食物类型\";\n+\n+/* The text indicating Total for Daily Schedule Basal */\n+\"Total\" = \"总计\";\n+\n+/* Premeal override preset title */\n+\"🍽 Pre-Meal\" = \"🍽 餐前\";\n+\n+/* The title of the action used when rejecting the the amount of carbohydrates entered. */\n+\"No, edit amount\" = \"不，编辑数量\";\n+\n+/* The title of the cell indicating a generic custom preset is enabled */\n+\"Custom Preset\" = \"自定义预设\";\n+\n+/* The text for the override history */\n+\"History\" = \"历史记录\";\n+\n+/* Title for override history view */\n+\"Override History\" = \"覆盖历史\";\n+\n+/* Footer text for editing an enabled custom preset (1: preset name) */\n+\"Edits persist only until the preset is disabled. The default settings of %@ will not be affected.\" = \"编辑仅在预设启用期间有效。%@ 的默认设置不会受到影响。\";\n+\n+/* The button text for enabling a temporary override */\n+\"Enable\" = \"启用\";\n+\n+/* The button text for confirming the setting */\n+\"Confirm Setting\" = \"确认设置\";\n+\n+/* title for summary description section */\n+\"Review and Save Settings\" = \"查看并保存设置\";\n+\n+/* Description of how to interact with summary screen */\n+\"Review your therapy settings below. If you’d like to edit any of these settings, tap Back to go back to that screen.\" = \"请查看以下治疗设置。如果您想编辑这些设置，请点击“返回”返回到对应的屏幕。\";\n+\n+/* Description of how to interact with summary screen */\n+\"If these settings look good to you, tap Save Settings to continue.\" = \"如果这些设置看起来不错，请点击“保存设置”继续。\";\n+\n+/* Button text to return to editing a schedule after from alert popup when some schedule values are outside the recommended range\n+   Text for go back action on confirmation alert */\n+\"Go Back\" = \"返回\";\n+\n+\n+/* Back navigation button title */\n+\"Back\" = \"返回\";\n+\n+/* Title text for the high basal rate warning */\n+\"High Basal Rate\" = \"基础率过高\";\n+\n+/* Title text for the high carb ratio warning */\n+\"High Carb Ratio\" = \"碳水化合物比例过高\";\n+\n+/* Title text for the high correction value warning */\n+\"High Correction Value\" = \"校正值过高\";\n+\n+/* Title text for the high glucose safety limit warning */\n+\"High Glucose Safety Limit\" = \"血糖安全限值过高\";\n+\n+/* Title text for the high insulin sensitivity warning */\n+\"High Insulin Sensitivity\" = \"胰岛素敏感性过高\";\n+\n+/* Title text for high maximum basal rate warning */\n+\"High Maximum Basal Rate\" = \"最大基础率过高\";\n+\n+/* Title text for high maximum bolus warning */\n+\"High Maximum Bolus\" = \"最大胰岛素注射量过高\";\n+\n+/* Title text for the low pre-meal value warning */\n+\"High Pre-Meal Value\" = \"餐前值过高\";\n+\n+/* Title text for the high workout value warning */\n+\"High Workout Value\" = \"运动值过高\";\n+\n+/* Descriptive text for workout correction range override */\n+\"Temporarily raise your glucose target before, during, or after physical activity to reduce the risk of low glucose events.\" = \"在体育活动前、期间或之后临时提高您的血糖目标，以降低低血糖事件的风险。\";\n+\n+\"com.loudnate.LoopKit.errorAlertActionTitle\"=\"确定\";"
+    },
+    {
+      "sha": "e69990aeeb264f278e89395dd1f8b4b84323928d",
+      "filename": "LoopKitUI/Views/InsulinTypeChooser.swift",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1,
+      "changes": 2,
+      "blob_url": "https://github.com/rebelning/LoopKit/blob/5f91d07960adfc599a5ca69b4541a9297b307574/LoopKitUI%2FViews%2FInsulinTypeChooser.swift",
+      "raw_url": "https://github.com/rebelning/LoopKit/raw/5f91d07960adfc599a5ca69b4541a9297b307574/LoopKitUI%2FViews%2FInsulinTypeChooser.swift",
+      "contents_url": "https://api.github.com/repos/rebelning/LoopKit/contents/LoopKitUI%2FViews%2FInsulinTypeChooser.swift?ref=5f91d07960adfc599a5ca69b4541a9297b307574",
+      "patch": "@@ -33,7 +33,7 @@ public struct InsulinTypeChooser: View {\n                             .renderingMode(.template)\n                             .resizable()\n                             .scaledToFit()\n-                            .foregroundColor(Color(frameworkColor: insulinType.brandName))\n+                            .foregroundColor(Color(frameworkColor: insulinType.brandIconName))\n                         Image(frameworkImage: \"vial\")\n                             .resizable()\n                             .scaledToFit()"
+    },
+    {
+      "sha": "6e34a8f206caf1c23028c8d9b18bd02aa59ec03d",
+      "filename": "LoopKitUI/Views/ScheduleEditor.swift",
+      "status": "modified",
+      "additions": 27,
+      "deletions": 4,
+      "changes": 31,
+      "blob_url": "https://github.com/rebelning/LoopKit/blob/5f91d07960adfc599a5ca69b4541a9297b307574/LoopKitUI%2FViews%2FScheduleEditor.swift",
+      "raw_url": "https://github.com/rebelning/LoopKit/raw/5f91d07960adfc599a5ca69b4541a9297b307574/LoopKitUI%2FViews%2FScheduleEditor.swift",
+      "contents_url": "https://api.github.com/repos/rebelning/LoopKit/contents/LoopKitUI%2FViews%2FScheduleEditor.swift?ref=5f91d07960adfc599a5ca69b4541a9297b307574",
+      "patch": "@@ -307,24 +307,47 @@ struct ScheduleEditor<Value: Equatable, ValueContent: View, ValuePicker: View, A\n         return true\n     }\n \n+//    private var initialNewScheduleItem: RepeatingScheduleValue<Value> {\n+//        assert(scheduleItems.count <= scheduleItemLimit)\n+//\n+//        if scheduleItems.isEmpty {\n+//            return RepeatingScheduleValue(startTime: .hours(0), value: defaultFirstScheduleItemValue)\n+//        }\n+//\n+//        if scheduleItems.last!.startTime == .hours(23.5) {\n+//            let firstItemFollowedByOpening = scheduleItems.adjacentPairs().first(where: { item, next in\n+//                next.startTime - item.startTime > .minutes(30)\n+//            })!.0\n+//            return RepeatingScheduleValue(\n+//                startTime: firstItemFollowedByOpening.startTime + .minutes(30),\n+//                value: firstItemFollowedByOpening.value\n+//            )\n+//        } else {\n+//            return RepeatingScheduleValue(\n+//                startTime: scheduleItems.last!.startTime + .minutes(30),\n+//                value: scheduleItems.last!.value\n+//            )\n+//        }\n+//    }\n+    //new schedule \n     private var initialNewScheduleItem: RepeatingScheduleValue<Value> {\n         assert(scheduleItems.count <= scheduleItemLimit)\n \n         if scheduleItems.isEmpty {\n             return RepeatingScheduleValue(startTime: .hours(0), value: defaultFirstScheduleItemValue)\n         }\n \n-        if scheduleItems.last!.startTime == .hours(23.5) {\n+        if scheduleItems.last!.startTime == .hours(23) {\n             let firstItemFollowedByOpening = scheduleItems.adjacentPairs().first(where: { item, next in\n-                next.startTime - item.startTime > .minutes(30)\n+                next.startTime - item.startTime > .hours(1)\n             })!.0\n             return RepeatingScheduleValue(\n-                startTime: firstItemFollowedByOpening.startTime + .minutes(30),\n+                startTime: firstItemFollowedByOpening.startTime + .hours(1),\n                 value: firstItemFollowedByOpening.value\n             )\n         } else {\n             return RepeatingScheduleValue(\n-                startTime: scheduleItems.last!.startTime + .minutes(30),\n+                startTime: scheduleItems.last!.startTime + .hours(1),\n                 value: scheduleItems.last!.value\n             )\n         }"
+    },
+    {
+      "sha": "d4211c7d861d24bbaf460bc342f3698ae0ee74ea",
+      "filename": "LoopKitUI/Views/ScheduleItemPicker.swift",
+      "status": "modified",
+      "additions": 8,
+      "deletions": 2,
+      "changes": 10,
+      "blob_url": "https://github.com/rebelning/LoopKit/blob/5f91d07960adfc599a5ca69b4541a9297b307574/LoopKitUI%2FViews%2FScheduleItemPicker.swift",
+      "raw_url": "https://github.com/rebelning/LoopKit/raw/5f91d07960adfc599a5ca69b4541a9297b307574/LoopKitUI%2FViews%2FScheduleItemPicker.swift",
+      "contents_url": "https://api.github.com/repos/rebelning/LoopKit/contents/LoopKitUI%2FViews%2FScheduleItemPicker.swift?ref=5f91d07960adfc599a5ca69b4541a9297b307574",
+      "patch": "@@ -30,10 +30,16 @@ struct ScheduleItemPicker<Value, ValuePicker: View>: View {\n             HStack {\n                 Spacer()\n                 HStack(spacing: 0) {\n+//                    TimePicker(\n+//                        offsetFromMidnight: self.$item.startTime,\n+//                        bounds: 0...TimeInterval(hours: 23.5),\n+//                        stride: .hours(0.5),\n+//                        isTimeExcluded: { !self.isTimeSelectable($0) }\n+//                    )\n                     TimePicker(\n                         offsetFromMidnight: self.$item.startTime,\n-                        bounds: 0...TimeInterval(hours: 23.5),\n-                        stride: .hours(0.5),\n+                        bounds: 0...TimeInterval(hours: 23),\n+                        stride: .hours(1),\n                         isTimeExcluded: { !self.isTimeSelectable($0) }\n                     )\n                     .frame(width: geometry.size.width / 3)"
+    }
+  ]
+}

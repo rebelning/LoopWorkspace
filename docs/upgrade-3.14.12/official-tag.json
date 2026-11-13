@@ -1,0 +1,10 @@
+{
+  "ref": "refs/tags/v3.14.12",
+  "node_id": "MDM6UmVmMTk3OTU2ODYzOnJlZnMvdGFncy92My4xNC4xMg==",
+  "url": "https://api.github.com/repos/LoopKit/LoopWorkspace/git/refs/tags/v3.14.12",
+  "object": {
+    "sha": "9f1d5cbc688cb5d8011b913c5ed1575796a2961e",
+    "type": "tag",
+    "url": "https://api.github.com/repos/LoopKit/LoopWorkspace/git/tags/9f1d5cbc688cb5d8011b913c5ed1575796a2961e"
+  }
+}

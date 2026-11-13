@@ -1,0 +1,14 @@
+ LoopKit Example/zh-Hans.lproj/Localizable.strings  |   7 +-
+ LoopKit.xcodeproj/project.pbxproj                  |   2 +-
+ LoopKit/InsulinKit/InsulinType.swift               |  17 ++
+ LoopKit/Resources/Base.lproj/Localizable.strings   | 125 ++++++++++
+ .../Resources/zh-Hans.lproj/Localizable.strings    | 123 ++++++++++
+ LoopKitUI/CarbKit/DatePickerRow.swift              |   2 +-
+ LoopKitUI/CarbKit/FoodTypeRow.swift                |   2 +-
+ LoopKitUI/Resources/Base.lproj/Localizable.strings | 271 +++++++++++++++++++++
+ .../Resources/zh-Hans.lproj/InsulinKit.strings     |   4 +
+ .../Resources/zh-Hans.lproj/Localizable.strings    | 271 +++++++++++++++++++++
+ LoopKitUI/Views/InsulinTypeChooser.swift           |   2 +-
+ LoopKitUI/Views/ScheduleEditor.swift               |  31 ++-
+ LoopKitUI/Views/ScheduleItemPicker.swift           |  10 +-
+ 13 files changed, 853 insertions(+), 14 deletions(-)

@@ -1,0 +1,61 @@
+    Failed to clone 'Carthage/Checkouts/xcconfigs'. Retry scheduled
+    Cloning into '/Users/terminal/Library/Developer/Xcode/DerivedData/LoopWorkspace-aihunpoxpbtikeavyixxbteiuqvf/SourcePackages/checkouts/Base32/Carthage/Checkouts/xcconfigs'...
+    fatal: unable to access 'https://github.com/jspahrsummers/xcconfigs.git/': Failed to connect to github.com port 443 after 75005 ms: Couldn't connect to server
+    fatal: clone of 'https://github.com/jspahrsummers/xcconfigs.git' into submodule path '/Users/terminal/Library/Developer/Xcode/DerivedData/LoopWorkspace-aihunpoxpbtikeavyixxbteiuqvf/SourcePackages/checkouts/Base32/Carthage/Checkouts/xcconfigs' failed
+    Failed to clone 'Carthage/Checkouts/xcconfigs' a second time, aborting
+Checking out 1.0.1 of package ‘analytics-connector-ios’
+
+Checking out stream-entry (c67b750) of package ‘ZIPFoundation’
+
+Checking out main (ca8e2ce) of package ‘NightscoutKit’
+
+Creating working copy of package ‘Amplitude-iOS’
+
+Checking out master (e7869c4) of package ‘mixpanel-swift’
+
+Checking out 8e4022f2852d77240d0a17482cbfe325354aac70 of package ‘OneTimePassword’
+Couldn’t update repository submodules:
+    Submodule 'Carthage/Checkouts/Base32' (https://github.com/mattrubin/Base32.git) registered for path 'Carthage/Checkouts/Base32'
+    Submodule 'Carthage/Checkouts/xcconfigs' (https://github.com/xcconfigs/xcconfigs.git) registered for path 'Carthage/Checkouts/xcconfigs'
+    Cloning into '/Users/terminal/Library/Developer/Xcode/DerivedData/LoopWorkspace-aihunpoxpbtikeavyixxbteiuqvf/SourcePackages/checkouts/OneTimePassword/Carthage/Checkouts/Base32'...
+    fatal: unable to access 'https://github.com/mattrubin/Base32.git/': Error in the HTTP2 framing layer
+    fatal: clone of 'https://github.com/mattrubin/Base32.git' into submodule path '/Users/terminal/Library/Developer/Xcode/DerivedData/LoopWorkspace-aihunpoxpbtikeavyixxbteiuqvf/SourcePackages/checkouts/OneTimePassword/Carthage/Checkouts/Base32' failed
+    Failed to clone 'Carthage/Checkouts/Base32'. Retry scheduled
+    Cloning into '/Users/terminal/Library/Developer/Xcode/DerivedData/LoopWorkspace-aihunpoxpbtikeavyixxbteiuqvf/SourcePackages/checkouts/OneTimePassword/Carthage/Checkouts/xcconfigs'...
+    fatal: unable to access 'https://github.com/xcconfigs/xcconfigs.git/': Failed to connect to github.com port 443 after 75004 ms: Couldn't connect to server
+    fatal: clone of 'https://github.com/xcconfigs/xcconfigs.git' into submodule path '/Users/terminal/Library/Developer/Xcode/DerivedData/LoopWorkspace-aihunpoxpbtikeavyixxbteiuqvf/SourcePackages/checkouts/OneTimePassword/Carthage/Checkouts/xcconfigs' failed
+    Failed to clone 'Carthage/Checkouts/xcconfigs'. Retry scheduled
+    Cloning into '/Users/terminal/Library/Developer/Xcode/DerivedData/LoopWorkspace-aihunpoxpbtikeavyixxbteiuqvf/SourcePackages/checkouts/OneTimePassword/Carthage/Checkouts/Base32'...
+    fatal: unable to access 'https://github.com/mattrubin/Base32.git/': Failed to connect to github.com port 443 after 75060 ms: Couldn't connect to server
+    fatal: clone of 'https://github.com/mattrubin/Base32.git' into submodule path '/Users/terminal/Library/Developer/Xcode/DerivedData/LoopWorkspace-aihunpoxpbtikeavyixxbteiuqvf/SourcePackages/checkouts/OneTimePassword/Carthage/Checkouts/Base32' failed
+    Failed to clone 'Carthage/Checkouts/Base32' a second time, aborting
+
+Creating working copy of package ‘MKRingProgressView’
+
+Checking out master (660888a) of package ‘MKRingProgressView’
+
+Checking out main (7ec0f89) of package ‘Amplitude-iOS’
+
+Creating working copy of package ‘CryptoSwift’
+
+Creating working copy of package ‘WTScoutKit’
+
+Creating working copy of package ‘TidepoolKit’
+
+Checking out 1.9.0 of package ‘CryptoSwift’
+
+Creating working copy of package ‘SwiftCharts’
+
+Checking out master (49c428b) of package ‘WTScoutKit’
+
+Checking out dev (5c92b4f) of package ‘TidepoolKit’
+
+Checking out master (c354c19) of package ‘SwiftCharts’
+
+fatalError
+2026-11-14 00:00:24.633 xcodebuild[96713:3665537] Writing error result bundle to /var/folders/d4/c4rvp6c95c3160r3ynh349mc0000gn/T/ResultBundle_2026-14-11_00-00-0024.xcresult
+xcodebuild: error: Could not resolve package dependencies:
+  fatalError
+  Couldn’t update repository submodules:
+  Couldn’t update repository submodules:
+

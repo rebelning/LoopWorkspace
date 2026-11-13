@@ -1,0 +1,3238 @@
+diff --git a/Common/Base.lproj/Localizable.strings b/Common/Base.lproj/Localizable.strings
+new file mode 100644
+index 00000000..e0fb9dff
+--- /dev/null
++++ b/Common/Base.lproj/Localizable.strings
+@@ -0,0 +1,24 @@
++/* The format string for the app name and version number. (1: bundle name)(2: bundle version) */
++"%1$@ v%2$@" = "%1$@ v%2$@";
++
++/* Title of the user activity for adding carbs */
++"Add Carb Entry" = "Add Carb Entry";
++
++/* The short unit display string for decibles */
++"dB" = "dB";
++
++/* The short unit display string for grams */
++"g" = "g";
++
++/* The short unit display string for milligrams of glucose per decilter */
++"mg/dL" = "mg/dL";
++
++/* The short unit display string for millimoles of glucose per liter */
++"mmol/L" = "mmol/L";
++
++/* Format string for combining localized numeric value and unit. (1: numeric value)(2: unit) */
++"QUANTITY_VALUE_AND_UNIT" = "%1$@ %2$@";
++
++/* The short unit display string for international units of insulin */
++"U" = "U";
++
+diff --git a/Common/zh-Hans.lproj/Localizable.strings b/Common/zh-Hans.lproj/Localizable.strings
+index 62b18b0e..d4695819 100644
+--- a/Common/zh-Hans.lproj/Localizable.strings
++++ b/Common/zh-Hans.lproj/Localizable.strings
+@@ -43,3 +43,4 @@
+ /* Unit string for a count of calendar weeks */
+ "Weeks" = "周";
+ 
++
+diff --git a/Loop.xcodeproj/project.pbxproj b/Loop.xcodeproj/project.pbxproj
+index 11819516..e84abfa4 100644
+--- a/Loop.xcodeproj/project.pbxproj
++++ b/Loop.xcodeproj/project.pbxproj
+@@ -7,6 +7,9 @@
+ 	objects = {
+ 
+ /* Begin PBXBuildFile section */
++		133544552C5DFAEE00BF3DA6 /* RepeatingTimer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 133544542C5DFAEE00BF3DA6 /* RepeatingTimer.swift */; };
++		1335445A2C5E00C600BF3DA6 /* 1-millisecond-of-silence.caf in Resources */ = {isa = PBXBuildFile; fileRef = 133544592C5E00C600BF3DA6 /* 1-millisecond-of-silence.caf */; };
++		1335445C2C5E084200BF3DA6 /* ApplicationManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1335445B2C5E084200BF3DA6 /* ApplicationManager.swift */; };
+ 		1419606428D9550400BA86E0 /* LoopKitUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 437AFEE6203688CF008C4892 /* LoopKitUI.framework */; };
+ 		1419606928D9554E00BA86E0 /* LoopKitUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 437AFEE6203688CF008C4892 /* LoopKitUI.framework */; };
+ 		1419606A28D955BC00BA86E0 /* MockKitUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = C101947127DD473C004E7EB8 /* MockKitUI.framework */; };
+@@ -743,6 +746,10 @@
+ /* End PBXCopyFilesBuildPhase section */
+ 
+ /* Begin PBXFileReference section */
++		133544542C5DFAEE00BF3DA6 /* RepeatingTimer.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = RepeatingTimer.swift; sourceTree = "<group>"; };
++		133544592C5E00C600BF3DA6 /* 1-millisecond-of-silence.caf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "1-millisecond-of-silence.caf"; sourceTree = "<group>"; };
++		1335445B2C5E084200BF3DA6 /* ApplicationManager.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ApplicationManager.swift; sourceTree = "<group>"; };
++		13B65A882C36AACA00A27921 /* zh-Hans */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "zh-Hans"; path = "zh-Hans.lproj/Localizable.strings"; sourceTree = "<group>"; };
+ 		142CB7582A60BF2E0075748A /* EditMode.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = EditMode.swift; sourceTree = "<group>"; };
+ 		142CB75A2A60BFC30075748A /* FavoriteFoodsView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = FavoriteFoodsView.swift; sourceTree = "<group>"; };
+ 		1452F4A82A851C9400F8B9E4 /* AddEditFavoriteFoodViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddEditFavoriteFoodViewModel.swift; sourceTree = "<group>"; };
+@@ -1826,6 +1833,30 @@
+ /* End PBXFrameworksBuildPhase section */
+ 
+ /* Begin PBXGroup section */
++		133544562C5E002A00BF3DA6 /* Resources */ = {
++			isa = PBXGroup;
++			children = (
++			);
++			path = Resources;
++			sourceTree = "<group>";
++		};
++		133544572C5E00C600BF3DA6 /* Resources */ = {
++			isa = PBXGroup;
++			children = (
++				133544582C5E00C600BF3DA6 /* sounds */,
++			);
++			name = Resources;
++			path = Loop/Resources;
++			sourceTree = "<group>";
++		};
++		133544582C5E00C600BF3DA6 /* sounds */ = {
++			isa = PBXGroup;
++			children = (
++				133544592C5E00C600BF3DA6 /* 1-millisecond-of-silence.caf */,
++			);
++			path = sounds;
++			sourceTree = "<group>";
++		};
+ 		14B1736128AED9EC006CCD7C /* Loop Widget Extension */ = {
+ 			isa = PBXGroup;
+ 			children = (
+@@ -1967,6 +1998,7 @@
+ 		43776F831B8022E90074EA36 = {
+ 			isa = PBXGroup;
+ 			children = (
++				133544572C5E00C600BF3DA6 /* Resources */,
+ 				C18A491122FCC20B00FDA733 /* Scripts */,
+ 				4FF4D0FA1E1834BD00846527 /* Common */,
+ 				43776F8E1B8022E90074EA36 /* Loop */,
+@@ -2007,6 +2039,7 @@
+ 		43776F8E1B8022E90074EA36 /* Loop */ = {
+ 			isa = PBXGroup;
+ 			children = (
++				133544562C5E002A00BF3DA6 /* Resources */,
+ 				C16DA84022E8E104008624C2 /* Plugins */,
+ 				7D7076651FE06EE4004AC8EA /* Localizable.strings */,
+ 				7D7076511FE06EE1004AC8EA /* InfoPlist.strings */,
+@@ -2181,6 +2214,8 @@
+ 		43E344A01B9E144300C85C07 /* Extensions */ = {
+ 			isa = PBXGroup;
+ 			children = (
++				1335445B2C5E084200BF3DA6 /* ApplicationManager.swift */,
++				133544542C5DFAEE00BF3DA6 /* RepeatingTimer.swift */,
+ 				A98556842493F901000FD662 /* AlertStore+SimulatedCoreData.swift */,
+ 				C1D289B422F90A52003FFBD9 /* BasalDeliveryState.swift */,
+ 				A9F703722489BC8500C98AD8 /* CarbStore+SimulatedCoreData.swift */,
+@@ -3236,7 +3271,6 @@
+ 					43A9437D1B926B7B0051FA24 = {
+ 						CreatedOnToolsVersion = 7.0;
+ 						LastSwiftMigration = 1020;
+-						ProvisioningStyle = Automatic;
+ 						SystemCapabilities = {
+ 							com.apple.ApplicationGroups.iOS = {
+ 								enabled = 0;
+@@ -3362,6 +3396,7 @@
+ 			buildActionMask = 2147483647;
+ 			files = (
+ 				C13255D6223E7BE2008AF50C /* BolusProgressTableViewCell.xib in Resources */,
++				1335445A2C5E00C600BF3DA6 /* 1-millisecond-of-silence.caf in Resources */,
+ 				C1EE9E812A38D0FB0064784A /* BuildDetails.plist in Resources */,
+ 				43FCBBC21E51710B00343C1B /* LaunchScreen.storyboard in Resources */,
+ 				B405E35A24D2B1A400DD058D /* HUDAssets.xcassets in Resources */,
+@@ -3709,6 +3744,7 @@
+ 				E95D380524EADF78005E2F50 /* GlucoseStoreProtocol.swift in Sources */,
+ 				43E3449F1B9D68E900C85C07 /* StatusTableViewController.swift in Sources */,
+ 				B42D124328D371C400E43D22 /* AlertMuter.swift in Sources */,
++				1335445C2C5E084200BF3DA6 /* ApplicationManager.swift in Sources */,
+ 				A96DAC242838325900D94E38 /* DiagnosticLog.swift in Sources */,
+ 				A9CBE45A248ACBE1008E7BA2 /* DosingDecisionStore+SimulatedCoreData.swift in Sources */,
+ 				A9C62D8A2331703100535612 /* ServicesManager.swift in Sources */,
+@@ -3733,6 +3769,7 @@
+ 				1DB1065124467E18005542BD /* AlertManager.swift in Sources */,
+ 				1D9650C82523FBA100A1370B /* DeviceDataManager+BolusEntryViewModelDelegate.swift in Sources */,
+ 				43C0944A1CACCC73001F6403 /* NotificationManager.swift in Sources */,
++				133544552C5DFAEE00BF3DA6 /* RepeatingTimer.swift in Sources */,
+ 				149A28E42A8A63A700052EDF /* FavoriteFoodDetailView.swift in Sources */,
+ 				1DDE274024AEA4F200796622 /* NotificationsCriticalAlertPermissionsView.swift in Sources */,
+ 				A9A056B524B94123007CF06D /* CriticalEventLogExportViewModel.swift in Sources */,
+@@ -4327,6 +4364,7 @@
+ 				C1E693CC29C786E200410918 /* pt-BR */,
+ 				C1FDCBFD29C786F90056E652 /* sk */,
+ 				C192C60029C78711001EFEA6 /* vi */,
++				13B65A882C36AACA00A27921 /* zh-Hans */,
+ 			);
+ 			name = Localizable.strings;
+ 			sourceTree = "<group>";
+@@ -5135,7 +5173,7 @@
+ 				CODE_SIGN_IDENTITY = "$(LOOP_CODE_SIGN_IDENTITY_DEBUG)";
+ 				CODE_SIGN_STYLE = "$(LOOP_CODE_SIGN_STYLE)";
+ 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+-				DEVELOPMENT_TEAM = "$(LOOP_DEVELOPMENT_TEAM)";
++				DEVELOPMENT_TEAM = 8FA26U74B9;
+ 				FRAMEWORK_SEARCH_PATHS = "$(inherited)";
+ 				INFOPLIST_FILE = Loop/Info.plist;
+ 				LD_RUNPATH_SEARCH_PATHS = (
+@@ -5164,7 +5202,7 @@
+ 				CODE_SIGN_ENTITLEMENTS = "$(LOOP_ENTITLEMENTS)";
+ 				CODE_SIGN_IDENTITY = "$(LOOP_CODE_SIGN_IDENTITY_RELEASE)";
+ 				CODE_SIGN_STYLE = "$(LOOP_CODE_SIGN_STYLE)";
+-				DEVELOPMENT_TEAM = "$(LOOP_DEVELOPMENT_TEAM)";
++				DEVELOPMENT_TEAM = 8FA26U74B9;
+ 				FRAMEWORK_SEARCH_PATHS = "$(inherited)";
+ 				INFOPLIST_FILE = Loop/Info.plist;
+ 				LD_RUNPATH_SEARCH_PATHS = (
+@@ -5188,9 +5226,9 @@
+ 			buildSettings = {
+ 				ASSETCATALOG_COMPILER_COMPLICATION_NAME = Complication;
+ 				CODE_SIGN_ENTITLEMENTS = "WatchApp Extension/WatchApp Extension.entitlements";
+-				CODE_SIGN_IDENTITY = "$(LOOP_CODE_SIGN_IDENTITY_DEBUG)";
+-				CODE_SIGN_STYLE = "$(LOOP_CODE_SIGN_STYLE)";
+-				DEVELOPMENT_TEAM = "$(LOOP_DEVELOPMENT_TEAM)";
++				CODE_SIGN_IDENTITY = "Apple Development";
++				CODE_SIGN_STYLE = Automatic;
++				DEVELOPMENT_TEAM = 8FA26U74B9;
+ 				FRAMEWORK_SEARCH_PATHS = "";
+ 				INFOPLIST_FILE = "WatchApp Extension/Info.plist";
+ 				LD_RUNPATH_SEARCH_PATHS = (
+@@ -5198,9 +5236,9 @@
+ 					"@executable_path/Frameworks",
+ 					"@executable_path/../../Frameworks",
+ 				);
+-				PRODUCT_BUNDLE_IDENTIFIER = "$(MAIN_APP_BUNDLE_IDENTIFIER).LoopWatch.watchkitextension";
++				PRODUCT_BUNDLE_IDENTIFIER = com.8FA26U74B9.loopkit.Loop.LoopWatch.watchkitextension;
+ 				PRODUCT_NAME = "$(TARGET_NAME)";
+-				PROVISIONING_PROFILE_SPECIFIER = "$(LOOP_PROVISIONING_PROFILE_SPECIFIER_WATCHAPP_EXTENSION_DEBUG)";
++				PROVISIONING_PROFILE_SPECIFIER = "";
+ 				SDKROOT = watchos;
+ 				SKIP_INSTALL = YES;
+ 				SWIFT_INSTALL_OBJC_HEADER = NO;
+@@ -5215,9 +5253,9 @@
+ 			buildSettings = {
+ 				ASSETCATALOG_COMPILER_COMPLICATION_NAME = Complication;
+ 				CODE_SIGN_ENTITLEMENTS = "WatchApp Extension/WatchApp Extension.entitlements";
+-				CODE_SIGN_IDENTITY = "$(LOOP_CODE_SIGN_IDENTITY_RELEASE)";
+-				CODE_SIGN_STYLE = "$(LOOP_CODE_SIGN_STYLE)";
+-				DEVELOPMENT_TEAM = "$(LOOP_DEVELOPMENT_TEAM)";
++				CODE_SIGN_IDENTITY = "Apple Development";
++				CODE_SIGN_STYLE = Automatic;
++				DEVELOPMENT_TEAM = 8FA26U74B9;
+ 				FRAMEWORK_SEARCH_PATHS = "";
+ 				INFOPLIST_FILE = "WatchApp Extension/Info.plist";
+ 				LD_RUNPATH_SEARCH_PATHS = (
+@@ -5225,9 +5263,9 @@
+ 					"@executable_path/Frameworks",
+ 					"@executable_path/../../Frameworks",
+ 				);
+-				PRODUCT_BUNDLE_IDENTIFIER = "$(MAIN_APP_BUNDLE_IDENTIFIER).LoopWatch.watchkitextension";
++				PRODUCT_BUNDLE_IDENTIFIER = com.8FA26U74B9.loopkit.Loop.LoopWatch.watchkitextension;
+ 				PRODUCT_NAME = "$(TARGET_NAME)";
+-				PROVISIONING_PROFILE_SPECIFIER = "$(LOOP_PROVISIONING_PROFILE_SPECIFIER_WATCHAPP_EXTENSION_RELEASE)";
++				PROVISIONING_PROFILE_SPECIFIER = "";
+ 				SDKROOT = watchos;
+ 				SKIP_INSTALL = YES;
+ 				SWIFT_INSTALL_OBJC_HEADER = NO;
+diff --git a/Loop.xcodeproj/project.xcworkspace/xcshareddata/swiftpm/Package.resolved b/Loop.xcodeproj/project.xcworkspace/xcshareddata/swiftpm/Package.resolved
+new file mode 100644
+index 00000000..3ae53add
+--- /dev/null
++++ b/Loop.xcodeproj/project.xcworkspace/xcshareddata/swiftpm/Package.resolved
+@@ -0,0 +1,33 @@
++{
++  "originHash" : "c4cada90348e9cd61ccdc1fdd95d021f037913f127c30ed5678702f19c1b75db",
++  "pins" : [
++    {
++      "identity" : "mkringprogressview",
++      "kind" : "remoteSourceControl",
++      "location" : "https://github.com/maxkonovalov/MKRingProgressView.git",
++      "state" : {
++        "branch" : "master",
++        "revision" : "660888aab1d2ab0ed7eb9eb53caec12af4955fa7"
++      }
++    },
++    {
++      "identity" : "swiftcharts",
++      "kind" : "remoteSourceControl",
++      "location" : "https://github.com/ivanschuetz/SwiftCharts",
++      "state" : {
++        "branch" : "master",
++        "revision" : "c354c1945bb35a1f01b665b22474f6db28cba4a2"
++      }
++    },
++    {
++      "identity" : "zipfoundation",
++      "kind" : "remoteSourceControl",
++      "location" : "https://github.com/LoopKit/ZIPFoundation.git",
++      "state" : {
++        "branch" : "stream-entry",
++        "revision" : "ad465ee2545392153a64c0976d6e59227d0c1c70"
++      }
++    }
++  ],
++  "version" : 3
++}
+diff --git a/Loop/AppDelegate.swift b/Loop/AppDelegate.swift
+index ebb05d5c..52056aca 100644
+--- a/Loop/AppDelegate.swift
++++ b/Loop/AppDelegate.swift
+@@ -8,6 +8,7 @@
+ 
+ import UIKit
+ import LoopKit
++import BackgroundTasks
+ 
+ final class AppDelegate: UIResponder, UIApplicationDelegate, WindowProvider {
+     var window: UIWindow?
+@@ -26,6 +27,16 @@ final class AppDelegate: UIResponder, UIApplicationDelegate, WindowProvider {
+ 
+         loopAppManager.initialize(windowProvider: self, launchOptions: launchOptions)
+         loopAppManager.launch()
++        // MARK: - registerBackgroundProcessingTask
++        let registered  = DeviceDataManager.registerBackgroundProcessingTask { task in
++                    let deviceDataManager = self.loopAppManager.getDeviceDataManager()
++                    deviceDataManager.handleBackgroundProcessingTask(task)
++        }
++        if registered {
++            NSLog("Background processing task registered successfully.")
++        } else {
++            NSLog("Failed to register background processing task.")
++        }
+         return loopAppManager.isLaunchComplete
+     }
+ 
+@@ -43,6 +54,9 @@ final class AppDelegate: UIResponder, UIApplicationDelegate, WindowProvider {
+ 
+     func applicationDidEnterBackground(_ application: UIApplication) {
+         log.default(#function)
++        let deviceDataManager = self.loopAppManager.getDeviceDataManager()
++        deviceDataManager.scheduleBackgroundProcessingTask()
++
+     }
+ 
+     func applicationWillEnterForeground(_ application: UIApplication) {
+@@ -103,4 +117,21 @@ final class AppDelegate: UIResponder, UIApplicationDelegate, WindowProvider {
+     func application(_ application: UIApplication, supportedInterfaceOrientationsFor window: UIWindow?) -> UIInterfaceOrientationMask {
+         return loopAppManager.supportedInterfaceOrientations
+     }
++    
++    // MARK: - UIApplicationDelegate - performFetchWithCompletionHandler
++    func application(_ application: UIApplication, performFetchWithCompletionHandler completionHandler: @escaping (UIBackgroundFetchResult) -> Void) {
++            log.default("Performing background fetch")
++            loopAppManager.performFetch { result in
++                switch result {
++                case .newData:
++                    completionHandler(.newData)
++                case .noData:
++                    completionHandler(.noData)
++                case .failed:
++                    completionHandler(.failed)
++                @unknown default:
++                    completionHandler(.failed)
++                }
++            }
++        }
+ }
+diff --git a/Loop/Base.lproj/Localizable.strings b/Loop/Base.lproj/Localizable.strings
+index fd9d1fe6..9125c7f3 100644
+--- a/Loop/Base.lproj/Localizable.strings
++++ b/Loop/Base.lproj/Localizable.strings
+@@ -58,6 +58,9 @@
+ /* The string format describing active carbohydrates. (1: localized glucose value description) */
+ "Active Carbohydrates: %@" = "Active Carbohydrates: %@";
+ 
++/* Title describing quantity of still-absorbing carbohydrates */
++"Active Carbs" = "Active Carbs";
++
+ /* The title of the Insulin On-Board graph */
+ "Active Insulin" = "Active Insulin";
+ 
+@@ -87,9 +90,6 @@
+ /* Confirmation message for deleting a service */
+ "Are you sure you want to delete this service?" = "Are you sure you want to delete this service?";
+ 
+-/* The title of the section containing algorithm settings */
+-"Algorithm Settings" = "Algorithm Settings";
+-
+ /* The title of the amplitude API key credential */
+ "API Key" = "API Key";
+ 
+@@ -141,6 +141,18 @@
+ /* Description of the prediction input effect for carbohydrates. (1: The glucose unit string) */
+ "Carbs Absorbed (g) ÷ Carb Ratio (g/U) × Insulin Sensitivity (%1$@/U)" = "Carbs Absorbed (g) ÷ Carb Ratio (g/U) × Insulin Sensitivity (%1$@/U)";
+ 
++/* Title for card displaying carb entry and bolus recommendation */
++"Bolus Summary" = "Bolus Summary";
++
++/* Title for card displaying carb entry and bolus recommendation */
++"Recommended Bolus" = "Recommended Bolus";
++
++/* Button text to begin entering a bolus */
++"Enter Bolus" = "Enter Bolus";
++
++/* Button text prompting manual glucose entry on bolus screen */
++"Enter Fingerstick Glucose" = "Enter Fingerstick Glucose";
++
+ /* The notification alert describing a low pump battery */
+ "Change the pump battery immediately" = "Change the pump battery immediately";
+ 
+@@ -159,6 +171,10 @@
+ /* The title text for the looping enabled switch cell */
+ "Closed Loop" = "Closed Loop";
+ 
++/* The description text for the looping enabled switch cell when closed loop is not allowed because the sensor is inactive */
++"Closed Loop requires an active CGM Sensor Session" = "Closed Loop requires an active CGM Sensor Session";
++
++
+ /* The title of the action used to dismiss an error alert */
+ "com.loudnate.LoopKit.errorAlertActionTitle" = "OK";
+ 
+@@ -339,6 +355,7 @@
+ /* Accessibility hint describing recommended bolus units */
+ "Recommended Bolus: %@ Units" = "Recommended Bolus: %@ Units";
+ 
++
+ /* Details for missing data error when reservoir data is missing */
+ "Reservoir" = "Reservoir";
+ 
+@@ -375,6 +392,9 @@
+ /* The subtitle of the cell displaying an action to resume insulin delivery */
+ "Tap to Resume" = "Tap to Resume";
+ 
++/* The subtitle of the cell displaying an action to add a manually measurement glucose value */
++"Tap to Add" = "Tap to Add";
++
+ /* Subtitle description of Walsh insulin model setting */
+ "The legacy model used by Loop, allowing customization of action duration." = "The legacy model used by Loop, allowing customization of action duration.";
+ 
+@@ -393,9 +413,453 @@
+ /* Title of insulin model setting */
+ "Walsh" = "Walsh";
+ 
++/* Label for manual glucose entry row on bolus screen */
++"Fingerstick Glucose" = "Fingerprik blodsukker";
++
+ /* Explanation of suspend threshold */
+ "When current or forecasted glucose is below the suspend threshold, Loop will not recommend a bolus, and will always recommend a temporary basal rate of 0 units per hour." = "When current or forecasted glucose is below the suspend threshold, Loop will not recommend a bolus, and will always recommend a temporary basal rate of 0 units per hour.";
+ 
+ /* The label of the workout mode toggle button */
+ "Workout Targets" = "Workout Targets";
+ 
++/* Title for bolus screen notice when glucose data is missing or stale */
++"No Recent Glucose Data" = "No Recent Glucose Data";
++
++/* The title of the cell indicating that there is no recent glucose */
++"No Recent Glucose" = "No Recent Glucose";
++
++/* Caption for bolus screen notice when glucose data is missing or stale */
++"Enter a blood glucose from a meter for a recommended bolus amount." = "Enter a blood glucose from a meter for a recommended bolus amount.";
++
++/* The title of the Dosing Strategy section in settings */
++"Dosing Strategy" = "Dosing Strategy";
++
++/* Title string for temp basal only dosing strategy */
++"Temp Basal Only" = "Temp Basal Only";
++
++/* Description string for temp basal only dosing strategy */
++"Loop will set temporary basal rates to increase and decrease insulin delivery." = "Loop will set temporary basal rates to increase and decrease insulin delivery.";
++
++/* Title string for automatic bolus dosing strategy */
++"Automatic Bolus" = "Automatic Bolus";
++
++/* Description string for automatic bolus dosing strategy */
++"Loop will automatically bolus when insulin needs are above scheduled basal, and will use temporary basal rates when needed to reduce insulin delivery below scheduled basal." = "Loop will automatically bolus when insulin needs are above scheduled basal, and will use temporary basal rates when needed to reduce insulin delivery below scheduled basal.";
++
++
++/* Alert Permissions button text
++   Title of alert management screen */
++"Alert Management" = "Alert Management";
++
++/* Alert Permissions button text
++   Notification & Critical Alert Permissions screen title */
++"Alert Permissions" = "Alert Permissions";
++
++
++
++/* Alert Permissions descriptive text (1: app name) */
++"Notifications give you important %1$@ app information without requiring you to open the app." = "Notifications give you important %1$@ app information without requiring you to open the app.";
++
++/* Alert Permissions descriptive text (1: app name) */
++"Notifications give you important %1$@ app information without requiring you to open the app.\n\nKeep these turned ON in your phone’s settings to ensure you receive %1$@ Notifications, Critical Alerts, and Time Sensitive Notifications." = "Notifications give you important %1$@ app information without requiring you to open the app.\n\nKeep these turned ON in your phone’s settings to ensure you receive %1$@ Notifications, Critical Alerts, and Time Sensitive Notifications.";
++
++/* Description of missed meal notifications. */
++"When enabled, Loop can notify you when it detects a meal that wasn't logged." = "When enabled, Loop can notify you when it detects a meal that wasn't logged.";
++
++/* Manage Permissions in Settings button text */
++"Manage Permissions in Settings" = "Manage Permissions in Settings";
++
++
++/* Notification Delivery Status text */
++"Notification Delivery" = "Notification Delivery";
++
++/* Notifications Status text */
++"Notifications" = "Notifications";
++
++/* Critical Alerts Status text */
++"Critical Alerts" = "Critical Alerts";
++
++/* Time Sensitive Status text */
++"Time Sensitive Notifications" = "Time Sensitive Notifications";
++
++/* Section title for Support
++   The title of the support section in settings */
++"Support" = "Support";
++
++/* Get help with Alert Permissions support button text */
++"Get help with Alert Permissions" = "Get help with Alert Permissions";
++
++/* Immediate Delivery status text */
++"Immediate" = "Immediate";
++
++/* text on */
++"On" = "On";
++
++/* text off */
++"Off" = "Off";
++
++/* Title text for button to Therapy Settings */
++"Therapy Settings" = "Therapy Settings";
++
++/* Navigation Link Title for Usage Data Sharing */
++"Usage Data Sharing" = "Usage Data Sharing";
++
++/* Title in UsageDataPrivacyPreferenceView for no sharing */
++"No Sharing" = "No Sharing";
++
++/* Title on UsageDataPrivacyPreferenceView */
++"Share Data" = "Share Data";
++
++/* Title in UsageDataPrivacyPreferenceView for shareInstallationStatsOnly */
++"Share Version Only" = "Share Version Only";
++
++/* Navigation link title for Submit Bug Report */
++"Submit Bug Report" = "Submit Bug Report";
++
++/* Error message for reservoir view when reservoir empty
++   Status highlight message for emptyReservoir alarm.
++   Status highlight that a pump is out of insulin. */
++"No Insulin" = "No Insulin";
++
++/* Status highlight that insulin delivery was suspended. */
++"Insulin Suspended" = "Insulin Suspended";
++
++/* Error message for reservoir view during general pod fault
++   Status highlight when communications with the pod haven't happened recently. */
++"Signal Loss" = "Signal Loss";
++
++
++/* Navigation title for algorithms experiments screen
++   The title of the Algorithm Experiments section in settings */
++"Algorithm Experiments" = "Algorithm Experiments";
++
++/* Algorithm Experiments description. */
++"Algorithm Experiments are optional modifications to the Loop Algorithm. These modifications are less tested than the standard Loop Algorithm, so please use carefully." = "Algorithm Experiments are optional modifications to the Loop Algorithm. These modifications are less tested than the standard Loop Algorithm, so please use carefully.";
++
++/* The title of the section containing algorithm settings */
++"Algorithm Settings" = "Algorithm Settings";
++
++/* Title for Glucose Based Partial Application toggle */
++"Enable Glucose Based Partial Application" = "Enable Glucose Based Partial Application";
++
++/* Title for Integral Retrospective Correction toggle */
++"Enable Integral Retrospective Correction" = "Enable Integral Retrospective Correction";
++
++/* No comment provided by engineer. */
++"Caution" = "Caution";
++
++/* Algorithm Experiments description second paragraph. */
++"In future versions of Loop these experiments may change, end up as standard parts of the Loop Algorithm, or be removed from Loop entirely. Please follow along in the Loop Zulip chat to stay informed of possible changes to these features." = "In future versions of Loop these experiments may change, end up as standard parts of the Loop Algorithm, or be removed from Loop entirely. Please follow along in the Loop Zulip chat to stay informed of possible changes to these features.";
++
++/* Title for glucose based partial application experiment description
++   Title of glucose based partial application experiment */
++"Glucose Based Partial Application" = "Glucose Based Partial Application";
++
++/* Title for integral retrospective correction experiment description
++   Title of integral retrospective correction experiment */
++"Integral Retrospective Correction" = "Integral Retrospective Correction";
++
++"Favorite Foods"="Favorite Foods";
++
++"Simplify Carb Entry"="Simplify Carb Entry";
++
++/* No comment provided by engineer. */
++"Selecting a favorite food in the carb entry screen automatically fills in the carb quantity, food type, and absorption time fields! Tap the add button below to create your first favorite food!" = "Selecting a favorite food in the carb entry screen automatically fills in the carb quantity, food type, and absorption time fields! Tap the add button below to create your first favorite food!";
++
++/* No comment provided by engineer. */
++"Add a new favorite food" = "Add a new favorite food";
++
++/* Title of the user activity for adding carbs */
++"Add Carb Entry" = "Add Carb Entry";
++
++/* No comment provided by engineer. */
++"Done" = "Done";
++
++/* Descriptive text for button to add CGM device */
++"Tap here to set up a CGM" = "Tap here to set up a CGM";
++
++/* Descriptive text for button to add pump device */
++"Tap here to set up a pump" = "Tap here to set up a pump";
++
++/* The descriptive text of the add service button in settings */
++"Tap here to set up a Service" = "Tap here to set up a Service";
++
++/* The title of the export critical event logs in support */
++"Export Critical Event Logs" = "Export Critical Event Logs";
++
++/* The export file name formatted string (1: timestamp) */
++"Export-%1$@" = "Export-%1$@";
++
++/* Settings app profile section */
++"App Profile" = "App Profile";
++
++/* remaining time in setting's profile expiration section */
++" remaining" = " remaining";
++
++/* Settings App Profile expiration view */
++"Profile Expiration" = "Profile Expiration";
++
++/* Time that profile expires */
++"Profile expires " = "Profile expires ";
++
++/* The title text for how to update */
++"How to update (LoopDocs)" = "How to update (LoopDocs)";
++
++/* Descriptive text for Therapy Settings */
++"Diabetes Treatment" = "Diabetes Treatment";
++
++/*Alert Permissions descriptive text*/
++"Alert Permissions and Mute Alerts"="Alert Permissions and Mute Alerts";
++
++/* Descriptive text for Insulin Pump */
++"Insulin Pump" = "Insulin Pump";
++
++
++/* Label for carb quantity entry row on carb entry screen */
++"Amount Consumed" = "Amount Consumed";
++
++/* Title of the button to begin lesson execution */
++"Continue" = "Continue";
++
++/* No comment provided by engineer. */
++"Save as favorite food" = "Save as favorite food";
++
++/* No comment provided by engineer. */
++"Choose Favorite:" = "Choose Favorite:";
++
++/* No comment provided by engineer. */
++"FAVORITE FOODS" = "FAVORITE FOODS";
++
++/* Title of the warning shown when a large meal was entered */
++"Large Meal Entered" = "Large Meal Entered";
++
++/* Alert body when entered carbohydrates is greater than threshold (1: entered quantity in grams) */
++"Did you intend to enter %1$@ grams as the amount of carbohydrates for this meal?" = "Did you intend to enter %1$@ grams as the amount of carbohydrates for this meal?";
++
++
++/* Alert message for a bolus too small validation error */
++"The bolus amount entered is smaller than the minimum deliverable." = "The bolus amount entered is smaller than the minimum deliverable.";
++
++/* Forecast explanation modal on bolus view */
++"The bolus dosing algorithm uses a more conservative estimate of forecasted blood glucose than what is used to adjust your basal rate.\n\nAs a result, your forecasted blood glucose after a bolus may still be higher than your target range." = "The bolus dosing algorithm uses a more conservative estimate of forecasted blood glucose than what is used to adjust your basal rate.\n\nAs a result, your forecasted blood glucose after a bolus may still be higher than your target range.";
++
++/* Alert message for an updated bolus recommendation */
++"The bolus recommendation has updated. Please reconfirm the bolus amount." = "The bolus recommendation has updated. Please reconfirm the bolus amount.";
++
++/* Subtitle description of Walsh insulin model setting */
++"The legacy model used by Loop, allowing customization of action duration." = "The legacy model used by Loop, allowing customization of action duration.";
++
++/* Alert body displayed for quantity greater than max (1: maximum quantity in grams) */
++"The maximum allowed amount is %@ grams." = "The maximum allowed amount is %@ grams.";
++
++/* Warning for simple bolus when carbohydrate entry is too large. (1: maximum carbohydrate entry) */
++"The maximum amount allowed is %1$@." = "The maximum amount allowed is %1$@.";
++
++/* Alert message for a maximum bolus validation error (1: max bolus value) */
++"The maximum bolus amount is %@ U." = "The maximum bolus amount is %@ U.";
++
++/* Body of the alert describing a maximum bolus validation error. (1: The localized max bolus value) */
++"The maximum bolus amount is %@ Units" = "The maximum bolus amount is %@ Units";
++
++/* Alert message for a missing maximum bolus setting error */
++"The maximum bolus setting must be configured before a bolus can be delivered." = "The maximum bolus setting must be configured before a bolus can be delivered.";
++
++/* Title for bolus screen notice when no bolus is recommended
++   Title for bolus screen warning when glucose is below suspend threshold, and a bolus is not recommended
++   Title for bolus screen warning when no bolus is recommended */
++"No Bolus Recommended" = "No Bolus Recommended";
++
++/* Alert title for a missing maximum bolus setting error */
++"No Maximum Bolus Configured" = "No Maximum Bolus Configured";
++
++/* Alert title for a missing pump error */
++"No Pump Configured" = "No Pump Configured";
++
++/* Title for bolus screen notice when pump data is missing or stale */
++"No Recent Pump Data" = "No Recent Pump Data";
++
++/* The title of the action used when rejecting the the amount of carbohydrates entered. */
++"No, edit amount" = "No, edit amount";
++
++* Bluetooth unavailable alert body. */
++"Loop has detected an issue with your Bluetooth settings, and will not work successfully until Bluetooth is enabled. You will not receive glucose readings, or be able to bolus." = "Loop has detected an issue with your Bluetooth settings, and will not work successfully until Bluetooth is enabled. You will not receive glucose readings, or be able to bolus.";
++
++/* Warning displayed when user is adding a meal from an missed meal notification */
++"Loop has detected an missed meal and estimated its size. Edit the carb amount to match the amount of any carbs you may have eaten." = "Loop has detected an missed meal and estimated its size. Edit the carb amount to match the amount of any carbs you may have eaten.";
++
++/* Bluetooth off background alert body. */
++"Loop will not work successfully until Bluetooth is enabled. You will not receive glucose readings, or be able to bolus." = "Loop will not work successfully until Bluetooth is enabled. You will not receive glucose readings, or be able to bolus.";
++
++/* Warning to ensure the carb entry is accurate during an override */
++"An active override is modifying your carb ratio and insulin sensitivity. If you don't want this to affect your bolus calculation and projected glucose, consider turning off the override." = "An active override is modifying your carb ratio and insulin sensitivity. If you don't want this to affect your bolus calculation and projected glucose, consider turning off the override.";
++
++/* Alert message for a carb entry persistence error */
++"An error occurred while trying to save your carb entry." = "An error occurred while trying to save your carb entry.";
++
++/* Alert message for a manual glucose entry persistence error */
++"An error occurred while trying to save your manual glucose entry." = "An error occurred while trying to save your manual glucose entry.";
++
++/* Invalid onboarding state */
++"An unexpected onboarding error state occurred." = "An unexpected onboarding error state occurred.";
++
++/* Alert message when glucose data returns while on bolus screen */
++"An updated bolus recommendation is available." = "An updated bolus recommendation is available.";
++
++/* The title of the view controller to create a new carb entry */
++"carb-entry-title-add" = "Add Carb Entry";
++
++/* Label for displaying food type information */
++"Food Type" = "Food Type";
++
++/* Caption for bolus screen notice when pump data is missing or stale */
++"Your pump data is stale. %1$@ cannot recommend a bolus amount." = "Your pump data is stale. %1$@ cannot recommend a bolus amount.";
++
++/* Alert title for closed loop off informational modal */
++"Closed Loop OFF" = "Closed Loop OFF";
++
++/* The description text for the looping enabled switch cell when onboarding is not complete */
++"Closed Loop requires Setup to be Complete" = "Closed Loop requires Setup to be Complete";
++
++/* Title for missed meal notifications toggle */
++"Missed Meal Notifications" = "Missed Meal Notifications";
++
++/* Bolus error description: missing maximum bolus in settings. */
++"Missing maximum allowed bolus in settings" = "Missing maximum allowed bolus in settings";
++
++/* The notification title for a meal that was possibly not logged in Loop. */
++"Possible Missed Meal" = "Possible Missed Meal";
++
++/* Title for sheet to enable/disable pre-meal on watch */
++"Pre-Meal" = "Pre-Meal";
++
++/*Title for sheet */
++"New Favorite Food"="New Favorite Food";
++
++/* Message presented in the status row instructing the user to tap this row to stop a bolus */
++"Tap to Stop" = "Tap to Stop";
++
++/* The title of the cell indicating a generic custom preset is enabled */
++"Custom Preset" = "Custom Preset";
++
++/* Caption for bolus screen notice when no bolus is recommended for the predicted glucose */
++"Based on your predicted glucose, no bolus is recommended." = "Based on your predicted glucose, no bolus is recommended.";
++
++/* Caption for bolus screen notice when glucose data is in the future */
++"Check your device time and/or remove any invalid data from Apple Health." = "Check your device time and/or remove any invalid data from Apple Health.";
++
++/* Title for bolus screen notice when glucose data is in the future */
++"Invalid Future Glucose" = "Invalid Future Glucose";
++
++/*Caption for bolus screen notice when no bolus is recommended due to prediction dropping below glucose safety limit*/
++"Your glucose is below or predicted to go below your glucose safety limit, %@."="Your glucose is below or predicted to go below your glucose safety limit, %@.";
++
++/* Alert title for an updated bolus recommendation */
++"Bolus Recommendation Updated" = "Bolus Recommendation Updated";
++
++"The maximum bolus amount is %@ U."="The maximum bolus amount is %@ U."
++
++/* Alert title for a bolus too small validation error */
++"Bolus Too Small" = "Bolus Too Small";
++
++/* Alert message for a missing pump error */
++"A pump must be configured before a bolus can be delivered." = "A pump must be configured before a bolus can be delivered.";
++
++/* Alert title for a carb entry persistence error */
++"Unable to Save Carb Entry" = "Unable to Save Carb Entry";
++
++/* Alert title for a manual glucose entry out of range error
++   Title for bolus screen warning when glucose entry is out of range */
++"Glucose Entry Out of Range" = "Glucose Entry Out of Range";
++
++"A manual glucose entry must be between %@ and %@."="A manual glucose entry must be between %@ and %@.";
++
++/* Alert title for a manual glucose entry persistence error */
++"Unable to Save Manual Glucose Entry" = "Unable to Save Manual Glucose Entry";
++
++/* The alert body for an error while canceling a bolus */
++"Unable to stop the bolus in progress. Move your iPhone closer to the pump and try again. Check your insulin delivery history for details, and monitor your glucose closely." = "Unable to stop the bolus in progress. Move your iPhone closer to the pump and try again. Check your insulin delivery history for details, and monitor your glucose closely.";
++
++/* Alert title when glucose data returns while on bolus screen */
++"Glucose Data Now Available" = "Glucose Data Now Available";
++
++/* Title for forecast explanation modal on bolus view */
++"Forecasted Glucose" = "Forecasted Glucose";
++
++/* Title of the prediction input effect for suspension of insulin delivery */
++"Suspension of Insulin Delivery" = "Suspension of Insulin Delivery";
++
++
++/* Description of the prediction input effect for suspension of insulin delivery */
++"Glucose effect of suspending insulin delivery" = "Glucose effect of suspending insulin delivery";
++
++/* Details for configuration error when glucose target range schedule is missing */
++"Glucose Target Range Schedule" = "Glucose Target Range Schedule";
++
++/* Button text to log a dose
++   Title for dose logging screen */
++"Log Dose" = "Log Dose";
++
++/* The title of the screen displaying a manually entered insulin dose */
++"Logged Insulin Dose" = "Logged Insulin Dose";
++
++/* Title for card to log dose */
++"Dose Summary" = "Dose Summary";
++
++/* Insulin type label */
++"Insulin Type" = "Insulin Type";
++
++/* Segmented button title for insulin delivery log event history */
++"Event History" = "Event History";
++
++"Non-Pump Insulin"="Non-Pump Insulin";
++
++/* Software update button link text */
++"Software Update" = "Software Update";
++
++/* The title of a target alert action specifying pre-meal targets duration for 1 hour or until the user enters carbs (whichever comes first). */
++"Until I enter carbs" = "Until I enter carbs";
++
++/* The title of a target alert action specifying workout targets duration until it is turned off by the user */
++"Until I turn off" = "Until I turn off";
++
++/* The title of the alert controller used to select a duration for pre-meal targets */
++"Use Pre-Meal Preset" = "Use Pre-Meal Preset";
++
++/* The title of the alert controller used to select a duration for workout targets */
++"Use Workout Preset" = "Use Workout Preset";
++
++/* Default alert dismissal
++   The button label of the action used to dismiss an error alert */
++"Dismiss" = "Dismiss";
++
++/* Status row title for premeal override enabled (leading space is to separate from symbol) */
++" Pre-meal Preset" = " Pre-meal Preset";
++
++"Carb Quantity"="Carb Quantity";
++
++"Name"="Name";
++
++/*placeholder*/
++"Apple"="Apple";
++
++/* Text for save button */
++"Save" = "Save";
++
++/* Button text to save carbs and/or manual glucose entry and deliver a bolus */
++"Save and Deliver" = "Save and Deliver";
++
++/* Button text to save carbs and/or manual glucose entry without a bolus */
++"Save without Bolusing" = "Save without Bolusing";
++
++/*Button text to deliver a bolus*/
++"Deliver"="Deliver";
++
++
++"WTScout Remote CGM" = "WTScout Remote CGM";
++
++"Apex DASH" = "Apex DASH";
++"Embecta DASH" = "Embecta DASH";
++
++
++
++
+diff --git a/Loop/Extensions/ApplicationManager.swift b/Loop/Extensions/ApplicationManager.swift
+new file mode 100644
+index 00000000..0f638d3b
+--- /dev/null
++++ b/Loop/Extensions/ApplicationManager.swift
+@@ -0,0 +1,91 @@
++import UIKit
++
++/// Class defines methods to allow running of closures when app comes to foreground or to background
++class ApplicationManager {
++
++    // MARK: - Private Properties
++    
++    /// List of closures to run when app enters background
++    private var closuresToRunWhenAppDidEnterBackground = [String : (() -> Void)]()
++    
++    /// List of closures to run when app enters foreground
++    private var closuresToRunWhenAppWillEnterForeground = [String : (() -> Void)]()
++    
++    // MARK: - Public Properties
++    
++    /// Access to shared instance of ApplicationManager
++    static let shared = ApplicationManager()
++    
++    // MARK: - Initializer
++    
++    /// Init is private to avoid creation
++    private init() {
++        // Setup notification handling
++        setupNotificationHandling()
++    }
++    
++    // MARK: - Public Functions
++    
++    /// Adds closure to run identified by key when app moves to background
++    ///
++    /// - Parameters:
++    ///   - key: Identifier key
++    ///   - closure: Closure to run
++    func addClosureToRunWhenAppDidEnterBackground(key: String, closure: @escaping () -> Void) {
++        closuresToRunWhenAppDidEnterBackground[key] = closure
++    }
++    
++    /// Adds closure to run identified by key when app moves to foreground
++    ///
++    /// - Parameters:
++    ///   - key: Identifier key
++    ///   - closure: Closure to run
++    func addClosureToRunWhenAppWillEnterForeground(key: String, closure: @escaping () -> Void) {
++        closuresToRunWhenAppWillEnterForeground[key] = closure
++    }
++    
++    
++    /// removes closure to run identified by key, when app moved to background
++    ///
++    /// closures are stored in a dictionary, key is the identifier
++    func removeClosureToRunWhenAppDidEnterBackground(key:String) {
++        closuresToRunWhenAppDidEnterBackground[key] = nil
++    }
++    
++    /// removes closure to run identified by key, when app moved to foreground
++    ///
++    /// closures are stored in a dictionary, key is the identifier
++    func removeClosureToRunWhenAppWillEnterForeground(key:String) {
++        closuresToRunWhenAppWillEnterForeground[key] = nil
++    }
++    
++ 
++    
++    
++    // MARK: - Private Helper Functions
++    
++    private func setupNotificationHandling() {
++        // Define notification center
++        let notificationCenter = NotificationCenter.default
++        
++        // Add observer for did enter background
++        notificationCenter.addObserver(self, selector: #selector(runWhenAppDidEnterBackground(_:)), name: UIApplication.didEnterBackgroundNotification, object: nil)
++        
++        // Add observer for will enter foreground
++        notificationCenter.addObserver(self, selector: #selector(runWhenAppWillEnterForeground(_:)), name: UIApplication.willEnterForegroundNotification, object: nil)
++    }
++    
++    @objc private func runWhenAppDidEnterBackground(_ : Notification) {
++        // Run the closures
++        for closure in closuresToRunWhenAppDidEnterBackground {
++            closure.value()
++        }
++    }
++
++    @objc private func runWhenAppWillEnterForeground(_ : Notification) {
++        // Run the closures
++        for closure in closuresToRunWhenAppWillEnterForeground {
++            closure.value()
++        }
++    }
++}
+diff --git a/Loop/Extensions/DeviceDataManager+DeviceStatus.swift b/Loop/Extensions/DeviceDataManager+DeviceStatus.swift
+index fbcf52b9..b6c411e9 100644
+--- a/Loop/Extensions/DeviceDataManager+DeviceStatus.swift
++++ b/Loop/Extensions/DeviceDataManager+DeviceStatus.swift
+@@ -85,6 +85,11 @@ extension DeviceDataManager {
+         } else if let url = cgmManager?.appURL,
+             UIApplication.shared.canOpenURL(url)
+         {
++            if let pluginIdentifier = cgmManager?.pluginIdentifier, pluginIdentifier == "WTScoutRemoteCGM" {
++                
++                return nil
++            }
++
+             return .openAppURL(url)
+         } else if let cgmManagerUI = (cgmManager as? CGMManagerUI) {
+             return .presentViewController(cgmManagerUI.settingsViewController(bluetoothProvider: bluetoothProvider, displayGlucosePreference: displayGlucosePreference, colorPalette: .default, allowDebugFeatures: FeatureFlags.allowDebugFeatures))
+diff --git a/Loop/Extensions/RepeatingTimer.swift b/Loop/Extensions/RepeatingTimer.swift
+new file mode 100644
+index 00000000..0011e51b
+--- /dev/null
++++ b/Loop/Extensions/RepeatingTimer.swift
+@@ -0,0 +1,63 @@
++import Foundation
++
++/// RepeatingTimer mimics the API of DispatchSourceTimer but in a way that prevents
++/// crashes that occur from calling resume multiple times on a timer that is
++/// already resumed (noted by https://github.com/SiftScience/sift-ios/issues/52
++///
++/// source : https://medium.com/over-engineering/a-background-repeating-timer-in-swift-412cecfd2ef9
++class RepeatingTimer {
++    
++    private let timeInterval: TimeInterval
++    
++    private var eventHandler: (() -> Void)?
++    
++    init(timeInterval: TimeInterval, eventHandler: @escaping (() -> Void)) {
++        self.timeInterval = timeInterval
++        self.eventHandler = eventHandler
++    }
++    
++    private lazy var timer: DispatchSourceTimer = {
++        let t = DispatchSource.makeTimerSource()
++        t.schedule(deadline: .now() + self.timeInterval, repeating: self.timeInterval)
++        t.setEventHandler(handler: { [weak self] in
++            if let eventHandler = self?.eventHandler {
++                eventHandler()
++            }
++        })
++        return t
++    }()
++    
++    private enum State {
++        case suspended
++        case resumed
++    }
++    
++    private var state: State = .suspended
++    
++    deinit {
++        timer.setEventHandler {}
++        timer.cancel()
++        /*
++         If the timer is suspended, calling cancel without resuming
++         triggers a crash. This is documented here https://forums.developer.apple.com/thread/15902
++         */
++        resume()
++        eventHandler = nil
++    }
++    
++    func resume() {
++        if state == .resumed {
++            timer.suspend()
++        }
++        state = .resumed
++        timer.resume()
++    }
++    
++    func suspend() {
++        if state == .suspended {
++            return
++        }
++        state = .suspended
++        timer.suspend()
++    }
++}
+diff --git a/Loop/Extensions/UIAlertController.swift b/Loop/Extensions/UIAlertController.swift
+index 3b83aa11..677b61cc 100644
+--- a/Loop/Extensions/UIAlertController.swift
++++ b/Loop/Extensions/UIAlertController.swift
+@@ -81,7 +81,7 @@ extension UIAlertController {
+ 
+         for availablePumpManager in availablePumpManagers {
+             addAction(UIAlertAction(
+-                title: availablePumpManager.localizedTitle,
++                title: NSLocalizedString(availablePumpManager.localizedTitle,comment: "Title for Pump manager option in the alert"),
+                 style: .default,
+                 handler: { (_) in
+                     selectionHandler(availablePumpManager.identifier)
+@@ -105,7 +105,7 @@ extension UIAlertController {
+         
+         for availableCGMManager in availableCGMManagers.sorted(by: {$0.localizedTitle < $1.localizedTitle}) {
+             addAction(UIAlertAction(
+-                title: availableCGMManager.localizedTitle,
++                title:NSLocalizedString(availableCGMManager.localizedTitle, comment:"Title for CGM manager option in the alert") ,
+                 style: .default,
+                 handler: { (_) in
+                     selectionHandler(availableCGMManager.identifier)
+diff --git a/Loop/Info.plist b/Loop/Info.plist
+index ddad5426..ef6d7cef 100644
+--- a/Loop/Info.plist
++++ b/Loop/Info.plist
+@@ -8,6 +8,7 @@
+ 	<string>$(APP_STORE_URL)</string>
+ 	<key>BGTaskSchedulerPermittedIdentifiers</key>
+ 	<array>
++		<string>com.loopkit.background-task.fetch-cgm-data</string>
+ 		<string>com.loopkit.background-task.critical-event-log.historical-export</string>
+ 	</array>
+ 	<key>CFBundleDevelopmentRegion</key>
+@@ -80,7 +81,9 @@
+ 	</array>
+ 	<key>UIBackgroundModes</key>
+ 	<array>
++		<string>audio</string>
+ 		<string>bluetooth-central</string>
++		<string>fetch</string>
+ 		<string>processing</string>
+ 		<string>remote-notification</string>
+ 	</array>
+diff --git a/Loop/Managers/DeviceDataManager.swift b/Loop/Managers/DeviceDataManager.swift
+index 2751f18f..63253592 100644
+--- a/Loop/Managers/DeviceDataManager.swift
++++ b/Loop/Managers/DeviceDataManager.swift
+@@ -14,6 +14,8 @@ import LoopCore
+ import LoopTestingKit
+ import UserNotifications
+ import Combine
++import AVFoundation
++import AudioToolbox
+ 
+ final class DeviceDataManager {
+ 
+@@ -238,6 +240,14 @@ final class DeviceDataManager {
+     // MARK: - Initialization
+ 
+     private(set) var loopManager: LoopDataManager!
++    
++    // MARK: - cgmFetchTimer
++    private var cgmFetchTimer: Timer?
++    
++    private var playSoundTimer: RepeatingTimer?
++
++    /// AVAudioPlayer to use
++    private var audioPlayer: AVAudioPlayer?
+ 
+     init(pluginManager: PluginManager,
+          alertManager: AlertManager,
+@@ -450,7 +460,12 @@ final class DeviceDataManager {
+         
+         setupPump()
+         setupCGM()
+-                
++        
++        //
++        initAudio()
++        
++        enableSuspensionPrevention()
++        //
+         cgmStalenessMonitor.$cgmDataIsStale
+             .combineLatest($cgmHasValidSensorSession)
+             .map { $0 == false || $1 }
+@@ -473,6 +488,7 @@ final class DeviceDataManager {
+                 }
+             }
+         }
++       
+     }
+ 
+     var availablePumpManagers: [PumpManagerDescriptor] {
+@@ -549,10 +565,10 @@ final class DeviceDataManager {
+     }
+     
+     private func checkPumpDataAndLoop() {
+-        guard !crashRecoveryManager.pendingCrashRecovery else {
+-            self.log.default("Loop paused pending crash recovery acknowledgement.")
+-            return
+-        }
++//        guard !crashRecoveryManager.pendingCrashRecovery else {
++//            self.log.default("Loop paused pending crash recovery acknowledgement.")
++//            return
++//        }
+ 
+         self.log.default("Asserting current pump data")
+         guard let pumpManager = pumpManager else {
+@@ -1104,14 +1120,32 @@ extension DeviceDataManager: PumpManagerDelegate {
+     }
+     
+     func refreshDeviceData() {
+-        refreshCGM() {
+-            self.queue.async {
+-                guard let pumpManager = self.pumpManager, pumpManager.isOnboarded else {
+-                    return
++//        refreshCGM() {
++//            self.queue.async {
++//                guard let pumpManager = self.pumpManager, pumpManager.isOnboarded else {
++//                    return
++//                }
++//                pumpManager.ensureCurrentPumpData(completion: nil)
++//            }
++//        }
++        if cgmManager == nil {
++                log.default("No CGM Manager available")
++                self.queue.async {
++                    guard let pumpManager = self.pumpManager, pumpManager.isOnboarded else {
++                        return
++                    }
++                    pumpManager.ensureCurrentPumpData(completion: nil)
++                }
++            } else {
++                refreshCGM() {
++                    self.queue.async {
++                        guard let pumpManager = self.pumpManager, pumpManager.isOnboarded else {
++                            return
++                        }
++                        pumpManager.ensureCurrentPumpData(completion: nil)
++                    }
+                 }
+-                pumpManager.ensureCurrentPumpData(completion: nil)
+             }
+-        }
+     }
+ 
+     func pumpManagerMustProvideBLEHeartbeat(_ pumpManager: PumpManager) -> Bool {
+@@ -1749,3 +1783,146 @@ extension DeviceDataManager: DeviceStatusProvider {}
+ extension DeviceDataManager {
+     var detectedSystemTimeOffset: TimeInterval { trustedTimeChecker.detectedSystemTimeOffset }
+ }
++
++extension DeviceDataManager {
++    private static var backgroundProcessingTaskIdentifier: String { "com.loopkit.background-task.fetch-cgm-data" }
++    /// constant for key in ApplicationManager.shared.addClosureToRunWhenAppWillEnterForeground - create playsoundtimer
++    private  var applicationManagerKeyResumePlaySoundTimer: String { "LoopDeviceDataManager-ResumePlaySoundTimer"}
++    
++    /// constant for key in ApplicationManager.shared.addClosureToRunWhenAppDidEnterBackground - invalidate playsoundtimer
++    private  var applicationManagerKeySuspendPlaySoundTimer: String { "LoopDeviceDataManager-SuspendPlaySoundTimer"}
++    
++    public static func registerBackgroundProcessingTask(_ handler: @escaping (BGProcessingTask) -> Void) -> Bool {
++//        return BGTaskScheduler.shared.register(forTaskWithIdentifier: backgroundProcessingTaskIdentifier, using: nil) { handler($0 as! BGProcessingTask) }
++        return BGTaskScheduler.shared.register(forTaskWithIdentifier: backgroundProcessingTaskIdentifier, using: nil) { task in
++                    NSLog("Handling background processing task")
++                    handler(task as! BGProcessingTask)
++        }
++    }
++
++    public func handleBackgroundProcessingTask(_ task: BGProcessingTask) {
++        dispatchPrecondition(condition: .notOnQueue(.main))
++
++        scheduleBackgroundProcessingTask(isRetry: true)
++
++        
++        //
++        task.expirationHandler = {
++            self.log.default("Background processing task expired - cancelling")
++            self.cgmFetchTimer?.invalidate()
++        }
++
++        DispatchQueue.global(qos: .background).async {
++            self.log.default("Background processing task - startCGMFetchTimer")
++            self.startCGMFetchTimer()
++            task.setTaskCompleted(success: true)
++        }
++    }
++
++    public func scheduleBackgroundProcessingTask(isRetry: Bool = false) {
++        do {
++            let request = BGProcessingTaskRequest(identifier: Self.backgroundProcessingTaskIdentifier)
++            request.earliestBeginDate = Date(timeIntervalSinceNow: 1 * 60) // 15 minutes from now
++//            request.requiresExternalPower = true
++            request.requiresNetworkConnectivity = true //
++            request.requiresExternalPower = false //
++
++            try BGTaskScheduler.shared.submit(request)
++            //
++//            enableSuspensionPrevention()
++            //
++            log.default("Scheduled background processing task")
++        } catch {
++            log.error("Failed to schedule background processing task: %{public}@", String(describing: error))
++
++        }
++    }
++
++//    private var cgmFetchTimer: Timer?
++
++    private func startCGMFetchTimer() {
++        DispatchQueue.main.async {
++            self.log.default("Starting CGM fetch timer")
++            self.cgmFetchTimer?.invalidate()
++            self.cgmFetchTimer = Timer.scheduledTimer(withTimeInterval: 3 * 60, repeats: true) { [weak self] _ in
++                self?.fetchCGMData()
++            }
++        }
++    }
++
++    private func fetchCGMData() {
++        self.log.default("Fetching CGM data")
++    
++        self.refreshDeviceData()
++    
++    }
++    // MARK: -
++    private func initAudio(){
++         let soundFileName = "1-millisecond-of-silence.caf"//20ms-of-silence.caf"
++        // set up audioplayer
++        if let url = Bundle.main.url(forResource: soundFileName, withExtension: "")  {
++            
++            // create audioplayer
++            do {
++                
++                audioPlayer = try AVAudioPlayer(contentsOf: url)
++                
++            } catch {
++                
++                self.log.debug("in init, exception while trying to create audoplayer, error = %{public}@",String(describing: error))
++                
++            }
++            
++        }
++    }
++    // MARK: -
++    private func disableSuspensionPrevention() {
++        
++        // stop the timer for now, might be already suspended but doesn't harm
++        if let playSoundTimer = playSoundTimer {
++            playSoundTimer.suspend()
++        }
++        
++        // no need anymore to resume the player when coming in foreground
++        ApplicationManager.shared.removeClosureToRunWhenAppDidEnterBackground(key: applicationManagerKeyResumePlaySoundTimer)
++        
++        // no need anymore to suspend the soundplayer when entering foreground, because it's not even resumed
++        ApplicationManager.shared.removeClosureToRunWhenAppWillEnterForeground(key: applicationManagerKeySuspendPlaySoundTimer)
++        
++    }
++    /// launches timer that will regular play sound - this will be played only when app goes to background and only if the user wants to keep the app alive
++    private func enableSuspensionPrevention() {
++        
++        let intervalNormal = 5
++        // create playSoundTimer depending on the keep-alive type selected
++        playSoundTimer = RepeatingTimer(timeInterval: TimeInterval(Double(intervalNormal)), eventHandler: {
++            // play the sound
++            
++            self.log.debug("in eventhandler checking if audioplayer exists")
++            
++            if let audioPlayer = self.audioPlayer, !audioPlayer.isPlaying {
++              
++                audioPlayer.play()
++            }
++        })
++        
++        // schedulePlaySoundTimer needs to be created when app goes to background
++        ApplicationManager.shared.addClosureToRunWhenAppDidEnterBackground(key: applicationManagerKeyResumePlaySoundTimer) {
++            self.log.debug("addClosureToRunWhenAppDidEnterBackground...")
++            if let playSoundTimer = self.playSoundTimer {
++                playSoundTimer.resume()
++            }
++            if let audioPlayer = self.audioPlayer, !audioPlayer.isPlaying {
++                audioPlayer.play()
++            }
++        }
++        // schedulePlaySoundTimer needs to be invalidated when app goes to foreground
++        ApplicationManager.shared.addClosureToRunWhenAppWillEnterForeground(key: applicationManagerKeySuspendPlaySoundTimer) {
++            self.log.debug("addClosureToRunWhenAppWillEnterForeground...")
++            if let playSoundTimer = self.playSoundTimer {
++                playSoundTimer.suspend()
++            }
++        }
++
++    }
++}
+diff --git a/Loop/Managers/LoopAppManager.swift b/Loop/Managers/LoopAppManager.swift
+index b8e23d0b..4cee31cb 100644
+--- a/Loop/Managers/LoopAppManager.swift
++++ b/Loop/Managers/LoopAppManager.swift
+@@ -148,7 +148,9 @@ class LoopAppManager: NSObject {
+         
+         askUserToConfirmLoopReset()
+     }
+-
++    func getDeviceDataManager() -> DeviceDataManager {
++            return deviceDataManager
++    }
+     private func checkProtectedDataAvailable() {
+         dispatchPrecondition(condition: .onQueue(.main))
+         precondition(state == .checkProtectedDataAvailable)
+@@ -446,6 +448,13 @@ class LoopAppManager: NSObject {
+         get { windowProvider?.window?.rootViewController }
+         set { windowProvider?.window?.rootViewController = newValue }
+     }
++    
++    
++    // MARK: performFetch
++    func performFetch(completion: @escaping (UIBackgroundFetchResult) -> Void) {
++        deviceDataManager.refreshDeviceData()
++        completion(.newData)
++    }
+ }
+ 
+ // MARK: - AlertPresenter
+diff --git a/Loop/Resources/sounds/1-millisecond-of-silence.caf b/Loop/Resources/sounds/1-millisecond-of-silence.caf
+new file mode 100644
+index 0000000000000000000000000000000000000000..d9dbd3bb0681d7a572429532a87a9c7fc5112bd1
+GIT binary patch
+literal 48540
+zcmeI#!A-+36aY}u1z-eEfQkfM;mQ~$aYQ7VL`f?3$dNHvpks9oa7Z^m6_@v=?{7=r
+z-_pCeN=*~4La6gpg*D>y>GNaRz7N%|l+8Iy*U}ko+OFwKUE-<aCJn>bAKG1-bFBAc
+zn%lmMZ5O9p^<6!M?d`+%K1}_7ta5y9=UC@qehV*mkD(cJ{v8yq&viXn2@oJafB*pk
+z1PBlyK!5;&KM2%mPV4pKSE<W?UJxKafB*pk1PBlyK!5-N0t5&UAV7cs0RjXF5FkK+
+z009C72oNAZfB*pk1PBlyK!5-N0t5&UAV7cs0RjXF5FkK+009C72oNAZfB*pk1PBly
+zK!5-N0t5&UAV7cs0RjXF5FkK+009C72oNAZ;KBmmB`*Ag@dOAEAV7cs0RjXF5FkK+
+z009C72oNAZfB*pk1PBlyK!5-N0t5&UAV7cs0RjXF5FkK+009C72oNAZfB*pk1PBly
+TK!5-N0t5&UAV7e?zYF{Te`zKu
+
+literal 0
+HcmV?d00001
+
+diff --git a/Loop/Views/AddEditFavoriteFoodView.swift b/Loop/Views/AddEditFavoriteFoodView.swift
+index b647523a..4ee03887 100644
+--- a/Loop/Views/AddEditFavoriteFoodView.swift
++++ b/Loop/Views/AddEditFavoriteFoodView.swift
+@@ -44,7 +44,7 @@ struct AddEditFavoriteFoodView: View {
+                             saveButton
+                         }
+                     }
+-                    .navigationBarTitle("New Favorite Food", displayMode: .inline)
++                    .navigationBarTitle(NSLocalizedString("New Favorite Food",comment:"title for sheet"), displayMode: .inline)
+                     .onAppear {
+                         expandedRow = .name
+                     }
+@@ -93,7 +93,7 @@ struct AddEditFavoriteFoodView: View {
+             let foodTypeFocused: Binding<Bool> = Binding(get: { expandedRow == .foodType }, set: { expandedRow = $0 ? .foodType : nil })
+             let absorptionTimeFocused: Binding<Bool> = Binding(get: { expandedRow == .absorptionTime }, set: { expandedRow = $0 ? .absorptionTime : nil })
+             
+-            TextFieldRow(text: $viewModel.name, isFocused: nameFocused, title: "Name", placeholder: "Apple")
++            TextFieldRow(text: $viewModel.name, isFocused: nameFocused, title: NSLocalizedString("Name",comment:"Label for displaying the type of name") , placeholder:NSLocalizedString("Apple",comment:"placeholder") )
+             
+             CardSectionDivider()
+ 
+@@ -101,7 +101,7 @@ struct AddEditFavoriteFoodView: View {
+             
+             CardSectionDivider()
+             
+-            EmojiRow(text: $viewModel.foodType, isFocused: foodTypeFocused, emojiType: .food, title: "Food Type")
++            EmojiRow(text: $viewModel.foodType, isFocused: foodTypeFocused, emojiType: .food, title: NSLocalizedString("Food Type", comment: "Label for displaying the type of food"))
+             
+             CardSectionDivider()
+ 
+@@ -123,7 +123,7 @@ struct AddEditFavoriteFoodView: View {
+             )
+             let okMessage = NSLocalizedString("com.loudnate.LoopKit.errorAlertActionTitle", value: "OK", comment: "The title of the action used to dismiss an error alert")
+             return SwiftUI.Alert(
+-                title: Text("Large Meal Entered", comment: "Title of the warning shown when a large meal was entered"),
++                title: Text(NSLocalizedString("Large Meal Entered", comment: "Title of the warning shown when a large meal was entered")),
+                 message: Text(message),
+                 dismissButton: .cancel(Text(okMessage), action: viewModel.clearAlert)
+             )
+@@ -133,10 +133,10 @@ struct AddEditFavoriteFoodView: View {
+                 NumberFormatter.localizedString(from: NSNumber(value: viewModel.carbsQuantity ?? 0), number: .none)
+             )
+             return SwiftUI.Alert(
+-                title: Text("Large Meal Entered", comment: "Title of the warning shown when a large meal was entered"),
++                title: Text(NSLocalizedString("Large Meal Entered", comment: "Title of the warning shown when a large meal was entered")),
+                 message: Text(message),
+-                primaryButton: .default(Text("No, edit amount", comment: "The title of the action used when rejecting the the amount of carbohydrates entered."), action: viewModel.clearAlert),
+-                secondaryButton: .cancel(Text("Yes", comment: "The title of the action used when confirming entered amount of carbohydrates."), action: viewModel.clearAlertAndSave)
++                primaryButton: .default(Text(NSLocalizedString("No, edit amount", comment: "The title of the action used when rejecting the the amount of carbohydrates entered.")), action: viewModel.clearAlert),
++                secondaryButton: .cancel(Text(NSLocalizedString("Yes", comment: "The title of the action used when confirming entered amount of carbohydrates.")), action: viewModel.clearAlertAndSave)
+             )
+         }
+     }
+@@ -145,13 +145,13 @@ struct AddEditFavoriteFoodView: View {
+ extension AddEditFavoriteFoodView {
+     private var dismissButton: some View {
+         Button(action: dismiss.callAsFunction) {
+-            Text("Cancel")
++            Text(NSLocalizedString("Cancel", comment: "Button text to cancel the current action"))
+         }
+     }
+     
+     private var saveActionButton: some View {
+         Button(action: viewModel.save) {
+-            Text("Save")
++            Text(NSLocalizedString("Save", comment: "Button text to save the current changes"))
+         }
+         .buttonStyle(ActionButtonStyle())
+         .padding()
+@@ -160,7 +160,7 @@ extension AddEditFavoriteFoodView {
+     
+     private var saveButton: some View {
+         Button(action: viewModel.save) {
+-            Text("Save")
++            Text(NSLocalizedString("Save", comment: "Button text to save the current changes"))
+         }
+         .disabled(viewModel.updatedFavoriteFood == nil)
+     }
+diff --git a/Loop/Views/BolusEntryView.swift b/Loop/Views/BolusEntryView.swift
+index 4dd0c11a..04008ac5 100644
+--- a/Loop/Views/BolusEntryView.swift
++++ b/Loop/Views/BolusEntryView.swift
+@@ -25,38 +25,28 @@ struct BolusEntryView: View {
+     @State private var shouldBolusEntryBecomeFirstResponder = false
+ 
+     @State private var isInteractingWithChart = false
+-    @State private var isKeyboardVisible = false
+     @State private var pickerShouldExpand = false
+     @State private var editedBolusAmount = false
+ 
+     var body: some View {
+         GeometryReader { geometry in
+-            VStack(spacing: 0) {
+-                List {
+-                    self.chartSection
+-                    self.summarySection
+-                }
+-                // As of iOS 13, we can't programmatically scroll to the Bolus entry text field.  This ugly hack scoots the
+-                // list up instead, so the summarySection is visible and the keyboard shows when you tap "Enter Bolus".
+-                // Unfortunately, after entry, the field scoots back down and remains hidden.  So this is not a great solution.
+-                // TODO: Fix this in Xcode 12 when we're building for iOS 14.
+-                .padding(.top, self.shouldAutoScroll(basedOn: geometry) ? -200 : -28)
+-                .insetGroupedListStyle()
+-                
++            List {
++                self.chartSection
++                self.summarySection
++            }
++            // As of iOS 13, we can't programmatically scroll to the Bolus entry text field.  This ugly hack scoots the
++            // list up instead, so the summarySection is visible and the keyboard shows when you tap "Enter Bolus".
++            // Unfortunately, after entry, the field scoots back down and remains hidden.  So this is not a great solution.
++            // TODO: Fix this in Xcode 12 when we're building for iOS 14.
++            .padding(.top, self.shouldAutoScroll(basedOn: geometry) ? -200 : -28)
++            .insetGroupedListStyle()
++            .safeAreaInset(edge: .bottom, spacing: 0) {
+                 self.actionArea
+-                    .frame(height: self.isKeyboardVisible ? 0 : nil)
+-                    .opacity(self.isKeyboardVisible ? 0 : 1)
+             }
+-            .onKeyboardStateChange { state in
+-                self.isKeyboardVisible = state.height > 0
+-                
+-                if state.height == 0 {
+-                    // Ensure tapping 'Enter Bolus' can make the text field the first responder again
+-                    self.shouldBolusEntryBecomeFirstResponder = false
+-                }
++            .onReceive(NotificationCenter.default.publisher(for: UIResponder.keyboardDidHideNotification)) { _ in
++                // Ensure tapping 'Enter Bolus' can make the text field the first responder again.
++                self.shouldBolusEntryBecomeFirstResponder = false
+             }
+-            .keyboardAware()
+-            .edgesIgnoringSafeArea(self.isKeyboardVisible ? [] : .bottom)
+             .navigationBarTitle(self.title)
+             .supportedInterfaceOrientations(.portrait)
+             .alert(item: self.$viewModel.activeAlert, content: self.alert(for:))
+@@ -310,29 +300,29 @@ struct BolusEntryView: View {
+         case .predictedGlucoseBelowSuspendThreshold(suspendThreshold: let suspendThreshold):
+             let suspendThresholdString = displayGlucosePreference.format(suspendThreshold)
+             return WarningView(
+-                title: Text("No Bolus Recommended", comment: "Title for bolus screen notice when no bolus is recommended"),
+-                caption: Text("Your glucose is below or predicted to go below your glucose safety limit, \(suspendThresholdString).", comment: "Caption for bolus screen notice when no bolus is recommended due to prediction dropping below glucose safety limit")
++                title: Text(NSLocalizedString("No Bolus Recommended", comment:"Title for bolus screen notice when no bolus is recommended")),
++                caption: Text(String(format: NSLocalizedString("Your glucose is below or predicted to go below your glucose safety limit, %@.", comment: "Caption for bolus screen notice when no bolus is recommended due to prediction dropping below glucose safety limit"), suspendThresholdString))
+             )
+         case .staleGlucoseData:
+             return WarningView(
+-                title: Text("No Recent Glucose Data", comment: "Title for bolus screen notice when glucose data is missing or stale"),
+-                caption: Text("Enter a blood glucose from a meter for a recommended bolus amount.", comment: "Caption for bolus screen notice when glucose data is missing or stale")
++                title: Text(NSLocalizedString("No Recent Glucose Data", comment: "Title for bolus screen notice when glucose data is missing or stale")),
++                caption: Text(NSLocalizedString("Enter a blood glucose from a meter for a recommended bolus amount.", comment: "Caption for bolus screen notice when glucose data is missing or stale"))
+             )
+         case .futureGlucoseData:
+             return WarningView(
+-                title: Text("Invalid Future Glucose", comment: "Title for bolus screen notice when glucose data is in the future"),
+-                caption: Text("Check your device time and/or remove any invalid data from Apple Health.", comment: "Caption for bolus screen notice when glucose data is in the future")
++                title: Text(NSLocalizedString("Invalid Future Glucose", comment: "Title for bolus screen notice when glucose data is in the future")),
++                caption: Text(NSLocalizedString("Check your device time and/or remove any invalid data from Apple Health.", comment: "Caption for bolus screen notice when glucose data is in the future"))
+             )
+         case .stalePumpData:
+             return WarningView(
+-                title: Text("No Recent Pump Data", comment: "Title for bolus screen notice when pump data is missing or stale"),
++                title: Text(NSLocalizedString("No Recent Pump Data", comment: "Title for bolus screen notice when pump data is missing or stale")),
+                 caption: Text(String(format: NSLocalizedString("Your pump data is stale. %1$@ cannot recommend a bolus amount.", comment: "Caption for bolus screen notice when pump data is missing or stale"), appName)),
+                 severity: .critical
+             )
+         case .predictedGlucoseInRange, .glucoseBelowTarget:
+             return WarningView(
+-                title: Text("No Bolus Recommended", comment: "Title for bolus screen notice when no bolus is recommended"),
+-                caption: Text("Based on your predicted glucose, no bolus is recommended.", comment: "Caption for bolus screen notice when no bolus is recommended for the predicted glucose")
++                title: Text(NSLocalizedString("No Bolus Recommended", comment: "Title for bolus screen notice when no bolus is recommended")),
++                caption: Text(NSLocalizedString("Based on your predicted glucose, no bolus is recommended.", comment: "Caption for bolus screen notice when no bolus is recommended for the predicted glucose"))
+             )
+         }
+     }
+@@ -344,7 +334,7 @@ struct BolusEntryView: View {
+                     self.viewModel.isManualGlucoseEntryEnabled = true
+                 }
+             },
+-            label: { Text("Enter Fingerstick Glucose", comment: "Button text prompting manual glucose entry on bolus screen") }
++            label: { Text(NSLocalizedString("Enter Fingerstick Glucose", comment: "Button text prompting manual glucose entry on bolus screen")) }
+         )
+         .buttonStyle(ActionButtonStyle(viewModel.primaryButton == .manualGlucoseEntry ? .primary : .secondary))
+         .padding([.top, .horizontal])
+@@ -366,13 +356,13 @@ struct BolusEntryView: View {
+             label: {
+                 switch viewModel.actionButtonAction {
+                 case .saveWithoutBolusing:
+-                    return Text("Save without Bolusing", comment: "Button text to save carbs and/or manual glucose entry without a bolus")
++                    return Text(NSLocalizedString("Save without Bolusing", comment: "Button text to save carbs and/or manual glucose entry without a bolus"))
+                 case .saveAndDeliver:
+-                    return Text("Save and Deliver", comment: "Button text to save carbs and/or manual glucose entry and deliver a bolus")
++                    return Text(NSLocalizedString("Save and Deliver", comment: "Button text to save carbs and/or manual glucose entry and deliver a bolus"))
+                 case .enterBolus:
+-                    return Text("Enter Bolus", comment: "Button text to begin entering a bolus")
++                    return Text(NSLocalizedString("Enter Bolus", comment: "Button text to begin entering a bolus"))
+                 case .deliver:
+-                    return Text("Deliver", comment: "Button text to deliver a bolus")
++                    return Text(NSLocalizedString("Deliver", comment: "Button text to deliver a bolus"))
+                 }
+             }
+         )
+@@ -385,58 +375,58 @@ struct BolusEntryView: View {
+         switch alert {
+         case .recommendationChanged:
+             return SwiftUI.Alert(
+-                title: Text("Bolus Recommendation Updated", comment: "Alert title for an updated bolus recommendation"),
+-                message: Text("The bolus recommendation has updated. Please reconfirm the bolus amount.", comment: "Alert message for an updated bolus recommendation")
++                title: Text(NSLocalizedString("Bolus Recommendation Updated", comment: "Alert title for an updated bolus recommendation")),
++                message: Text(NSLocalizedString("The bolus recommendation has updated. Please reconfirm the bolus amount.", comment: "Alert message for an updated bolus recommendation"))
+             )
+         case .maxBolusExceeded:
+             guard let maximumBolusAmountString = viewModel.maximumBolusAmountString else {
+                 fatalError("Impossible to exceed max bolus without a configured max bolus")
+             }
+             return SwiftUI.Alert(
+-                title: Text("Exceeds Maximum Bolus", comment: "Alert title for a maximum bolus validation error"),
+-                message: Text("The maximum bolus amount is \(maximumBolusAmountString) U.", comment: "Alert message for a maximum bolus validation error (1: max bolus value)")
++                title: Text(NSLocalizedString("Exceeds Maximum Bolus", comment: "Alert title for a maximum bolus validation error")),
++                message: Text(String(format: NSLocalizedString("The maximum bolus amount is %@ U.", comment: "Alert message for a maximum bolus validation error (1: max bolus value)"), maximumBolusAmountString))
+             )
+         case .bolusTooSmall:
+             return SwiftUI.Alert(
+-                title: Text("Bolus Too Small", comment: "Alert title for a bolus too small validation error"),
+-                message: Text("The bolus amount entered is smaller than the minimum deliverable.", comment: "Alert message for a bolus too small validation error")
++                title: Text(NSLocalizedString("Bolus Too Small", comment: "Alert title for a bolus too small validation error")),
++                message: Text(NSLocalizedString("The bolus amount entered is smaller than the minimum deliverable.", comment: "Alert message for a bolus too small validation error"))
+             )
+         case .noPumpManagerConfigured:
+             return SwiftUI.Alert(
+-                title: Text("No Pump Configured", comment: "Alert title for a missing pump error"),
+-                message: Text("A pump must be configured before a bolus can be delivered.", comment: "Alert message for a missing pump error")
++                title: Text(NSLocalizedString("No Pump Configured", comment: "Alert title for a missing pump error")),
++                message: Text(NSLocalizedString("A pump must be configured before a bolus can be delivered.", comment: "Alert message for a missing pump error"))
+             )
+         case .noMaxBolusConfigured:
+             return SwiftUI.Alert(
+-                title: Text("No Maximum Bolus Configured", comment: "Alert title for a missing maximum bolus setting error"),
+-                message: Text("The maximum bolus setting must be configured before a bolus can be delivered.", comment: "Alert message for a missing maximum bolus setting error")
++                title: Text(NSLocalizedString("No Maximum Bolus Configured", comment: "Alert title for a missing maximum bolus setting error")),
++                message: Text(NSLocalizedString("The maximum bolus setting must be configured before a bolus can be delivered.", comment: "Alert message for a missing maximum bolus setting error"))
+             )
+         case .carbEntryPersistenceFailure:
+             return SwiftUI.Alert(
+-                title: Text("Unable to Save Carb Entry", comment: "Alert title for a carb entry persistence error"),
+-                message: Text("An error occurred while trying to save your carb entry.", comment: "Alert message for a carb entry persistence error")
++                title: Text(NSLocalizedString("Unable to Save Carb Entry", comment: "Alert title for a carb entry persistence error")),
++                message: Text(NSLocalizedString("An error occurred while trying to save your carb entry.", comment: "Alert message for a carb entry persistence error"))
+             )
+         case .manualGlucoseEntryOutOfAcceptableRange:
+             let acceptableLowerBound = displayGlucosePreference.format(LoopConstants.validManualGlucoseEntryRange.lowerBound)
+             let acceptableUpperBound = displayGlucosePreference.format(LoopConstants.validManualGlucoseEntryRange.upperBound)
+             return SwiftUI.Alert(
+-                title: Text("Glucose Entry Out of Range", comment: "Alert title for a manual glucose entry out of range error"),
+-                message: Text("A manual glucose entry must be between \(acceptableLowerBound) and \(acceptableUpperBound)", comment: "Alert message for a manual glucose entry out of range error")
++                title: Text(NSLocalizedString("Glucose Entry Out of Range", comment: "Alert title for a manual glucose entry out of range error")),
++                message: Text(String(format: NSLocalizedString("A manual glucose entry must be between %@ and %@.", comment: "Alert message for a manual glucose entry out of range error"), acceptableLowerBound, acceptableUpperBound))
+             )
+         case .manualGlucoseEntryPersistenceFailure:
+             return SwiftUI.Alert(
+-                title: Text("Unable to Save Manual Glucose Entry", comment: "Alert title for a manual glucose entry persistence error"),
+-                message: Text("An error occurred while trying to save your manual glucose entry.", comment: "Alert message for a manual glucose entry persistence error")
++                title: Text(NSLocalizedString("Unable to Save Manual Glucose Entry", comment: "Alert title for a manual glucose entry persistence error")),
++                message: Text(NSLocalizedString("An error occurred while trying to save your manual glucose entry.", comment: "Alert message for a manual glucose entry persistence error"))
+             )
+         case .glucoseNoLongerStale:
+             return SwiftUI.Alert(
+-                title: Text("Glucose Data Now Available", comment: "Alert title when glucose data returns while on bolus screen"),
+-                message: Text("An updated bolus recommendation is available.", comment: "Alert message when glucose data returns while on bolus screen")
++                title: Text(NSLocalizedString("Glucose Data Now Available", comment: "Alert title when glucose data returns while on bolus screen")),
++                message: Text(NSLocalizedString("An updated bolus recommendation is available.", comment: "Alert message when glucose data returns while on bolus screen"))
+             )
+         case .forecastInfo:
+             return SwiftUI.Alert(
+-                title: Text("Forecasted Glucose", comment: "Title for forecast explanation modal on bolus view"),
+-                message: Text("The bolus dosing algorithm uses a more conservative estimate of forecasted blood glucose than what is used to adjust your basal rate.\n\nAs a result, your forecasted blood glucose after a bolus may still be higher than your target range.", comment: "Forecast explanation modal on bolus view")
++                title: Text(NSLocalizedString("Forecasted Glucose", comment: "Title for forecast explanation modal on bolus view")),
++                message: Text(NSLocalizedString("The bolus dosing algorithm uses a more conservative estimate of forecasted blood glucose than what is used to adjust your basal rate.\n\nAs a result, your forecasted blood glucose after a bolus may still be higher than your target range.", comment: "Forecast explanation modal on bolus view"))
+             )
+         }
+     }
+diff --git a/Loop/Views/CarbEntryView.swift b/Loop/Views/CarbEntryView.swift
+index 14c6b2c4..c053441b 100644
+--- a/Loop/Views/CarbEntryView.swift
++++ b/Loop/Views/CarbEntryView.swift
+@@ -35,7 +35,8 @@ struct CarbEntryView: View, HorizontalSizeClassOverride {
+     var body: some View {
+         if isNewEntry {
+             NavigationView {
+-                let title = NSLocalizedString("carb-entry-title-add", value: "Add Carb Entry", comment: "The title of the view controller to create a new carb entry")
++                // let title = NSLocalizedString("carb-entry-title-add", value: "Add Carb Entry", comment: "The title of the view controller to create a new carb entry")
++                let title = NSLocalizedString("Add Carb Entry", comment: "The title of the view controller to create a new carb entry")
+                 content
+                     .navigationBarTitle(title, displayMode: .inline)
+                     .toolbar {
+@@ -155,7 +156,7 @@ extension CarbEntryView {
+             Image(systemName: "exclamationmark.triangle.fill")
+                 .foregroundColor(triangleColor(for: warning))
+             
+-            Text(warningText(for: warning))
++            Text(NSLocalizedString(warningText(for: warning), comment:"warning Text"))
+                 .font(.caption)
+         }
+         .frame(maxWidth: .infinity, alignment: .leading)
+@@ -170,12 +171,20 @@ extension CarbEntryView {
+         }
+     }
+     
++//    private func warningText(for warning: CarbEntryViewModel.Warning) -> String {
++//        switch warning {
++//        case .entryIsMissedMeal:
++//            return NSLocalizedString("Loop has detected an missed meal and estimated its size. Edit the carb amount to match the amount of any carbs you may have eaten.", comment: "Warning displayed when user is adding a meal from an missed meal notification")
++//        case .overrideInProgress:
++//            return NSLocalizedString("An active override is modifying your carb ratio and insulin sensitivity. If you don't want this to affect your bolus calculation and projected glucose, consider turning off the override.", comment: "Warning to ensure the carb entry is accurate during an override")
++//        }
++//    }
+     private func warningText(for warning: CarbEntryViewModel.Warning) -> String {
+         switch warning {
+         case .entryIsMissedMeal:
+-            return NSLocalizedString("Loop has detected an missed meal and estimated its size. Edit the carb amount to match the amount of any carbs you may have eaten.", comment: "Warning displayed when user is adding a meal from an missed meal notification")
++            return "Loop has detected an missed meal and estimated its size. Edit the carb amount to match the amount of any carbs you may have eaten."
+         case .overrideInProgress:
+-            return NSLocalizedString("An active override is modifying your carb ratio and insulin sensitivity. If you don't want this to affect your bolus calculation and projected glucose, consider turning off the override.", comment: "Warning to ensure the carb entry is accurate during an override")
++            return "An active override is modifying your carb ratio and insulin sensitivity. If you don't want this to affect your bolus calculation and projected glucose, consider turning off the override."
+         }
+     }
+     
+@@ -188,7 +197,7 @@ extension CarbEntryView {
+             )
+             let okMessage = NSLocalizedString("com.loudnate.LoopKit.errorAlertActionTitle", value: "OK", comment: "The title of the action used to dismiss an error alert")
+             return SwiftUI.Alert(
+-                title: Text("Large Meal Entered", comment: "Title of the warning shown when a large meal was entered"),
++                title: Text(NSLocalizedString("Large Meal Entered", comment:"Title of the warning shown when a large meal was entered" )),
+                 message: Text(message),
+                 dismissButton: .cancel(Text(okMessage), action: viewModel.clearAlert)
+             )
+@@ -198,10 +207,10 @@ extension CarbEntryView {
+                 NumberFormatter.localizedString(from: NSNumber(value: viewModel.carbsQuantity ?? 0), number: .none)
+             )
+             return SwiftUI.Alert(
+-                title: Text("Large Meal Entered", comment: "Title of the warning shown when a large meal was entered"),
++                title: Text(NSLocalizedString("Large Meal Entered", comment:"Title of the warning shown when a large meal was entered" )),
+                 message: Text(message),
+-                primaryButton: .default(Text("No, edit amount", comment: "The title of the action used when rejecting the the amount of carbohydrates entered."), action: viewModel.clearAlert),
+-                secondaryButton: .cancel(Text("Yes", comment: "The title of the action used when confirming entered amount of carbohydrates."), action: viewModel.clearAlertAndContinueToBolus)
++                primaryButton: .default(Text(NSLocalizedString("No, edit amount", comment: "The title of the action used when rejecting the the amount of carbohydrates entered.")), action: viewModel.clearAlert),
++                secondaryButton: .cancel(Text(NSLocalizedString("Yes", comment: "The title of the action used when confirming entered amount of carbohydrates.")), action: viewModel.clearAlertAndContinueToBolus)
+             )
+         }
+     }
+@@ -211,7 +220,7 @@ extension CarbEntryView {
+ extension CarbEntryView {
+     private var favoriteFoodsCard: some View {
+         VStack(alignment: .leading, spacing: 6) {
+-            Text("FAVORITE FOODS")
++            Text(NSLocalizedString("FAVORITE FOODS", comment: "Section title for the list of favorite foods"))
+                 .font(.footnote)
+                 .foregroundColor(.secondary)
+                 .padding(.horizontal, 26)
+@@ -220,8 +229,7 @@ extension CarbEntryView {
+                 if !viewModel.favoriteFoods.isEmpty {
+                     VStack {
+                         HStack {
+-                            Text("Choose Favorite:")
+-                            
++                            Text(NSLocalizedString("Choose Favorite:", comment: "Label for choosing a favorite food item"))
+                             let selectedFavorite = favoritedFoodTextFromIndex(viewModel.selectedFavoriteFoodIndex)
+                             Text(selectedFavorite)
+                                 .minimumScaleFactor(0.8)
+@@ -253,7 +261,7 @@ extension CarbEntryView {
+                 }
+                 
+                 Button(action: saveAsFavoriteFood) {
+-                    Text("Save as favorite food")
++                    Text(NSLocalizedString("Save as favorite food", comment: "Button text for saving a food item as a favorite"))
+                         .frame(maxWidth: .infinity)
+                 }
+                 .disabled(viewModel.saveFavoriteFoodButtonDisabled)
+@@ -290,20 +298,20 @@ extension CarbEntryView {
+ extension CarbEntryView {
+     private var dismissButton: some View {
+         Button(action: dismiss) {
+-            Text("Cancel")
++            Text(NSLocalizedString("Cancel", comment: "Button text to cancel the current action"))
+         }
+     }
+     
+     private var continueButton: some View {
+         Button(action: viewModel.continueToBolus) {
+-            Text("Continue")
++            Text(NSLocalizedString("Continue", comment: "Button text to proceed with the current action"))
+         }
+         .disabled(viewModel.continueButtonDisabled)
+     }
+     
+     private var continueActionButton: some View {
+         Button(action: viewModel.continueToBolus) {
+-            Text("Continue")
++            Text(NSLocalizedString("Continue", comment: "Button text to proceed with the current action"))
+         }
+         .buttonStyle(ActionButtonStyle())
+         .padding()
+diff --git a/Loop/Views/CriticalEventLogExportView.swift b/Loop/Views/CriticalEventLogExportView.swift
+index e61eb93e..ee7adc95 100644
+--- a/Loop/Views/CriticalEventLogExportView.swift
++++ b/Loop/Views/CriticalEventLogExportView.swift
+@@ -26,7 +26,7 @@ struct CriticalEventLogExportView: View {
+             Spacer()
+             Spacer()
+         }
+-        .navigationBarTitle(Text("Critical Event Logs", comment: "Critical event log export title"), displayMode: .automatic)
++        .navigationBarTitle(Text(NSLocalizedString("Critical Event Logs", comment: "Critical event log export title")), displayMode: .automatic)
+         .navigationBarBackButtonHidden(true)
+         .navigationBarItems(leading: cancelButton)
+         .onAppear { self.viewModel.export() }
+@@ -40,13 +40,13 @@ struct CriticalEventLogExportView: View {
+             self.viewModel.cancel()
+             self.presentationMode.wrappedValue.dismiss()
+         }) {
+-            Text("Cancel", comment: "Cancel export button title")
++            Text(NSLocalizedString("Cancel", comment: "Cancel export button title"))
+         }
+     }
+ 
+     private var exportingView: some View {
+         VStack {
+-            Text("Preparing Critical Event Logs", comment: "Preparing critical event log text")
++            Text(NSLocalizedString("Preparing Critical Event Logs", comment: "Preparing critical event log text"))
+                 .bold()
+             ProgressView(progress: CGFloat(viewModel.progress))
+                 .accentColor(.loopAccent)
+@@ -62,7 +62,7 @@ struct CriticalEventLogExportView: View {
+                 .frame(width: 50, height: 50)
+                 .foregroundColor(.loopAccent)
+                 .padding()
+-            Text("Critical Event Log Ready", comment: "Critical event log ready text")
++            Text(NSLocalizedString("Critical Event Log Ready", comment: "Critical event log ready text"))
+                 .bold()
+         }
+         .sheet(isPresented: $viewModel.showingShare, onDismiss: {
+@@ -74,8 +74,8 @@ struct CriticalEventLogExportView: View {
+     }
+ 
+     private var errorAlert: SwiftUI.Alert {
+-        Alert(title: Text("Error Exporting Logs", comment: "Critical event log export error alert title"),
+-              message: Text("Critical Event Logs were not able to be exported.", comment: "Critical event log export error alert message"),
++        Alert(title: Text(NSLocalizedString("Error Exporting Logs", comment: "Critical event log export error alert title")),
++              message: Text(NSLocalizedString("Critical Event Logs were not able to be exported.", comment: "Critical event log export error alert message")),
+               primaryButton: errorAlertPrimaryButton,
+               secondaryButton: errorAlertSecondaryButton)
+     }
+diff --git a/Loop/Views/SettingsView.swift b/Loop/Views/SettingsView.swift
+index c3ec98b8..67c797ce 100644
+--- a/Loop/Views/SettingsView.swift
++++ b/Loop/Views/SettingsView.swift
+@@ -339,7 +339,7 @@ extension SettingsView {
+     
+     private var pumpChoices: [ActionSheet.Button] {
+         var result = viewModel.pumpManagerSettingsViewModel.availableDevices.map { availableDevice in
+-            ActionSheet.Button.default(Text(availableDevice.localizedTitle)) {
++            ActionSheet.Button.default(Text(NSLocalizedString(availableDevice.localizedTitle,comment: "Title for Pump manager option in the alert"))) {
+                 self.viewModel.pumpManagerSettingsViewModel.didTapAdd(availableDevice)
+             }
+         }
+@@ -369,8 +369,8 @@ extension SettingsView {
+             LargeButton(action: { sheet = .favoriteFoods },
+                         includeArrow: true,
+                         imageView: Image("Favorite Foods Icon").renderingMode(.template).foregroundColor(carbTintColor),
+-                        label: "Favorite Foods",
+-                        descriptiveText: "Simplify Carb Entry")
++                        label:NSLocalizedString("Favorite Foods", comment: "Title text for section to manage and select favorite foods"),
++                        descriptiveText:NSLocalizedString("Simplify Carb Entry",comment: "Descriptive text for button to simplify the process of entering carbohydrate information") )
+         }
+     }
+     
+@@ -378,7 +378,7 @@ extension SettingsView {
+         var result = viewModel.cgmManagerSettingsViewModel.availableDevices
+             .sorted(by: {$0.localizedTitle < $1.localizedTitle})
+             .map { availableDevice in
+-                ActionSheet.Button.default(Text(availableDevice.localizedTitle)) {
++                ActionSheet.Button.default(Text(NSLocalizedString(availableDevice.localizedTitle,comment: "Title for CGM manager option in the alert"))) {
+                     self.viewModel.cgmManagerSettingsViewModel.didTapAdd(availableDevice)
+             }
+         }
+diff --git a/Loop/Views/SimpleBolusView.swift b/Loop/Views/SimpleBolusView.swift
+index 2a7fc3fe..b57a24df 100644
+--- a/Loop/Views/SimpleBolusView.swift
++++ b/Loop/Views/SimpleBolusView.swift
+@@ -6,6 +6,7 @@
+ //  Copyright © 2020 LoopKit Authors. All rights reserved.
+ //
+ 
++import Combine
+ import SwiftUI
+ import LoopKit
+ import LoopKitUI
+@@ -17,7 +18,6 @@ struct SimpleBolusView: View {
+     @Environment(\.dismissAction) var dismiss
+     
+     @State private var shouldBolusEntryBecomeFirstResponder = false
+-    @State private var isKeyboardVisible = false
+     @State private var isClosedLoopOffInformationalModalVisible = false
+ 
+     @ObservedObject var viewModel: SimpleBolusViewModel
+@@ -43,33 +43,24 @@ struct SimpleBolusView: View {
+         
+     var body: some View {
+         GeometryReader { geometry in
+-            VStack(spacing: 0) {
+-                List() {
+-                    self.infoSection
+-                    self.summarySection
+-                }
+-                // As of iOS 13, we can't programmatically scroll to the Bolus entry text field.  This ugly hack scoots the
+-                // list up instead, so the summarySection is visible and the keyboard shows when you tap "Enter Bolus".
+-                // Unfortunately, after entry, the field scoots back down and remains hidden.  So this is not a great solution.
+-                // TODO: Fix this in Xcode 12 when we're building for iOS 14.
+-                .padding(.top, self.shouldAutoScroll(basedOn: geometry) ? -200 : 0)
+-                .insetGroupedListStyle()
+-                .navigationBarTitle(Text(self.title), displayMode: .inline)
+-                
++            List() {
++                self.infoSection
++                self.summarySection
++            }
++            // As of iOS 13, we can't programmatically scroll to the Bolus entry text field.  This ugly hack scoots the
++            // list up instead, so the summarySection is visible and the keyboard shows when you tap "Enter Bolus".
++            // Unfortunately, after entry, the field scoots back down and remains hidden.  So this is not a great solution.
++            // TODO: Fix this in Xcode 12 when we're building for iOS 14.
++            .padding(.top, self.shouldAutoScroll(basedOn: geometry) ? -200 : 0)
++            .insetGroupedListStyle()
++            .navigationBarTitle(Text(self.title), displayMode: .inline)
++            .safeAreaInset(edge: .bottom, spacing: 0) {
+                 self.actionArea
+-                    .frame(height: self.isKeyboardVisible ? 0 : nil)
+-                    .opacity(self.isKeyboardVisible ? 0 : 1)
+             }
+-            .onKeyboardStateChange { state in
+-                self.isKeyboardVisible = state.height > 0
+-                
+-                if state.height == 0 {
+-                    // Ensure tapping 'Enter Bolus' can make the text field the first responder again
+-                    self.shouldBolusEntryBecomeFirstResponder = false
+-                }
++            .onReceive(NotificationCenter.default.publisher(for: UIResponder.keyboardDidHideNotification)) { _ in
++                // Ensure tapping 'Enter Bolus' can make the text field the first responder again.
++                self.shouldBolusEntryBecomeFirstResponder = false
+             }
+-            .keyboardAware()
+-            .edgesIgnoringSafeArea(self.isKeyboardVisible ? [] : .bottom)
+             .alert(item: self.$viewModel.activeAlert, content: self.alert(for:))
+         }
+     }
+@@ -263,13 +254,13 @@ struct SimpleBolusView: View {
+             label: {
+                 switch viewModel.actionButtonAction {
+                 case .saveWithoutBolusing:
+-                    return Text("Save without Bolusing", comment: "Button text to save carbs and/or manual glucose entry without a bolus")
++                    return Text(NSLocalizedString("Save without Bolusing", comment: "Button text to save carbs and/or manual glucose entry without a bolus"))
+                 case .saveAndDeliver:
+-                    return Text("Save and Deliver", comment: "Button text to save carbs and/or manual glucose entry and deliver a bolus")
++                    return Text(NSLocalizedString("Save and Deliver", comment: "Button text to save carbs and/or manual glucose entry and deliver a bolus"))
+                 case .enterBolus:
+-                    return Text("Enter Bolus", comment: "Button text to begin entering a bolus")
++                    return Text(NSLocalizedString("Enter Bolus", comment: "Button text to begin entering a bolus"))
+                 case .deliver:
+-                    return Text("Deliver", comment: "Button text to deliver a bolus")
++                    return Text(NSLocalizedString("Deliver", comment: "Button text to deliver a bolus"))
+                 }
+             }
+         )
+@@ -282,13 +273,13 @@ struct SimpleBolusView: View {
+         switch alert {
+         case .carbEntryPersistenceFailure:
+             return SwiftUI.Alert(
+-                title: Text("Unable to Save Carb Entry", comment: "Alert title for a carb entry persistence error"),
+-                message: Text("An error occurred while trying to save your carb entry.", comment: "Alert message for a carb entry persistence error")
++                title: Text(NSLocalizedString("Unable to Save Carb Entry", comment: "Alert title for a carb entry persistence error")),
++                message: Text(NSLocalizedString("An error occurred while trying to save your carb entry.", comment: "Alert message for a carb entry persistence error"))
+             )
+         case .manualGlucoseEntryPersistenceFailure:
+             return SwiftUI.Alert(
+-                title: Text("Unable to Save Manual Glucose Entry", comment: "Alert title for a manual glucose entry persistence error"),
+-                message: Text("An error occurred while trying to save your manual glucose entry.", comment: "Alert message for a manual glucose entry persistence error")
++                title: Text(NSLocalizedString("Unable to Save Manual Glucose Entry", comment: "Alert title for a manual glucose entry persistence error")),
++                message: Text(NSLocalizedString("An error occurred while trying to save your manual glucose entry.", comment: "Alert message for a manual glucose entry persistence error"))
+             )
+         case .infoPopup:
+             return closedLoopOffInformationalModal()
+@@ -302,9 +293,9 @@ struct SimpleBolusView: View {
+         case .glucoseBelowSuspendThreshold:
+             let title: Text
+             if viewModel.bolusRecommended {
+-                title = Text("Low Glucose", comment: "Title for bolus screen warning when glucose is below suspend threshold, but a bolus is recommended")
++                title = Text(NSLocalizedString("Low Glucose", comment: "Title for bolus screen warning when glucose is below suspend threshold, but a bolus is recommended"))
+             } else {
+-                title = Text("No Bolus Recommended", comment: "Title for bolus screen warning when glucose is below suspend threshold, and a bolus is not recommended")
++                title = Text(NSLocalizedString("No Bolus Recommended", comment: "Title for bolus screen warning when glucose is below suspend threshold, and a bolus is not recommended"))
+             }
+             let suspendThresholdString = formatGlucose(viewModel.suspendThreshold)
+             return WarningView(
+@@ -314,7 +305,7 @@ struct SimpleBolusView: View {
+         case .glucoseWarning:
+             let warningThresholdString = formatGlucose(LoopConstants.simpleBolusCalculatorGlucoseWarningLimit)
+             return WarningView(
+-                title: Text("Low Glucose", comment: "Title for bolus screen warning when glucose is below glucose warning limit."),
++                title: Text(NSLocalizedString("Low Glucose", comment: "Title for bolus screen warning when glucose is below glucose warning limit.")),
+                 caption: Text(String(format: NSLocalizedString("Your glucose is below %1$@. Are you sure you want to bolus?", comment: "Format string for simple bolus screen warning when glucose is below glucose warning limit."), warningThresholdString))
+             )
+         case .glucoseBelowRecommendationLimit:
+@@ -325,34 +316,34 @@ struct SimpleBolusView: View {
+                 caption = NSLocalizedString("Your glucose is low. Eat carbs and monitor closely.", comment: "Bolus screen warning when no bolus is recommended due to glucose input value below recommendation threshold for meal bolus")
+             }
+             return WarningView(
+-                title: Text("No Bolus Recommended", comment: "Title for bolus screen warning when no bolus is recommended"),
++                title: Text(NSLocalizedString("No Bolus Recommended", comment: "Title for bolus screen warning when no bolus is recommended")),
+                 caption: Text(caption)
+             )
+         case .glucoseOutOfAllowedInputRange:
+             let glucoseMinString = formatGlucose(LoopConstants.validManualGlucoseEntryRange.lowerBound)
+             let glucoseMaxString = formatGlucose(LoopConstants.validManualGlucoseEntryRange.upperBound)
+             return WarningView(
+-                title: Text("Glucose Entry Out of Range", comment: "Title for bolus screen warning when glucose entry is out of range"),
++                title: Text(NSLocalizedString("Glucose Entry Out of Range", comment: "Title for bolus screen warning when glucose entry is out of range")),
+                 caption: Text(String(format: NSLocalizedString("A manual glucose entry must be between %1$@ and %2$@.", comment: "Warning for simple bolus when glucose entry is out of range. (1: upper bound) (2: lower bound)"), glucoseMinString, glucoseMaxString)))
+         case .maxBolusExceeded:
+             return WarningView(
+-                title: Text("Maximum Bolus Exceeded", comment: "Title for bolus screen warning when max bolus is exceeded"),
++                title: Text(NSLocalizedString("Maximum Bolus Exceeded", comment: "Title for bolus screen warning when max bolus is exceeded")),
+                 caption: Text(String(format: NSLocalizedString("Your maximum bolus amount is %1$@.", comment: "Warning for simple bolus when max bolus is exceeded. (1: maximum bolus)"), viewModel.maximumBolusAmountString )))
+         case .recommendationExceedsMaxBolus:
+             return WarningView(
+-                title: Text("Recommended Bolus Exceeds Maximum Bolus", comment: "Title for bolus screen warning when recommended bolus exceeds max bolus"),
++                title: Text(NSLocalizedString("Recommended Bolus Exceeds Maximum Bolus", comment: "Title for bolus screen warning when recommended bolus exceeds max bolus")),
+                 caption: Text(String(format: NSLocalizedString("Your recommended bolus exceeds your maximum bolus amount of %1$@.", comment: "Warning for simple bolus when recommended bolus exceeds max bolus. (1: maximum bolus)"), viewModel.maximumBolusAmountString )))
+         case .carbohydrateEntryTooLarge:
+             let maximumCarbohydrateString = QuantityFormatter(for: .gram()).string(from: LoopConstants.maxCarbEntryQuantity)!
+             return WarningView(
+-                title: Text("Carbohydrate Entry Too Large", comment: "Title for bolus screen warning when carbohydrate entry is too large"),
++                title: Text(NSLocalizedString("Carbohydrate Entry Too Large", comment: "Title for bolus screen warning when carbohydrate entry is too large")),
+                 caption: Text(String(format: NSLocalizedString("The maximum amount allowed is %1$@.", comment: "Warning for simple bolus when carbohydrate entry is too large. (1: maximum carbohydrate entry)"), maximumCarbohydrateString)))
+         }
+     }
+     
+     private func closedLoopOffInformationalModal() -> SwiftUI.Alert {
+         return SwiftUI.Alert(
+-            title: Text("Closed Loop OFF", comment: "Alert title for closed loop off informational modal"),
++            title: Text(NSLocalizedString("Closed Loop OFF", comment: "Alert title for closed loop off informational modal")),
+             message: Text(String(format: NSLocalizedString("%1$@ is operating with Closed Loop in the OFF position. Your pump and CGM will continue operating, but the app will not adjust dosing automatically.", comment: "Alert message for closed loop off informational modal. (1: app name)"), Bundle.main.bundleDisplayName))
+         )
+     }
+diff --git a/Loop/zh-Hans.lproj/InfoPlist.strings b/Loop/zh-Hans.lproj/InfoPlist.strings
+index 09fb0ea7..35e2209b 100644
+--- a/Loop/zh-Hans.lproj/InfoPlist.strings
++++ b/Loop/zh-Hans.lproj/InfoPlist.strings
+@@ -15,4 +15,3 @@
+ 
+ /* Privacy - Health Update Usage Description */
+ "NSHealthUpdateUsageDescription" = "在应用程序和手表中输入的碳水化合物膳食数据存储在健康数据库中。从CGM检索的葡萄糖数据安全地存储在HealthKit中。";
+-
+diff --git a/Loop/zh-Hans.lproj/Localizable.strings b/Loop/zh-Hans.lproj/Localizable.strings
+index c132f5ea..ea51b3fb 100644
+--- a/Loop/zh-Hans.lproj/Localizable.strings
++++ b/Loop/zh-Hans.lproj/Localizable.strings
+@@ -1,21 +1,6 @@
+ /* The string format appended to active insulin that describes pending insulin. (1: pending insulin) */
+ " (pending: %@)" = " (待执行: %@)";
+ 
+-/* The format for an active override preset. (1: preset symbol)(2: preset name) */
+-"%@ %@" = "%1$@ %2$@";
+-
+-/* Formats absorbed carb value */
+-"%@ absorbed" = "%@ 已吸收";
+-
+-/* The subtitle format describing total insulin. (1: localized insulin total) */
+-"%@ U Total" = "%@ 单位 总量";
+-
+-/* Appends a full-stop to a statement */
+-"%@." = "%@.";
+-
+-/* Format string for glucose target range. (1: Min target)(2: Max target)(3: glucose unit) */
+-"%1$@ – %2$@ %3$@" = "%1$@ – %2$@ %3$@";
+-
+ /* Format string for carb ratio average. (1: value)(2: carb unit) */
+ "%1$@ %2$@/U" = "%1$@ %2$@/单位";
+ 
+@@ -34,9 +19,24 @@
+ /* The format string for the app name and version number. (1: bundle name)(2: bundle version) */
+ "%1$@ v%2$@" = "%1$@ v%2$@";
+ 
++/* Format string for glucose target range. (1: Min target)(2: Max target)(3: glucose unit) */
++"%1$@ – %2$@ %3$@" = "%1$@ – %2$@ %3$@";
++
+ /* Formats (1: carb value) and (2: food type) */
+ "%1$@: %2$@" = "%1$@: %2$@";
+ 
++/* The format for an active override preset. (1: preset symbol)(2: preset name) */
++"%@ %@" = "%1$@ %2$@";
++
++/* Formats absorbed carb value */
++"%@ absorbed" = "%@ 已吸收";
++
++/* The subtitle format describing total insulin. (1: localized insulin total) */
++"%@ U Total" = "%@ 单位 总量";
++
++/* Appends a full-stop to a statement */
++"%@." = "%@.";
++
+ /* Description of the prediction input effect for glucose momentum */
+ "15 min glucose regression coefficient (b₁), continued with decay over 30 min" = "15分钟葡萄糖回归系数（b1），持续30分钟衰减";
+ 
+@@ -47,10 +47,13 @@
+ "A model based on the published absorption of Fiasp insulin." = "基于公布的Fiasp胰岛素吸收的模型";
+ 
+ /* Subtitle of Rapid-Acting – Adult preset */
+-"A model based on the published absorption of Humalog, Novolog, and Apidra insulin in adults." = "基于已公布的Humalog，Novolog和Apidra胰岛素在成人中吸收的模型。";
++"A model based on the published absorption of Humalog, Novolog, and Apidra insulin in adults." = "基于已公布的(优泌乐)Humalog，(诺和诺德)Novolog和(艾倍得)Apidra胰岛素在成人中吸收的模型。";
++
++/* Subtitle of Lyumjev preset */
++"A model based on the published absorption of Lyumjev insulin." = "基于公布的(超速效赖浦)Lyumjev胰岛素吸收的模型";
+ 
+ /* Action to copy the recommended Bolus value to the actual Bolus Field */
+-"AcceptRecommendedBolus" = "按照推荐的大剂量输注";
++"AcceptRecommendedBolus" = "AcceptRecommendedBolus";
+ 
+ /* The title of the Carbs On-Board graph */
+ "Active Carbohydrates" = "活性碳水化合物";
+@@ -58,6 +61,9 @@
+ /* The string format describing active carbohydrates. (1: localized glucose value description) */
+ "Active Carbohydrates: %@" = "活性碳水化合物: %@";
+ 
++/* Title describing quantity of still-absorbing carbohydrates */
++"Active Carbs" = "活性碳水化合物";
++
+ /* The title of the Insulin On-Board graph */
+ "Active Insulin" = "活性胰岛素";
+ 
+@@ -67,6 +73,43 @@
+ /* Title of the user activity for adding carbs */
+ "Add Carb Entry" = "添加碳水化合物";
+ 
++/* */
++"Edit Carb Entry" = "编辑碳水";
++
++/* Back button text for bolus screen to return to carb entry screen */
++"Carb Entry" = "添加碳水";
++
++/* Title of the carb entry date picker cell */
++"Date" = "日期";
++
++/* Title of the carb entry absorption time cell */
++"Absorption Time" = "吸收时间";
++
++/* Carb entry section footer text explaining absorption time */
++"Choose a longer absorption time for larger meals, or those containing fats and proteins. This is only guidance to the algorithm and need not be exact." = "如果吃大餐请选择比较长的吸收时间，或者是以脂肪和蛋白为主的食物。该设置仅为算法的一般原则，具体请根据自身情况调整";
++
++/* Title for card displaying carb entry and bolus recommendation */
++"Bolus Summary" = "胰岛素注射";
++
++/* Title for card displaying carb entry and bolus recommendation */
++"Recommended Bolus" = "推荐大剂量";
++
++/* Button text to begin entering a bolus */
++"Enter Bolus" = "注射大剂量";
++
++/* Button text prompting manual glucose entry on bolus screen */
++"Enter Fingerstick Glucose" = "输入血糖值";
++
++
++/* The button text to save a carb entry without bolusing*/
++"Save without Bolusing" = "保存并且不执行的大剂量";
++
++/* Title text for bolus screen following a carb entry */
++"Meal Bolus" = "正餐大剂量";
++
++/* The button text to initiate a bolus */
++"Deliver" = "输注";
++
+ /* Action sheet title selecting CGM
+    Title text for button to set up a CGM */
+ "Add CGM" = "添加CGM";
+@@ -78,24 +121,30 @@
+    Title text for button to set up a new pump */
+ "Add Pump" = "添加泵";
+ 
+-/* Title text for button to set up a service */
+-"Add Service" = "Add Service";
++/* The title of the Amplitude service */
++"Amplitude" = "振幅";
+ 
+-/* The title of the section containing algorithm settings */
+-"Algorithm Settings" = "算法设置";
++/* Subtitle of Rapid-Acting – Children preset */
++"An adjustment to the adult model based on empirical effects in children." = "在成人胰岛素模型基础上专为儿童修改的胰岛素代谢模型";
++
++/* The title of the amplitude API key credential */
++"API Key" = "API Key";
++
++/* The title of the nightscout API secret credential */
++"API Secret" = "API密码";
+ 
+ /* Confirmation message for deleting a CGM */
+ "Are you sure you want to delete this CGM?" = "确定要删除该CGM数据源？";
+ 
+-/* Confirmation message for deleting a service */
+-"Are you sure you want to delete this service?" = "Are you sure you want to delete this service?";
+-
+ /* Format fragment for a specific time */
+ "at %@" = "%@分钟内";
+ 
+ /* The message displayed during a device authentication prompt for bolus specification */
+ "Authenticate to Bolus %@ Units" = "解锁以输注大剂量 %@ 单位";
+ 
++/* (No Comment) */
++"Basal rate (U/h)" = "基础率值 [U/小时]";
++
+ /* Details for configuration error when basal rate schedule is missing */
+ "Basal Rate Schedule" = "基础率表";
+ 
+@@ -116,6 +165,9 @@
+ /* The title of the cancel action in an action sheet */
+ "Cancel" = "取消";
+ 
++/* (No Comment) */
++"Cancel Temp Basal" = "取消临时基础率";
++
+ /* The title of the cell indicating a bolus is being canceled */
+ "Canceling Bolus" = "取消大剂量";
+ 
+@@ -124,7 +176,7 @@
+ 
+ /* The title of the carb ratios schedule screen
+    The title text for the carb ratio schedule */
+-"Carb Ratios" = "碳水化合物吸收率";
++"Carb Ratios" = "碳水化合物比例";
+ 
+ /* Title of the prediction input effect for carbohydrates */
+ "Carbohydrates" = "碳水化合物";
+@@ -150,8 +202,11 @@
+ /* The title text for the looping enabled switch cell */
+ "Closed Loop" = "开启闭环";
+ 
++/* The description text for the looping enabled switch cell when closed loop is not allowed because the sensor is inactive */
++"Closed Loop requires an active CGM Sensor Session" = "闭环模式需要活跃的CGM传感器会话";
++
+ /* The title of the action used to dismiss an error alert */
+-"com.loudnate.LoopKit.errorAlertActionTitle" = "OK";
++"com.loudnate.LoopKit.errorAlertActionTitle" = "确定";
+ 
+ /* The title of the configuration section in settings */
+ "Configuration" = "配置";
+@@ -159,9 +214,6 @@
+ /* The error message displayed for configuration errors. (1: configuration error details) */
+ "Configuration Error: %1$@" = "配置错误：%1$@";
+ 
+-/* Default alert dismissal */
+-"Continue" = "继续";
+-
+ /* The title of the continuous glucose monitor section in settings */
+ "Continuous Glucose Monitor" = "连续葡萄糖监测";
+ 
+@@ -175,15 +227,12 @@
+ /* The title of the cell indicating a generic temporary override is enabled */
+ "Custom Override" = "自定义覆盖";
+ 
+-/* The title of the button to remove the credentials for a service */
+-"Delete Account" = "删除账户";
++/* The title of the Loggly customer token credential */
++"Customer Token" = "用户Token";
+ 
+ /* Button title to delete CGM */
+ "Delete CGM" = "删除CGM数据源";
+ 
+-/* Button title to delete a service */
+-"Delete Service" = "Delete Service";
+-
+ /* Title text for delivery limits */
+ "Delivery Limits" = "输注限制";
+ 
+@@ -200,10 +249,7 @@
+ "Error Canceling Bolus" = "无法取消大剂量";
+ 
+ /* The alert title for a resume error */
+-"Error Resuming" = "恢复输注错误";
+-
+-/* Segmented button title for insulin delivery log event history */
+-"Event History" = "历史事件";
++"Error Resuming" = "无法恢复输注";
+ 
+ /* The subtitle format describing eventual glucose. (1: localized glucose value description) */
+ "Eventually %@" = "最终 %@";
+@@ -212,7 +258,7 @@
+ "Exceeds Maximum Bolus" = "超过大剂量最大输注限制";
+ 
+ /* Title of insulin model preset */
+-"Fiasp" = "Fiasp";
++"Fiasp" = "Fiasp超速效";
+ 
+ /* The format string used to describe a finite workout targets duration */
+ "For %1$@" = "对于 %1$@";
+@@ -229,6 +275,9 @@
+ /* Title of the prediction input effect for glucose momentum */
+ "Glucose Momentum" = "葡萄糖增量预测算法";
+ 
++/* The placeholder text for the nightscout site URL credential */
++"https://mysite.herokuapp.com" = "https://mysite.herokuapp.com";
++
+ /* The title of a target alert action specifying an indefinitely long workout targets duration */
+ "Indefinitely" = "永久";
+ 
+@@ -264,27 +313,33 @@
+ /* The loading message for the diagnostic report screen */
+ "Loading..." = "读取中...";
+ 
++/* The title of the loggly service */
++"Loggly" = "日志记录";
++
+ /* The notification title for a loop failure */
+ "Loop Failure" = "Loop失败";
+ 
+ /* The notification alert describing a long-lasting loop failure. The substitution parameter is the time interval since the last loop */
+ "Loop has not completed successfully in %@" = "Loop运行异常 %@";
+ 
++/* (No Comment) */
++"Manual Temp Basal" = "手动设置临时基础";
++
++/* (No Comment) */
++"Max basal limit" = "最大的大剂量限制";
++
+ /* The error message for missing data. (1: missing data details) */
+ "Missing data: %1$@" = "数据缺失: %1$@";
+ 
+ /* Details for missing data error when momentum effects are missing */
+ "Momentum effects" = "葡萄糖动量效应";
+ 
+-/* Sensor state description for the non-valid state */
+-"Needs Attention" = "请注意";
++/* The title of the Nightscout service */
++"Nightscout" = "Nightscout";
+ 
+ /* The error message displayed for device connection errors. */
+ "No connected devices, or failure during device connection" = "没有连接的设备，或设备连接期间发生故障";
+ 
+-/* Notification Setting Status is On */
+-"On" = "开";
+-
+ /* The title text for the override presets */
+ "Override Presets" = "覆盖预设置";
+ 
+@@ -337,7 +392,7 @@
+ "Recommended Bolus: %@ Units" = "推荐大剂量：%@单位";
+ 
+ /* Details for missing data error when reservoir data is missing */
+-"Reservoir" = "胰岛素容量";
++"Reservoir" = "储药器";
+ 
+ /* Title of the prediction input effect for retrospective correction */
+ "Retrospective Correction" = "回顾性修正";
+@@ -348,6 +403,9 @@
+ /* The title of the services section in settings */
+ "Services" = "服务";
+ 
++/* (No Comment) */
++"Set" = "设置";
++
+ /* The label of the settings button */
+ "Settings" = "设置";
+ 
+@@ -357,6 +415,9 @@
+ /* Format fragment for a start time */
+ "since %@" = "自从%@分钟前";
+ 
++/* The title of the nightscout site URL credential */
++"Site URL" = "网址";
++
+ /* The format for the description of a temporary override start date */
+ "starting at %@" = "开始于 %@";
+ 
+@@ -369,6 +430,9 @@
+ /* The subtitle of the cell displaying an action to resume insulin delivery */
+ "Tap to Resume" = "点击恢复输注";
+ 
++/* The subtitle of the cell displaying an action to add a manually measurement glucose value */
++"Tap to Add" = "点击添加";
++
+ /* Subtitle description of Walsh insulin model setting */
+ "The legacy model used by Loop, allowing customization of action duration." = "Loop使用的默认模型参数，您可以自行修改胰岛素代谢时间。";
+ 
+@@ -376,13 +440,7 @@
+ "The maximum bolus amount is %@ Units" = "大剂量输注最大限制为%@单位";
+ 
+ /* The short unit display string for international units of insulin */
+-"U" = "U";
+-
+-/* Event title displayed when StoredPumpEvent.title is not set
+-   label for when the alert mute end time is unknown
+-   result when time cannot be formatted
+-   The default description to use when an entry has no dose description */
+-"Unknown" = "未知";
++"U" = "单位";
+ 
+ /* The format for the description of a temporary override end date */
+ "until %@" = "直到 %@";
+@@ -391,7 +449,10 @@
+ "Use Workout Glucose Targets" = "使用运动状态的血糖目标";
+ 
+ /* Title of insulin model setting */
+-"Walsh" = "Walsh";
++"Walsh" = "Walsh 胰岛素曲线";
++
++/* Label for manual glucose entry row on bolus screen */
++"Fingerstick Glucose" = "血糖";
+ 
+ /* Explanation of suspend threshold */
+ "When current or forecasted glucose is below the suspend threshold, Loop will not recommend a bolus, and will always recommend a temporary basal rate of 0 units per hour." = "当前或预测的葡萄糖低于暂停阈值时，Loop不推荐推注，并且总是建议每小时0单位的临时基础速率。";
+@@ -399,3 +460,519 @@
+ /* The label of the workout mode toggle button */
+ "Workout Targets" = "运动模式血糖目标";
+ 
++/*-----------------------------------------------------------------------------*/
++// FreeAPS strings
++
++"Microboluses" = "微型大剂量";
++
++"Caution! Microboluses have potential to reduce the safety effects of other mitigations like max temp basal rate. Please be careful!\nThe actual size of a microbolus is always limited to the partial application of recommended bolus." = "注意！自动大剂量会降低安全性，如最大临时基础的输注限制。\n 自动大剂量的输注量为推荐总量一部分,不会一次性全部输注。";
++
++"Enable With Carbs" = "仅在有活性碳水化合物时启用自动大剂量";
++
++"Enable Without Carbs" = "即使没有活性碳水也启用自动大剂量";
++
++"Partial Bolus Application" = "自动大剂量输注占比(指单次输注推荐大剂量的总量占比)";
++
++"What part of the recommended bolus will be applied automatically." = "推荐的胰岛素注射量中哪部分将自动应用。";
++
++"Basal Rate Multiplier" = "基础率倍数";
++
++"Max basal limit" = "最大的大剂量限制";
++
++"Limits the maximum basal rate to a multiple of the scheduled basal rate in loop. The value cannot exceed your maximum basal rate setting. This setting is ignored if microboluses are disabled." = "将最大基础率限制为回路中计划基础率的倍数。该值不能超过您的最大基础率设置。如果禁用了微量注射，此设置将被忽略。";
++
++"Temporary overrides" = "临时覆盖";
++
++"Disable MB by enabling temporary override" = "通过启用临时覆盖来禁用微量注射";
++
++"If the override's target range starts at the given value or more" = "如果覆盖的目标范围从给定值或更高开始";
++
++"Other Options" = "其他选项";
++
++"Open bolus screen after carbs on watch" = "在手表上输入碳水化合物后打开注射屏幕";
++
++"Minimum Bolus Size" = "最小注射量";
++
++"Last Event" = "最近事件";
++
++"This is the minimum microbolus size in units that will be delivered. Only if the microbolus calculated is equal to or greater than this number of units will a bolus be delivered." = "这是将要输送的最小微量注射单位。只有当计算出的微量注射等于或大于这个单位数时，才会输送注射。";
++
++"Disabled" = "停用";
++
++"Always" = "总是";
++
++"With Carbs" = "含碳水化合物";
++
++"Without Carbs" = "不含碳水化合物";
++
++"Export Settings" = "导出设置";
++
++"Import Settings" = "导入设置";
++
++"Manual Temp Basal" = "手动设置临时基础";
++
++"Basal rate (U/h)" = "基础率值 [U/小时]";
++
++"Duration" = "持续时间";
++
++"%.0f h %02.0f min" = "%.0f h %02.0f min";
++
++"Cancel Temp Basal" = "取消临时基础率";
++
++"Set" = "设置";
++
++"Safety" = "安全";
++
++"Allow MBs when the sensor value is invalid" = "当传感器值无效时允许微量注射";
++
++"Sometimes you may see an exclamation mark next to the glucose value. In such cases microboluses will not be applied. Turn this setting on if you want to ignore warnings." = "有时您可能会看到血糖值旁边有一个感叹号。在这种情况下，将不会应用微量注射。如果您想忽略警告，请打开此设置。";
++
++"Other FreeAPS settings" = "其他 FreeAPS 设置";
++
++"Show required carbs on the app badge" = "在应用图标上显示所需碳水化合物";
++
++"Allow MBs when glucose is below target range" = "当血糖低于目标范围时允许微量注射";
++
++"Retrospective Correction interval" = "回顾性校正间隔";
++
++
++/* Title for bolus screen notice when glucose data is missing or stale */
++"No Recent Glucose Data" = "无最新血糖数据";
++
++/* The title of the cell indicating that there is no recent glucose */
++"No Recent Glucose" = "无近期血糖数据";
++
++/* Caption for bolus screen notice when glucose data is missing or stale */
++"Enter a blood glucose from a meter for a recommended bolus amount." = "请输入血糖仪测得的血糖值,以获得推荐的胰岛素剂量。";
++
++/* The title of the Dosing Strategy section in settings */
++"Dosing Strategy" = "胰岛素剂量策略";
++
++/* Title string for temp basal only dosing strategy */
++"Temp Basal Only" = "仅临时基础率";
++
++/* Description string for temp basal only dosing strategy */
++"Loop will set temporary basal rates to increase and decrease insulin delivery." = "Loop将设置临时基础率来增加或减少胰岛素输注。";
++
++/* Title string for automatic bolus dosing strategy */
++"Automatic Bolus" = "自动大剂量";
++
++/* Description string for automatic bolus dosing strategy */
++"Loop will automatically bolus when insulin needs are above scheduled basal, and will use temporary basal rates when needed to reduce insulin delivery below scheduled basal." =  "当胰岛素需求高于预设基础率时，Loop将自动注射大剂量胰岛素；当需要将胰岛素输注降低到预设基础率以下时，Loop将使用临时基础率。";
++
++/* Alert Permissions button text
++   Title of alert management screen */
++"Alert Management" = "提醒管理";
++
++/* Alert Permissions button text
++   Notification & Critical Alert Permissions screen title */
++"Alert Permissions" = "提醒权限";
++
++/* The title of the section containing algorithm settings */
++"Algorithm Settings" = "算法设置";
++
++/* Alert Permissions descriptive text (1: app name) */
++"Notifications give you important %1$@ app information without requiring you to open the app." = "通知让您无需打开应用程序即可获取重要的 %1$@ 应用信息。";
++
++/* Alert Permissions descriptive text (1: app name) */
++"Notifications give you important %1$@ app information without requiring you to open the app.\n\nKeep these turned ON in your phone’s settings to ensure you receive %1$@ Notifications, Critical Alerts, and Time Sensitive Notifications." = "通知让您无需打开应用程序即可获取重要的 %1$@ 应用信息。\n\n请在手机设置中保持这些通知开启，以确保您接收 %1$@ 通知、关键警报和时间敏感通知。";
++
++/* Description of missed meal notifications. */
++"When enabled, Loop can notify you when it detects a meal that wasn't logged." = "启用后，Loop 可以在检测到未记录的用餐时通知您。";
++
++/* Manage Permissions in Settings button text */
++"Manage Permissions in Settings" = "在设置中管理权限";
++
++/* Notification Delivery Status text */
++"Notification Delivery" = "通知发送状态";
++
++/* Notifications Status text */
++"Notifications" = "通知状态";
++
++/* Critical Alerts Status text */
++"Critical Alerts" = "重要警报";
++
++/* Time Sensitive Status text */
++"Time Sensitive Notifications" = "时效性通知";
++
++/* Section title for Support
++   The title of the support section in settings */
++"Support" = "支持";
++
++/* Get help with Alert Permissions support button text */
++"Get help with Alert Permissions" = "获取提醒权限帮助";
++
++/* Immediate Delivery status text */
++"Immediate" = "即时";
++
++/* text on */
++"On" = "开";
++
++/* text off */
++"Off" = "关";
++
++/* Title text for button to Therapy Settings */
++"Therapy Settings" = "治疗设置";
++
++/* Navigation Link Title for Usage Data Sharing */
++"Usage Data Sharing" = "使用数据共享";
++
++/* Title in UsageDataPrivacyPreferenceView for no sharing */
++"No Sharing" = "不共享";
++
++/* Title on UsageDataPrivacyPreferenceView */
++"Share Data" = "共享数据";
++
++/* Title in UsageDataPrivacyPreferenceView for shareInstallationStatsOnly */
++"Share Version Only" = "仅共享版本信息";
++
++/* Navigation link title for Submit Bug Report */
++"Submit Bug Report" = "提交错误报告";
++
++/* Error message for reservoir view when reservoir empty
++   Status highlight message for emptyReservoir alarm.
++   Status highlight that a pump is out of insulin. */
++"No Insulin" = "没有胰岛素";
++
++/* Status highlight that insulin delivery was suspended. */
++"Insulin Suspended" = "胰岛素暂停";
++
++/* Error message for reservoir view during general pod fault
++   Status highlight when communications with the pod haven't happened recently. */
++"Signal Loss" = "信号丢失";
++
++/* Navigation title for algorithms experiments screen
++   The title of the Algorithm Experiments section in settings */
++"Algorithm Experiments" = "算法实验";
++
++/* Algorithm Experiments description. */
++"Algorithm Experiments are optional modifications to the Loop Algorithm. These modifications are less tested than the standard Loop Algorithm, so please use carefully." = "算法实验是对Loop算法的可选修改。这些修改的测试不如标准Loop算法充分，因此请谨慎使用。";
++
++/* The title of the section containing algorithm settings */
++"Algorithm Settings" = "算法设置";
++
++/* Title for Glucose Based Partial Application toggle */
++"Enable Glucose Based Partial Application" = "启用基于血糖的部分应用";
++
++/* Title for Integral Retrospective Correction toggle */
++"Enable Integral Retrospective Correction" = "启用积分回顾性修正";
++
++/* No comment provided by engineer. */
++"Caution" = "注意";
++
++/* Algorithm Experiments description second paragraph. */
++"In future versions of Loop these experiments may change, end up as standard parts of the Loop Algorithm, or be removed from Loop entirely. Please follow along in the Loop Zulip chat to stay informed of possible changes to these features." = "在未来的Loop版本中，这些实验可能会发生变化，成为Loop算法的标准部分，或完全从Loop中移除。请在Loop Zulip聊天中关注这些功能的可能变化。";
++
++/* Title for glucose based partial application experiment description
++   Title of glucose based partial application experiment */
++"Glucose Based Partial Application" = "基于血糖的部分应用";
++
++/* Title for integral retrospective correction experiment description
++   Title of integral retrospective correction experiment */
++"Integral Retrospective Correction" = "积分回顾性修正";
++
++"Favorite Foods" = "喜爱的食物";
++
++"Simplify Carb Entry" = "简化碳水化合物输入";
++
++/* No comment provided by engineer. */
++"Selecting a favorite food in the carb entry screen automatically fills in the carb quantity, food type, and absorption time fields! Tap the add button below to create your first favorite food!" = "在碳水化合物输入屏幕中选择喜爱的食物会自动填写碳水化合物数量、食物类型和吸收时间字段！点击下方的添加按钮以创建您的第一个喜爱的食物！";
++
++/* No comment provided by engineer. */
++"Add a new favorite food" = "添加新的喜爱的食物";
++
++
++/* No comment provided by engineer. */
++"Done" = "完成";
++
++/* Title text for button to set up a service */
++"Add Service" = "添加服务";
++
++/* Button title to delete a service */
++"Delete Service" = "删除服务";
++
++/* Descriptive text for button to add CGM device */
++"Tap here to set up a CGM" = "点击此处设置CGM设备";
++
++/* Descriptive text for button to add pump device */
++"Tap here to set up a pump" = "点击此处设置泵设备";
++
++/* The descriptive text of the add service button in settings */
++"Tap here to set up a Service" = "点击此处设置服务";
++
++/* The title of the export critical event logs in support */
++"Export Critical Event Logs" = "导出关键事件日志";
++
++/* The export file name formatted string (1: timestamp) */
++"Export-%1$@" = "导出-%1$@";
++
++/* Settings app profile section */
++"App Profile" = "应用配置文件";
++
++/* remaining time in setting's profile expiration section */
++" remaining" = "后过期";
++
++/* Settings App Profile expiration view */
++"Profile Expiration" = "配置文件过期时间";
++
++/* Time that profile expires */
++"Profile expires " = "配置文件过期时间 ";
++
++/* The title text for how to update */
++"How to update (LoopDocs)" = "如何更新 (LoopDocs)";
++
++/* The format string for the app name and version number. (1: bundle name)(2: bundle version) */
++"%1$@ v%2$@" = "%1$@ v%2$@";
++
++/* Descriptive text for Therapy Settings */
++"Diabetes Treatment" = "糖尿病治疗";
++
++/* Alert Permissions descriptive text */
++"Alert Permissions and Mute Alerts" = "警报权限和静音警报";
++
++/* Descriptive text for Insulin Pump */
++"Insulin Pump" = "胰岛素泵";
++
++/* Label for carb quantity entry row on carb entry screen */
++"Amount Consumed" = "摄入量";
++
++/* Title of the button to begin lesson execution */
++"Continue" = "继续";
++
++/* Button text for saving a food item as a favorite */
++"Save as favorite food" = "保存为喜爱的食物";
++
++/* Label for choosing a favorite food item */
++"Choose Favorite:" = "选择喜爱的食物：";
++
++/* Section title for the list of favorite foods */
++"FAVORITE FOODS" = "喜爱的食物";
++
++/* Title of the warning shown when a large meal was entered */
++"Large Meal Entered" = "已输入大餐";
++
++/* Alert body when entered carbohydrates is greater than threshold (1: entered quantity in grams) */
++"Did you intend to enter %1$@ grams as the amount of carbohydrates for this meal?" = "您是否打算输入 %1$@ 克作为这顿饭的碳水化合物量？";
++
++/* Alert message for a bolus too small validation error */
++"The bolus amount entered is smaller than the minimum deliverable." = "输入的胰岛素注射量小于最小可输送量。";
++
++/* Forecast explanation modal on bolus view */
++"The bolus dosing algorithm uses a more conservative estimate of forecasted blood glucose than what is used to adjust your basal rate.\n\nAs a result, your forecasted blood glucose after a bolus may still be higher than your target range." = "胰岛素注射算法使用比调整基础率更保守的预测血糖估计。\n\n因此，注射后的预测血糖可能仍高于您的目标范围。";
++
++/* Alert message for an updated bolus recommendation */
++"The bolus recommendation has updated. Please reconfirm the bolus amount." = "胰岛素注射建议已更新。请重新确认注射量。";
++
++/* Subtitle description of Walsh insulin model setting */
++"The legacy model used by Loop, allowing customization of action duration." = "Loop 使用的传统模型，允许自定义作用持续时间。";
++
++/* Alert body displayed for quantity greater than max (1: maximum quantity in grams) */
++"The maximum allowed amount is %@ grams." = "允许的最大量是 %@ 克。";
++
++/* Warning for simple bolus when carbohydrate entry is too large. (1: maximum carbohydrate entry) */
++"The maximum amount allowed is %1$@." = "允许的最大量是 %1$@。";
++
++/* Alert message for a maximum bolus validation error (1: max bolus value) */
++"The maximum bolus amount is %@ U." = "最大胰岛素注射量为 %@ 单位。";
++
++/* Body of the alert describing a maximum bolus validation error. (1: The localized max bolus value) */
++"The maximum bolus amount is %@ Units" = "最大胰岛素注射量为 %@ 单位";
++
++/* Alert message for a missing maximum bolus setting error */
++"The maximum bolus setting must be configured before a bolus can be delivered." = "必须先配置最大胰岛素注射量设置，然后才能进行注射。";
++
++/* Title for bolus screen notice when no bolus is recommended
++   Title for bolus screen warning when glucose is below suspend threshold, and a bolus is not recommended
++   Title for bolus screen warning when no bolus is recommended */
++"No Bolus Recommended" = "不建议注射胰岛素";
++
++/* Alert title for a missing maximum bolus setting error */
++"No Maximum Bolus Configured" = "未配置最大胰岛素注射量";
++
++/* Alert title for a missing pump error */
++"No Pump Configured" = "未配置胰岛素泵";
++
++/* Title for bolus screen notice when pump data is missing or stale */
++"No Recent Pump Data" = "无最新泵数据";
++
++/* The title of the action used when rejecting the the amount of carbohydrates entered. */
++"No, edit amount" = "不，编辑数量";
++
++/* Bluetooth unavailable alert body. */
++"Loop has detected an issue with your Bluetooth settings, and will not work successfully until Bluetooth is enabled. You will not receive glucose readings, or be able to bolus." = "Loop检测到您的蓝牙设置有问题，在启用蓝牙之前无法正常工作。您将无法接收血糖读数或进行胰岛素注射。";
++
++/* Warning displayed when user is adding a meal from a missed meal notification */
++"Loop has detected a missed meal and estimated its size. Edit the carb amount to match the amount of any carbs you may have eaten." = "Loop检测到一次错过的用餐并估算了其大小。编辑碳水化合物的量以匹配您可能摄入的碳水化合物量。";
++
++/* Bluetooth off background alert body. */
++"Loop will not work successfully until Bluetooth is enabled. You will not receive glucose readings, or be able to bolus." = "在启用蓝牙之前，Loop无法正常工作。您将无法接收血糖读数或进行胰岛素注射。";
++
++/* Warning to ensure the carb entry is accurate during an override */
++"An active override is modifying your carb ratio and insulin sensitivity. If you don't want this to affect your bolus calculation and projected glucose, consider turning off the override." = "一个活动的覆盖正在修改您的碳水化合物比例和胰岛素敏感性。如果您不希望这影响您的胰岛素注射计算和预测的血糖值，请考虑关闭覆盖。";
++
++/* Alert message for a carb entry persistence error */
++"An error occurred while trying to save your carb entry." = "尝试保存碳水化合物输入时发生错误。";
++
++/* Alert message for a manual glucose entry persistence error */
++"An error occurred while trying to save your manual glucose entry." = "尝试保存手动血糖输入时发生错误。";
++
++/* Invalid onboarding state */
++"An unexpected onboarding error state occurred." = "发生了意外的入职错误状态。";
++
++/* Alert message when glucose data returns while on bolus screen */
++"An updated bolus recommendation is available." = "有一个更新的胰岛素注射建议可用。";
++
++/* The title of the view controller to create a new carb entry */
++"carb-entry-title-add" = "添加碳水化合物";
++
++/*Label for displaying time-related information*/
++"Time"="时间";
++
++/* Label for displaying food type information */
++"Food Type" = "食物类型";
++
++/* Caption for bolus screen notice when pump data is missing or stale */
++"Your pump data is stale. %1$@ cannot recommend a bolus amount." = "您的泵数据已过期。%1$@ 无法推荐胰岛素注射量。";
++
++/* Alert title for closed loop off informational modal */
++"Closed Loop OFF" = "闭环关闭";
++
++/* The description text for the looping enabled switch cell when onboarding is not complete */
++"Closed Loop requires Setup to be Complete" = "闭环需要完成设置";
++
++/* Title for missed meal notifications toggle */
++"Missed Meal Notifications" = "漏餐通知";
++
++/* Bolus error description: missing maximum bolus in settings. */
++"Missing maximum allowed bolus in settings" = "设置中缺少最大允许的大剂量注射量";
++
++/* The notification title for a meal that was possibly not logged in Loop. */
++"Possible Missed Meal" = "可能漏记的用餐";
++
++/* Title for sheet to enable/disable pre-meal on watch */
++"Pre-Meal" = "餐前模式";
++
++/* Title for sheet */
++"New Favorite Food" = "新喜爱食物";
++
++/* Message presented in the status row instructing the user to tap this row to stop a bolus */
++"Tap to Stop" = "点击停止输注";
++
++/* Caption for bolus screen notice when no bolus is recommended for the predicted glucose */
++"Based on your predicted glucose, no bolus is recommended." = "基于您的预测血糖，不建议注射胰岛素。";
++
++/* Caption for bolus screen notice when glucose data is in the future */
++"Check your device time and/or remove any invalid data from Apple Health." = "请检查您的设备时间和/或从 Apple Health 中移除任何无效数据。";
++
++/* Title for bolus screen notice when glucose data is in the future */
++"Invalid Future Glucose" = "无效的未来血糖数据";
++
++/* Caption for bolus screen notice when no bolus is recommended due to prediction dropping below glucose safety limit */
++"Your glucose is below or predicted to go below your glucose safety limit, %@." = "您的血糖低于或预测将低于您的血糖安全限制，%@。";
++
++/* Alert title for an updated bolus recommendation */
++"Bolus Recommendation Updated" = "胰岛素注射建议已更新";
++
++/* Alert message for a maximum bolus validation error (1: max bolus value) */
++"The maximum bolus amount is %@ U." = "最大胰岛素注射量为 %@ 单位。";
++
++/* Alert title for a bolus too small validation error */
++"Bolus Too Small" = "胰岛素注射量过小";
++
++/* Alert message for a missing pump error */
++"A pump must be configured before a bolus can be delivered." = "必须先配置泵，然后才能进行胰岛素注射。";
++
++/* Alert title for a carb entry persistence error */
++"Unable to Save Carb Entry" = "无法保存碳水化合物输入";
++
++/* Alert title for a manual glucose entry out of range error
++   Title for bolus screen warning when glucose entry is out of range */
++"Glucose Entry Out of Range" = "血糖输入超出范围";
++
++/* Alert message for a manual glucose entry out of range error */
++"A manual glucose entry must be between %@ and %@." = "手动输入的血糖值必须在 %@ 和 %@ 之间。";
++
++/* Alert title for a manual glucose entry persistence error */
++"Unable to Save Manual Glucose Entry" = "无法保存手动血糖输入";
++
++/* The alert body for an error while canceling a bolus */
++"Unable to stop the bolus in progress. Move your iPhone closer to the pump and try again. Check your insulin delivery history for details, and monitor your glucose closely." = "无法停止正在进行的胰岛素注射。请将您的 iPhone 移近泵并重试。检查您的胰岛素输送历史记录以获取详细信息，并密切监测您的血糖。";
++
++/* Alert title when glucose data returns while on bolus screen */
++"Glucose Data Now Available" = "血糖数据现在可用";
++
++/* Title for forecast explanation modal on bolus view */
++"Forecasted Glucose" = "预测血糖";
++
++/* Title of the prediction input effect for suspension of insulin delivery */
++"Suspension of Insulin Delivery" = "胰岛素输送暂停";
++
++/* Description of the prediction input effect for suspension of insulin delivery */
++"Glucose effect of suspending insulin delivery" = "暂停胰岛素输送的血糖效应";
++
++/* Details for configuration error when glucose target range schedule is missing */
++"Glucose Target Range Schedule" = "血糖目标范围时间表";
++
++/* Button text to log a dose
++   Title for dose logging screen */
++"Log Dose" = "记录剂量";
++
++/* The title of the screen displaying a manually entered insulin dose */
++"Logged Insulin Dose" = "记录的胰岛素剂量";
++
++/* Title for card to log dose */
++"Dose Summary" = "剂量摘要";
++
++/* Insulin type label */
++"Insulin Type" = "胰岛素类型";
++
++/* Segmented button title for insulin delivery log event history */
++"Event History" = "事件历史";
++
++"Non-Pump Insulin" = "非泵胰岛素";
++
++/* Software update button link text */
++"Software Update" = "软件更新";
++
++/* The title of a target alert action specifying pre-meal targets duration for 1 hour or until the user enters carbs (whichever comes first). */
++"Until I enter carbs" = "直到我输入碳水化合物";
++
++/* The title of a target alert action specifying workout targets duration until it is turned off by the user */
++"Until I turn off" = "直到我关闭";
++
++/* The title of the alert controller used to select a duration for pre-meal targets */
++"Use Pre-Meal Preset" = "使用餐前预设";
++
++/* The title of the alert controller used to select a duration for workout targets */
++"Use Workout Preset" = "使用运动预设";
++
++/* Default alert dismissal
++   The button label of the action used to dismiss an error alert */
++"Dismiss" = "关闭";
++
++/* Status row title for premeal override enabled (leading space is to separate from symbol) */
++" Pre-meal Preset" = " 餐前预设";
++
++"Carb Quantity" = "碳水化合物数量";
++
++"Name" = "名称";
++
++/*placeholder*/
++"Apple"="苹果";
++
++/* Text for save button */
++"Save" = "保存";
++
++/* Button text to save carbs and/or manual glucose entry and deliver a bolus */
++"Save and Deliver" = "保存并输注";
++
++/* Button text to save carbs and/or manual glucose entry without a bolus */
++"Save without Bolusing" = "保存但不输注";
++
++
++"WTScout Remote CGM" = "稳糖 CGM";
++
++"Apex DASH" = "鑫丹娜";
++"Embecta DASH" = "鑫丹娜-轻享";
++
++
+diff --git a/Loop/zh-Hans.lproj/Main.strings b/Loop/zh-Hans.lproj/Main.strings
+index ed66f0b2..36d35e4c 100644
+--- a/Loop/zh-Hans.lproj/Main.strings
++++ b/Loop/zh-Hans.lproj/Main.strings
+@@ -1,78 +1,182 @@
++/* Class = "UILabel"; text = "g"; ObjectID = "0RV-d5-muE"; */
++"0RV-d5-muE.text" = "克";
++
+ /* Class = "UINavigationItem"; title = "Status"; ObjectID = "3kU-n2-fha"; */
+ "3kU-n2-fha.title" = "状态";
+ 
++/* Class = "UILabel"; text = "Pump ID"; ObjectID = "5TX-kX-nBo"; */
++"5TX-kX-nBo.text" = "胰岛素泵序列号";
++
+ /* Class = "UILabel"; text = "3.5 U/hour @ 12:12 PM"; ObjectID = "5gz-kZ-iF1"; */
+ "5gz-kZ-iF1.text" = "3.5u/小时 @ 12:12 PM";
+ 
+-/* Class = "UILabel"; text = "Predicted"; ObjectID = "87H-N1-0vJ"; */
+-"87H-N1-0vJ.text" = "预计";
++/* Class = "UILabel"; text = "Bolus"; ObjectID = "5oA-6d-ZTL"; */
++"5oA-6d-ZTL.text" = "大剂量";
+ 
+-/* Class = "UILabel"; text = "Detail"; ObjectID = "aCb-Qs-bpu"; */
+-"aCb-Qs-bpu.text" = "详细";
++/* Class = "UITextField"; accessibilityLabel = "Bolus Amount"; ObjectID = "7LT-50-ZzK"; */
++"7LT-50-ZzK.accessibilityLabel" = "大剂量剂量";
+ 
+-/* Class = "UILabel"; text = "Label"; ObjectID = "bIL-Ub-qYp"; */
+-"bIL-Ub-qYp.text" = "标签";
++/* Class = "UITextField"; placeholder = "0.0"; ObjectID = "7LT-50-ZzK"; */
++"7LT-50-ZzK.placeholder" = "0.0";
+ 
+-/* Class = "UILabel"; text = "Glucose Change"; ObjectID = "bq4-98-cQU"; */
+-"bq4-98-cQU.text" = "葡萄糖变化";
++/* Class = "UILabel"; text = "Predicted"; ObjectID = "87H-N1-0vJ"; */
++"87H-N1-0vJ.text" = "预计";
+ 
+-/* Class = "UILabel"; text = "g Total"; ObjectID = "d3X-AN-tA5"; */
+-"d3X-AN-tA5.text" = "克 总计";
++/* Class = "UILabel"; accessibilityLabel = "Units"; ObjectID = "BR0-dr-Fj2"; */
++"BR0-dr-Fj2.accessibilityLabel" = "单位";
++
++/* Class = "UILabel"; text = "U"; ObjectID = "BR0-dr-Fj2"; */
++"BR0-dr-Fj2.text" = "U";
+ 
+ /* Class = "UILabel"; text = "Future glucose is predicted by combining the effects of multiple inputs. Use this tool to toggle various inputs to see how they compare to the final prediction."; ObjectID = "D4C-I2-dhA"; */
+ "D4C-I2-dhA.text" = "未来血糖根据您输入的多种参数计算，选中不同选项可以观察不同输入对最终血糖预测的影响";
+ 
+-/* Class = "UILabel"; text = "Label"; ObjectID = "d6m-qV-wWi"; */
+-"d6m-qV-wWi.text" = "标签";
++/* Class = "UILabel"; text = "DEVICES"; ObjectID = "DyC-Sv-qP8"; */
++"DyC-Sv-qP8.text" = "设备";
+ 
+ /* Class = "UILabel"; text = "eventually 92 mg/dL"; ObjectID = "E41-FN-nkk"; */
+-"E41-FN-nkk.text" = "最终血糖为92 毫克/分升";
++"E41-FN-nkk.text" = "eventually 92 mg/dL";
+ 
+ /* Class = "UILabel"; text = "Observed"; ObjectID = "EAn-Ja-S1d"; */
+ "EAn-Ja-S1d.text" = "观察值";
+ 
+-/* Class = "UITableViewController"; title = "Carbohydrate Effects"; ObjectID = "hZZ-2S-lrd"; */
+-"hZZ-2S-lrd.title" = " 碳水化合物的影响";
++/* Class = "UIButton"; normalTitle = "🍭"; ObjectID = "Fal-Vf-lfh"; */
++"Fal-Vf-lfh.normalTitle" = "🍭";
++
++/* Class = "UILabel"; text = "Eventually 92 mg/dL"; ObjectID = "G51-pt-pmi"; */
++"G51-pt-pmi.text" = "Eventually 92 mg/dL";
++
++/* Class = "UILabel"; text = "Label"; ObjectID = "IRb-Yj-AQH"; */
++"IRb-Yj-AQH.text" = "Label";
+ 
+ /* Class = "UILabel"; text = "Observed changes in glucose, subtracting changes modeled from insulin delivery, can be used to estimate carbohydrate absorption."; ObjectID = "IxU-As-glo"; */
+ "IxU-As-glo.text" = "观察到的葡萄糖变化，减去以胰岛素递送为模型的变化，可用于估计碳水化合物吸收。";
+ 
+ /* Class = "UILabel"; text = "Detail"; ObjectID = "J7x-W5-gwo"; */
+-"J7x-W5-gwo.text" = "详情";
+-
+-/* Class = "UILabel"; text = "Recommended Basal"; ObjectID = "k3F-Na-7mn"; */
+-"k3F-Na-7mn.text" = "推荐基础率";
++"J7x-W5-gwo.text" = "Detail";
+ 
+ /* Class = "UILabel"; text = "Label"; ObjectID = "Krd-Aa-ret"; */
+-"Krd-Aa-ret.text" = "标签";
++"Krd-Aa-ret.text" = "Label";
+ 
+ /* Class = "UILabel"; text = "Label"; ObjectID = "OFA-qT-ZAg"; */
+-"OFA-qT-ZAg.text" = "标签";
++"OFA-qT-ZAg.text" = "Label";
+ 
+ /* Class = "UITableViewController"; title = "Predicted Glucose"; ObjectID = "PA3-sP-cWY"; */
+ "PA3-sP-cWY.title" = "预测的血糖";
+ 
++/* Class = "UILabel"; text = "An insulin activity model is used to estimate effects of insulin on glucose levels. An accurate model can help prevent insulin stacking and safely recommend corrective treatments."; ObjectID = "PJv-p9-cFe"; */
++"PJv-p9-cFe.text" = "胰岛素代谢模型用于估计胰岛素对葡萄糖水平的影响。 准确的模型可以帮助预防胰岛素蓄积并安全地推荐校正剂量。";
++
++/* Class = "UIButton"; normalTitle = "🍽"; ObjectID = "Qe9-uc-vPR"; */
++"Qe9-uc-vPR.normalTitle" = "🍽";
++
++/* Class = "UIButton"; normalTitle = "🌮"; ObjectID = "QhO-Yi-AqQ"; */
++"QhO-Yi-AqQ.normalTitle" = "🌮";
++
+ /* Class = "UILabel"; text = "eventually 92 mg/dL"; ObjectID = "Rse-x8-amW"; */
+-"Rse-x8-amW.text" = "最终血糖为92 毫克/分升";
++"Rse-x8-amW.text" = "eventually 92 mg/dL";
+ 
+-/* Class = "UILabel"; text = "g Active Carbs"; ObjectID = "SQx-au-ZcM"; */
++/* Class = "UILabel"; text = "g COB"; ObjectID = "SQx-au-ZcM"; */
+ "SQx-au-ZcM.text" = "活性碳水化合物 克";
+ 
++/* Class = "UINavigationItem"; title = "Add/Edit Carb Entry"; ObjectID = "Tz7-80-bJ7"; */
++"Tz7-80-bJ7.title" = "添加/编辑碳水化合物条目";
++
++/* Class = "UINavigationItem"; title = "Carbohydrates"; ObjectID = "Vpi-5b-bY5"; */
++"Vpi-5b-bY5.title" = "碳水化合物";
++
++/* Class = "UITextField"; text = "4 hour"; ObjectID = "Wk3-xv-IM5"; */
++"Wk3-xv-IM5.text" = "4小时";
++
++/* Class = "UILabel"; text = "Amount Consumed"; ObjectID = "Wx8-Tf-FnG"; */
++"Wx8-Tf-FnG.text" = "摄入碳水克数";
++
++/* Class = "UITextField"; placeholder = "0"; ObjectID = "Yf6-fw-Gex"; */
++"Yf6-fw-Gex.placeholder" = "0";
++
++/* Class = "UILabel"; text = "Detail"; ObjectID = "aCb-Qs-bpu"; */
++"aCb-Qs-bpu.text" = "Detail";
++
++/* Class = "UINavigationItem"; title = "Bolus"; ObjectID = "aiu-ZA-zVa"; */
++"aiu-ZA-zVa.title" = "大剂量";
++
++/* Class = "UILabel"; text = "Food Type"; ObjectID = "ap1-M6-naG"; */
++"ap1-M6-naG.text" = "食物类型";
++
++/* Class = "UILabel"; text = "Label"; ObjectID = "bIL-Ub-qYp"; */
++"bIL-Ub-qYp.text" = "Label";
++
++/* Class = "UILabel"; text = "Glucose Change"; ObjectID = "bq4-98-cQU"; */
++"bq4-98-cQU.text" = "葡萄糖变化";
++
++/* Class = "UILabel"; text = "Label"; ObjectID = "cpo-Po-gFM"; */
++"cpo-Po-gFM.text" = "Label";
++
++/* Class = "UILabel"; text = "g Total"; ObjectID = "d3X-AN-tA5"; */
++"d3X-AN-tA5.text" = "克 总计";
++
++/* Class = "UILabel"; text = "Label"; ObjectID = "d6m-qV-wWi"; */
++"d6m-qV-wWi.text" = "Label";
++
++/* Class = "UINavigationItem"; title = "Settings"; ObjectID = "dmB-PQ-B44"; */
++"dmB-PQ-B44.title" = "设置";
++
++/* Class = "UITableViewController"; title = "Carbohydrate Effects"; ObjectID = "hZZ-2S-lrd"; */
++"hZZ-2S-lrd.title" = " 碳水化合物的影响";
++
++/* Class = "UILabel"; text = "Detail"; ObjectID = "jQv-xb-gwu"; */
++"jQv-xb-gwu.text" = "Detail";
++
++/* Class = "UILabel"; text = "⚠ Glucose Predicted Below Range"; ObjectID = "k0g-P7-OVN"; */
++"k0g-P7-OVN.text" = "⚠ 预测葡萄糖低于目标范围";
++
++/* Class = "UILabel"; text = "Recommended Basal"; ObjectID = "k3F-Na-7mn"; */
++"k3F-Na-7mn.text" = "推荐基础率";
++
++/* Class = "UILabel"; text = "Label"; ObjectID = "l7l-mw-Oc9"; */
++"l7l-mw-Oc9.text" = "Label";
++
++/* Class = "UILabel"; text = "Tap to set"; ObjectID = "m9c-SQ-djE"; */
++"m9c-SQ-djE.text" = "点击设置";
++
++/* Class = "UILabel"; accessibilityLabel = "Units"; ObjectID = "mVz-dr-xLU"; */
++"mVz-dr-xLU.accessibilityLabel" = "单位";
++
++/* Class = "UILabel"; text = "U"; ObjectID = "mVz-dr-xLU"; */
++"mVz-dr-xLU.text" = "单位";
++
++/* Class = "UITableViewController"; title = "Insulin Model"; ObjectID = "pi6-Dh-72V"; */
++"pi6-Dh-72V.title" = "胰岛素模型";
++
++/* Class = "UILabel"; text = "Food Type"; ObjectID = "qPH-vU-xlu"; */
++"qPH-vU-xlu.text" = "食物类型";
++
+ /* Class = "UILabel"; text = "Glucose"; ObjectID = "tuw-av-A3x"; */
+ "tuw-av-A3x.text" = "葡萄糖";
+ 
+ /* Class = "UILabel"; text = "Label"; ObjectID = "ufi-Kj-33k"; */
+-"ufi-Kj-33k.text" = "标签";
++"ufi-Kj-33k.text" = "Label";
+ 
+-/* Class = "UINavigationItem"; title = "Carbohydrates"; ObjectID = "Vpi-5b-bY5"; */
+-"Vpi-5b-bY5.title" = "碳水化合物";
++/* Class = "UIButton"; normalTitle = "🍕"; ObjectID = "xl9-Wc-Pdu"; */
++"xl9-Wc-Pdu.normalTitle" = "🍕";
+ 
+ /* Class = "UILabel"; text = "0"; ObjectID = "yn7-2M-jZz"; */
+ "yn7-2M-jZz.text" = "0";
+ 
++/* Class = "UILabel"; text = "Recommended"; ObjectID = "ywT-OR-NnU"; */
++"ywT-OR-NnU.text" = "建议";
++
+ /* Class = "UILabel"; text = "Title"; ObjectID = "zbc-87-wxZ"; */
+-"zbc-87-wxZ.text" = "标题";
++"zbc-87-wxZ.text" = "Title";
+ 
+ /* Class = "UILabel"; text = "0"; ObjectID = "zvZ-uf-zMX"; */
+ "zvZ-uf-zMX.text" = "0";
+ 
++/* Class = "UILabel"; text = "Active Insulin: 1.5U"; ObjectID = "viU-7a-kbI"; */
++"viU-7a-kbI.text" = "Active Insulin: 1.5U";
++
++/* Class = "UILabel"; text = "Active Carbohydrates: 40g"; ObjectID = "hHZ-uY-aKw"; */
++"hHZ-uY-aKw.text" = "Active Carbohydrates: 40g";
++
++/* Class = "UIButton"; normalTitle = "Deliver"; ObjectID = "Ya0-9b-ZAS"; */
++"Ya0-9b-ZAS.normalTitle" = "输注";
+diff --git a/LoopCore/zh-Hans.lproj/Localizable.strings b/LoopCore/zh-Hans.lproj/Localizable.strings
+new file mode 100644
+index 00000000..1ee3360a
+--- /dev/null
++++ b/LoopCore/zh-Hans.lproj/Localizable.strings
+@@ -0,0 +1,8 @@
++/* The format string for the app name and version number. (1: bundle name)(2: bundle version) */
++"%1$@ v%2$@" = "%1$@ v%2$@";
++
++/* Title string for automatic bolus dosing strategy */
++"Automatic Bolus" = "自动大剂量";
++
++/* Title string for temp basal only dosing strategy */
++"Temp Basal Only" = "仅临时基础率";
+\ No newline at end of file
+diff --git a/LoopUI/Base.lproj/Localizable.strings b/LoopUI/Base.lproj/Localizable.strings
+index 0afa5633..3ea67687 100644
+--- a/LoopUI/Base.lproj/Localizable.strings
++++ b/LoopUI/Base.lproj/Localizable.strings
+@@ -30,3 +30,25 @@
+ 
+ /* Acessibility label describing completion HUD waiting for first run */
+ "Waiting for first run" = "Waiting for first run";
++
++/* Alert title for closed loop off informational modal */
++"Closed Loop OFF" = "Closed Loop OFF";
++
++/* The description text for the looping enabled switch cell when onboarding is not complete */
++"Closed Loop requires Setup to be Complete" = "Closed Loop requires Setup to be Complete";
++
++/* The notification title for a loop failure */
++"Loop Failure" = "Loop Failure";
++
++/* Green closed loop ON message (1: last loop string) (2: app name) */
++"\n%1$@\n\n%2$@ is operating with Closed Loop in the ON position." = "\n%1$@\n\n%2$@ is operating with Closed Loop in the ON position.";
++
++/* Red loop message (1: last loop  string) (2: app name) */
++"\n%1$@\n\nTap your CGM and insulin pump status icons for more information. %2$@ will continue trying to complete a loop, but check for potential communication issues with your pump and CGM." = "\n%1$@\n\nTap your CGM and insulin pump status icons for more information. %2$@ will continue trying to complete a loop, but check for potential communication issues with your pump and CGM.";
++
++/* Yellow loop message (1: last loop string) (2: app name) */
++"\n%1$@\n\nTap your CGM and insulin pump status icons for more information. %2$@ will continue trying to complete a loop, but watch for potential communication issues with your pump and CGM." = "\n%1$@\n\nTap your CGM and insulin pump status icons for more information. %2$@ will continue trying to complete a loop, but watch for potential communication issues with your pump and CGM.";
++
++/* Green closed loop OFF message (1: app name)(2: reason for open loop) */
++"\n%1$@ is operating with Closed Loop in the OFF position. Your pump and CGM will continue operating, but the app will not adjust dosing automatically.\n\n%2$@" = "\n%1$@ is operating with Closed Loop in the OFF position. Your pump and CGM will continue operating, but the app will not adjust dosing automatically.\n\n%2$@";
++
+diff --git a/LoopUI/Views/DeviceStatusHUDView.swift b/LoopUI/Views/DeviceStatusHUDView.swift
+index 3951aca3..82862319 100644
+--- a/LoopUI/Views/DeviceStatusHUDView.swift
++++ b/LoopUI/Views/DeviceStatusHUDView.swift
+@@ -32,8 +32,17 @@ import LoopKitUI
+             // round the edges of the progress view
+             progressView.layer.cornerRadius = 2
+             progressView.clipsToBounds = true
+-            progressView.layer.sublayers![1].cornerRadius = 2
+-            progressView.subviews[1].clipsToBounds = true
++//            progressView.layer.sublayers![1].cornerRadius = 2
++//            progressView.subviews[1].clipsToBounds = true
++            DispatchQueue.main.async { [weak self] in
++                guard let self = self, let fillLayer = self.progressView.layer.sublayers?.last else { return }
++                fillLayer.cornerRadius = 2
++                fillLayer.masksToBounds = true
++                
++                if self.progressView.subviews.count > 1 {
++                    self.progressView.subviews[1].clipsToBounds = true
++                }
++            }
+         }
+     }
+     
+diff --git a/LoopUI/zh-Hans.lproj/Localizable.strings b/LoopUI/zh-Hans.lproj/Localizable.strings
+index 222ee967..bc894a19 100644
+--- a/LoopUI/zh-Hans.lproj/Localizable.strings
++++ b/LoopUI/zh-Hans.lproj/Localizable.strings
+@@ -31,3 +31,25 @@
+ /* Acessibility label describing completion HUD waiting for first run */
+ "Waiting for first run" = "等待第一次运行";
+ 
++/* Alert title for closed loop off informational modal */
++"Closed Loop OFF" = "闭环关闭";
++
++/* The description text for the looping enabled switch cell when onboarding is not complete */
++"Closed Loop requires Setup to be Complete" = "闭环需要完成设置";
++
++/* The notification title for a loop failure */
++"Loop Failure" = "闭环故障";
++
++/* Green closed loop ON message (1: last loop string) (2: app name) */
++"\n%1$@\n\n%2$@ is operating with Closed Loop in the ON position." = "\n%1$@\n\n%2$@ 正在闭环开启状态下运行。";
++
++/* Red loop message (1: last loop string) (2: app name) */
++"\n%1$@\n\nTap your CGM and insulin pump status icons for more information. %2$@ will continue trying to complete a loop, but check for potential communication issues with your pump and CGM." = "\n%1$@\n\n点击您的 CGM 和胰岛素泵状态图标以获取更多信息。%2$@ 将继续尝试完成闭环，但请检查泵和 CGM 的潜在通信问题。";
++
++/* Yellow loop message (1: last loop string) (2: app name) */
++"\n%1$@\n\nTap your CGM and insulin pump status icons for more information. %2$@ will continue trying to complete a loop, but watch for potential communication issues with your pump and CGM." = "\n%1$@\n\n点击您的 CGM 和胰岛素泵状态图标以获取更多信息。%2$@ 将继续尝试完成闭环，但请注意泵和 CGM 的潜在通信问题。";
++
++/* Green closed loop OFF message (1: app name)(2: reason for open loop) */
++"\n%1$@ is operating with Closed Loop in the OFF position. Your pump and CGM will continue operating, but the app will not adjust dosing automatically.\n\n%2$@" = "\n%1$@ 正在闭环关闭状态下运行。您的泵和 CGM 将继续运行，但应用程序将不会自动调整剂量。\n\n%2$@";
++
++
+diff --git a/Version.xcconfig b/Version.xcconfig
+index 373efdca..5ad8ab82 100644
+--- a/Version.xcconfig
++++ b/Version.xcconfig
+@@ -8,7 +8,7 @@
+ 
+ // Version [DEFAULT]
+ LOOP_MARKETING_VERSION = 3.3.0
+-CURRENT_PROJECT_VERSION = 57
++CURRENT_PROJECT_VERSION = 131
+ 
+ // Optional override
+ #include? "VersionOverride.xcconfig"
