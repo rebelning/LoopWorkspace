@@ -1,114 +1,105 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<Workspace
-   version = "1.0">
-   <Group
-      location = "group:Scripts"
-      name = "Scripts">
-      <FileRef
-         location = "group:update_submodule_refs.sh">
+<Workspace version="1.0">
+   <Group location="group:Scripts" name="Scripts">
+      <FileRef location="group:sync.swift">
       </FileRef>
-      <FileRef
-         location = "group:sync.swift">
+      <FileRef location="group:LocalizationInstructions.md">
       </FileRef>
-      <FileRef
-         location = "group:export_localizations.sh">
+      <FileRef location="group:export_localizations.sh">
       </FileRef>
-      <FileRef
-         location = "group:import_localizations.sh">
+      <FileRef location="group:import_localizations.sh">
+      </FileRef>
+      <FileRef location="group:update_submodule_refs.sh">
+      </FileRef>
+      <FileRef location="group:define_common.sh">
+      </FileRef>
+      <FileRef location="group:manual_download_from_lokalise.sh">
+      </FileRef>
+      <FileRef location="group:manual_import_localizations.sh">
+      </FileRef>
+      <FileRef location="group:manual_review_translations.sh">
+      </FileRef>
+      <FileRef location="group:manual_finalize_translations.sh">
+      </FileRef>
+      <FileRef location="group:manual_LoopWorkspace_prepare_pr.sh">
+      </FileRef>
+      <FileRef location="group:manual_export_localizations.sh">
+      </FileRef>
+      <FileRef location="group:manual_upload_to_lokalise.sh">
+      </FileRef>
+      <FileRef location="group:archive_translations.sh">
+      </FileRef>
+      <FileRef location="group:manual_cleanup.sh">
       </FileRef>
    </Group>
-   <FileRef
-      location = "container:LoopConfigOverride.xcconfig">
+   <FileRef location="container:LoopConfigOverride.xcconfig">
    </FileRef>
-   <Group
-      location = "group:fastlane"
-      name = "fastlane">
-      <FileRef
-         location = "group:testflight.md">
+   <FileRef location="group:VersionOverride.xcconfig">
+   </FileRef>
+   <Group location="group:fastlane" name="fastlane">
+      <FileRef location="group:testflight.md">
       </FileRef>
-      <FileRef
-         location = "group:Fastfile">
+      <FileRef location="group:Fastfile">
       </FileRef>
-      <FileRef
-         location = "group:Matchfile">
+      <FileRef location="group:Matchfile">
       </FileRef>
    </Group>
-   <FileRef
-      location = "container:OverrideAssetsLoop.xcassets">
+   <FileRef location="container:OverrideAssetsLoop.xcassets">
    </FileRef>
-   <FileRef
-      location = "container:OverrideAssetsWatchApp.xcassets">
+   <FileRef location="container:OverrideAssetsWatchApp.xcassets">
    </FileRef>
-   <FileRef
-      location = "group:Loop/Loop.xcodeproj">
+   <FileRef location="group:Loop/Loop.xcodeproj">
    </FileRef>
-   <FileRef
-      location = "group:LoopKit/LoopKit.xcodeproj">
+   <FileRef location="group:LoopKit/LoopKit.xcodeproj">
    </FileRef>
-   <FileRef
-      location = "group:CGMBLEKit/CGMBLEKit.xcodeproj">
+   <FileRef location="group:CGMBLEKit/CGMBLEKit.xcodeproj">
    </FileRef>
-   <FileRef
-      location = "group:dexcom-share-client-swift/ShareClient.xcodeproj">
+   <FileRef location="group:dexcom-share-client-swift/ShareClient.xcodeproj">
    </FileRef>
-   <FileRef
-      location = "group:AmplitudeService/AmplitudeService.xcodeproj">
+   <FileRef location="group:AmplitudeService/AmplitudeService.xcodeproj">
    </FileRef>
-   <FileRef
-      location = "group:MixpanelService/MixpanelService.xcodeproj">
+   <FileRef location="group:MixpanelService/MixpanelService.xcodeproj">
    </FileRef>
-   <FileRef
-      location = "group:LogglyService/LogglyService.xcodeproj">
+   <FileRef location="group:LogglyService/LogglyService.xcodeproj">
    </FileRef>
-   <FileRef
-      location = "group:TidepoolService/TidepoolService.xcodeproj">
+   <FileRef location="group:TidepoolService/TidepoolService.xcodeproj">
    </FileRef>
-   <FileRef
-      location = "group:NightscoutRemoteCGM/NightscoutRemoteCGM.xcodeproj">
+   <FileRef location="group:NightscoutRemoteCGM/NightscoutRemoteCGM.xcodeproj">
    </FileRef>
-   <FileRef
-      location = "group:NightscoutService/NightscoutService.xcodeproj">
+   <FileRef location="group:NightscoutService/NightscoutService.xcodeproj">
    </FileRef>
-   <FileRef
-      location = "group:WTScoutRemoteCGM/WTScoutRemoteCGM.xcodeproj">
+   <FileRef location="group:TrueTime.swift/TrueTime.xcodeproj">
    </FileRef>
-   <FileRef
-      location = "group:WTScoutService/WTScoutService.xcodeproj">
+   <FileRef location="group:RileyLinkKit/RileyLinkKit.xcodeproj">
    </FileRef>
-   <FileRef
-      location = "group:TrueTime.swift/TrueTime.xcodeproj">
+   <FileRef location="group:MinimedKit/MinimedKit.xcodeproj">
    </FileRef>
-   <FileRef
-      location = "group:ApexKitBLE/ApexKitBLE.xcodeproj">
+   <FileRef location="group:OmnipodKit/OmnipodKit.xcodeproj">
    </FileRef>
-   <FileRef
-      location = "group:EmbectaKitBLE/EmbectaKitBLE.xcodeproj">
+   <FileRef location="group:MedtrumKit/MedtrumKit.xcodeproj">
    </FileRef>
-   <FileRef
-      location = "group:OmniBLE/OmniBLE.xcodeproj">
+   <FileRef location="group:EversenseKit/EversenseKit.xcodeproj">
    </FileRef>
-   <FileRef
-      location = "group:OmniKit/OmniKit.xcodeproj">
+   <FileRef location="group:G7SensorKit/G7SensorKit.xcodeproj">
    </FileRef>
-   <FileRef
-      location = "group:RileyLinkKit/RileyLinkKit.xcodeproj">
+   <FileRef location="group:LibreTransmitter/LibreTransmitter.xcodeproj">
    </FileRef>
-   <FileRef
-      location = "group:MinimedKit/MinimedKit.xcodeproj">
+   <FileRef location="group:LoopSupport/LoopSupport.xcodeproj">
    </FileRef>
-   <FileRef
-      location = "group:G7SensorKit/G7SensorKit.xcodeproj">
+   <FileRef location="group:LoopOnboarding/LoopOnboarding.xcodeproj">
    </FileRef>
-   <FileRef
-      location = "group:LibreTransmitter/LibreTransmitter.xcodeproj">
+   <FileRef location="group:WTScoutRemoteCGM/WTScoutRemoteCGM.xcodeproj">
    </FileRef>
-   <FileRef
-      location = "group:LoopSupport/LoopSupport.xcodeproj">
+   <FileRef location="group:WTScoutService/WTScoutService.xcodeproj">
    </FileRef>
-   <FileRef
-      location = "group:LoopOnboarding/LoopOnboarding.xcodeproj">
+   <FileRef location="group:ApexKitBLE/ApexKitBLE.xcodeproj">
    </FileRef>
-   <FileRef
-      location = "group:DanaKit/DanaKit.xcodeproj">
+   <FileRef location="group:EmbectaKitBLE/EmbectaKitBLE.xcodeproj">
+   </FileRef>
+   <FileRef location="group:OmniBLE/OmniBLE.xcodeproj">
+   </FileRef>
+   <FileRef location="group:OmniKit/OmniKit.xcodeproj">
+   </FileRef>
+   <FileRef location="group:DanaKit/DanaKit.xcodeproj">
    </FileRef>
 </Workspace>

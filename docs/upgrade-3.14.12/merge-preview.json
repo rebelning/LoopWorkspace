@@ -1,0 +1,110 @@
+[
+  {
+    "module": "AmplitudeService",
+    "exit": 0,
+    "output": "943a00ecbdf3d9736147d4ab95ab6584ccbcfc95\n",
+    "stderr": ""
+  },
+  {
+    "module": "CGMBLEKit",
+    "exit": 0,
+    "output": "4c3e4fc735c5992286dab9352daedbed817973bd\n",
+    "stderr": ""
+  },
+  {
+    "module": "G7SensorKit",
+    "exit": 0,
+    "output": "356092fe0c8aef4ac3e6e13826c9eca2d1a3e8f0\n",
+    "stderr": ""
+  },
+  {
+    "module": "LibreTransmitter",
+    "exit": 0,
+    "output": "111aaec40b2b01ea5d7622113798cf22323e443e\n",
+    "stderr": ""
+  },
+  {
+    "module": "LogglyService",
+    "exit": 0,
+    "output": "3885dae31a5c5a18a59cc8c7329d87fd3b4715e8\n",
+    "stderr": ""
+  },
+  {
+    "module": "Loop",
+    "exit": 1,
+    "output": "a6e9aa1f04bbd58c5854920afd1f4f263f1014cb\n100644 118195160933cfbcef3c4060a95180b259914996 1\tLoop.xcodeproj/project.pbxproj\n100644 e84abfa40da355cf5fe68bec58866cb4dd10cee8 2\tLoop.xcodeproj/project.pbxproj\n100644 f9e627120afdc77a42e9492575b39f7fbadd6566 3\tLoop.xcodeproj/project.pbxproj\n100644 ebb05d5c124ed4f838ce7214e702d64b48a82901 1\tLoop/AppDelegate.swift\n100644 52056acaedd95f13c682a9f35d33499d0ec9d175 2\tLoop/AppDelegate.swift\n100644 f54306c3eb1ba450fd28eb6b8af3127b2c418a95 3\tLoop/AppDelegate.swift\n100644 fd9d1fe6522f523488b5e84c73bab4d756e970a2 1\tLoop/Base.lproj/Localizable.strings\n100644 9125c7f3ca7350d37ee77a9b6d9a6140ec36f092 2\tLoop/Base.lproj/Localizable.strings\n100644 b647523a13b85bd6da3c424b4bdd049836448764 1\tLoop/Views/AddEditFavoriteFoodView.swift\n100644 4ee0388733d8d8eaa085e2a03634c961b4cb3751 2\tLoop/Views/AddEditFavoriteFoodView.swift\n100644 0e2d9ebaa48cda9e7caeee216c9e06127d2493bc 3\tLoop/Views/AddEditFavoriteFoodView.swift\n100644 4dd0c11a52c9f81b549a9b6ece9d0de5dcb26809 1\tLoop/Views/BolusEntryView.swift\n100644 04008ac592ee32751d3ad2d488211620cc3aeb92 2\tLoop/Views/BolusEntryView.swift\n100644 fecd2365c4b080b6f8a04ac12baa392aab7b2c5a 3\tLoop/Views/BolusEntryView.swift\n100644 14c6b2c46074bb0c19293c77045df931bccb5b8c 1\tLoop/Views/CarbEntryView.swift\n100644 c053441bbde5f38402e1a2f687e61539f2a54764 2\tLoop/Views/CarbEntryView.swift\n100644 5831836fd66e2ac9f51562862cba0c5bc9e0eb98 3\tLoop/Views/CarbEntryView.swift\n100644 c3ec98b8ddbea6eca4272464c72113800c77b9cf 1\tLoop/Views/SettingsView.swift\n100644 67c797ce06f4dddc5087bc4b6f9cd07551c98bff 2\tLoop/Views/SettingsView.swift\n100644 9f9e3aa069a217e47fee94af2b2f7baab610765d 3\tLoop/Views/SettingsView.swift\n100644 2a7fc3fe59a663585236733fe07085c8c292d352 1\tLoop/Views/SimpleBolusView.swift\n100644 b57a24df20fd234a719b8d69a1845dc3b2826a08 2\tLoop/Views/SimpleBolusView.swift\n100644 044b3dc41e630cddd4ad2d800af158f5459023d7 3\tLoop/Views/SimpleBolusView.swift\n100644 09fb0ea7e5e9a07b6d78d686a39dc9958ede4a5b 1\tLoop/zh-Hans.lproj/InfoPlist.strings\n100644 35e2209b1c9b7afd8ea65e8a6792115888ad37cf 2\tLoop/zh-Hans.lproj/InfoPlist.strings\n100644 c132f5ea4bc97e8b81cbf3252878d009d31b227e 1\tLoop/zh-Hans.lproj/Localizable.strings\n100644 ea51b3fb6e8ff1d1ed16688a4e4c430146e48540 2\tLoop/zh-Hans.lproj/Localizable.strings\n100644 ed66f0b26fa497d085cc6a84603513226ba82701 1\tLoop/zh-Hans.lproj/Main.strings\n100644 36d35e4c67b66ff73d8d494087e676c5ebfe2d41 2\tLoop/zh-Hans.lproj/Main.strings\n100644 0afa5633299d24d6aefbd615abaf6cb049d4212c 1\tLoopUI/Base.lproj/Localizable.strings\n100644 3ea67687d8e6b3053302eaaf6b303f36910fcd5e 2\tLoopUI/Base.lproj/Localizable.strings\n100644 3951aca3ec933accb9f62833b7a7d29cf3299e63 1\tLoopUI/Views/DeviceStatusHUDView.swift\n100644 82862319b2e7195ee70466d9cf2ac0ae3a201cb0 2\tLoopUI/Views/DeviceStatusHUDView.swift\n100644 904f9d44cbad03f5b7aa64748a8170d68930aa8e 3\tLoopUI/Views/DeviceStatusHUDView.swift\n100644 222ee96771e108f683bdc14138640506a0a6c594 1\tLoopUI/zh-Hans.lproj/Localizable.strings\n100644 bc894a19242101557042bdf0758fe818fe6833c2 2\tLoopUI/zh-Hans.lproj/Localizable.strings\n100644 373efdca056b078ad68d300bed83dcf1d57745d2 1\tVersion.xcconfig\n100644 5ad8ab8228fe7c120d46d2a0579548b846c43359 2\tVersion.xcconfig\n100644 c5da25416bdeb8e9e3a3d0486951b48b1581df4c 3\tVersion.xcconfig\n\nAuto-merging Loop.xcodeproj/project.pbxproj\nCONFLICT (content): Merge conflict in Loop.xcodeproj/project.pbxproj\nAuto-merging Loop/AppDelegate.swift\nCONFLICT (content): Merge conflict in Loop/AppDelegate.swift\nCONFLICT (modify/delete): Loop/Base.lproj/Localizable.strings deleted in 813f07cb18bf0d31c2dbd720b68703e454d9691e and modified in edb06fbdaf71dd715ffed4829aa4c93f80d4c3d0.  Version edb06fbdaf71dd715ffed4829aa4c93f80d4c3d0 of Loop/Base.lproj/Localizable.strings left in tree.\nAuto-merging Loop/Extensions/UIAlertController.swift\nAuto-merging Loop/Info.plist\nAuto-merging Loop/Managers/DeviceDataManager.swift\nAuto-merging Loop/Managers/LoopAppManager.swift\nAuto-merging Loop/Views/AddEditFavoriteFoodView.swift\nCONFLICT (content): Merge conflict in Loop/Views/AddEditFavoriteFoodView.swift\nAuto-merging Loop/Views/BolusEntryView.swift\nCONFLICT (content): Merge conflict in Loop/Views/BolusEntryView.swift\nAuto-merging Loop/Views/CarbEntryView.swift\nCONFLICT (content): Merge conflict in Loop/Views/CarbEntryView.swift\nAuto-merging Loop/Views/SettingsView.swift\nCONFLICT (content): Merge conflict in Loop/Views/SettingsView.swift\nAuto-merging Loop/Views/SimpleBolusView.swift\nCONFLICT (content): Merge conflict in Loop/Views/SimpleBolusView.swift\nCONFLICT (modify/delete): Loop/zh-Hans.lproj/InfoPlist.strings deleted in 813f07cb18bf0d31c2dbd720b68703e454d9691e and modified in edb06fbdaf71dd715ffed4829aa4c93f80d4c3d0.  Version edb06fbdaf71dd715ffed4829aa4c93f80d4c3d0 of Loop/zh-Hans.lproj/InfoPlist.strings left in tree.\nCONFLICT (modify/delete): Loop/zh-Hans.lproj/Localizable.strings deleted in 813f07cb18bf0d31c2dbd720b68703e454d9691e and modified in edb06fbdaf71dd715ffed4829aa4c93f80d4c3d0.  Version edb06fbdaf71dd715ffed4829aa4c93f80d4c3d0 of Loop/zh-Hans.lproj/Localizable.strings left in tree.\nCONFLICT (modify/delete): Loop/zh-Hans.lproj/Main.strings deleted in 813f07cb18bf0d31c2dbd720b68703e454d9691e and modified in edb06fbdaf71dd715ffed4829aa4c93f80d4c3d0.  Version edb06fbdaf71dd715ffed4829aa4c93f80d4c3d0 of Loop/zh-Hans.lproj/Main.strings left in tree.\nCONFLICT (modify/delete): LoopUI/Base.lproj/Localizable.strings deleted in 813f07cb18bf0d31c2dbd720b68703e454d9691e and modified in edb06fbdaf71dd715ffed4829aa4c93f80d4c3d0.  Version edb06fbdaf71dd715ffed4829aa4c93f80d4c3d0 of LoopUI/Base.lproj/Localizable.strings left in tree.\nAuto-merging LoopUI/Views/DeviceStatusHUDView.swift\nCONFLICT (content): Merge conflict in LoopUI/Views/DeviceStatusHUDView.swift\nCONFLICT (modify/delete): LoopUI/zh-Hans.lproj/Localizable.strings deleted in 813f07cb18bf0d31c2dbd720b68703e454d9691e and modified in edb06fbdaf71dd715ffed4829aa4c93f80d4c3d0.  Version edb06fbdaf71dd715ffed4829aa4c93f80d4c3d0 of LoopUI/zh-Hans.lproj/Localizable.strings left in tree.\nAuto-merging Version.xcconfig\nCONFLICT (content): Merge conflict in Version.xcconfig\n",
+    "stderr": ""
+  },
+  {
+    "module": "LoopKit",
+    "exit": 1,
+    "output": "ec7cf6d441c7fd0afa4da9e659ccb5e19346fce7\n100644 2e60c62f6ab481bd10ebd02b358f5a25e06a3fb7 1\tLoopKit Example/zh-Hans.lproj/Localizable.strings\n100644 9bb108e9bb480dcc3ce293a618d89e81bbca2050 2\tLoopKit Example/zh-Hans.lproj/Localizable.strings\n100644 39dc4ee396e08e61130505f198d3dad09e526a36 1\tLoopKit/Resources/Base.lproj/Localizable.strings\n100644 f5425f0b7487e4c79768a312d4593ed54b6470b3 2\tLoopKit/Resources/Base.lproj/Localizable.strings\n100644 af51110ca3dbf987de1ce7e5ad46f23b16d1334c 1\tLoopKit/Resources/zh-Hans.lproj/Localizable.strings\n100644 3a977132e081cea45c7eddd10e4c4d6881e86b0c 2\tLoopKit/Resources/zh-Hans.lproj/Localizable.strings\n100644 ae741729c97d43123d067955eef66805b859f5a9 1\tLoopKitUI/CarbKit/DatePickerRow.swift\n100644 829e1cba74949486432f9f8f363f1aeeeb4d31e8 2\tLoopKitUI/CarbKit/DatePickerRow.swift\n100644 2b1b48cf04609fc24060cfe476a0f36c38e4f469 3\tLoopKitUI/CarbKit/DatePickerRow.swift\n100644 dd91079b6ef17b527bf375794da156da81811062 1\tLoopKitUI/CarbKit/FoodTypeRow.swift\n100644 5eadc8c982f11b302339d3362a28a1bcdb21b315 2\tLoopKitUI/CarbKit/FoodTypeRow.swift\n100644 034bf6c88a1d6cb126947418a5c48bee0bdc9030 3\tLoopKitUI/CarbKit/FoodTypeRow.swift\n100644 bbc497d99f4ae9ba5d454e643d4423dda41abcd5 1\tLoopKitUI/Resources/Base.lproj/Localizable.strings\n100644 af22257deb15d4fc9ad9e3f77150f71f26bc556d 2\tLoopKitUI/Resources/Base.lproj/Localizable.strings\n100644 af69ddf95bbdf00fd6b6627a1a29de7398590076 1\tLoopKitUI/Resources/zh-Hans.lproj/InsulinKit.strings\n100644 319b808f834ca7585bd9cdb52b14b3a0353a55a8 2\tLoopKitUI/Resources/zh-Hans.lproj/InsulinKit.strings\n100644 c60f7f6f10bddf31c0a0a634f7699bca89897b8e 1\tLoopKitUI/Resources/zh-Hans.lproj/Localizable.strings\n100644 056c8ee304f47a325ecb7418d3eab612761fb1c8 2\tLoopKitUI/Resources/zh-Hans.lproj/Localizable.strings\n\nCONFLICT (modify/delete): LoopKit Example/zh-Hans.lproj/Localizable.strings deleted in a7b43f4d8e3cfcafe287c96303be13aff23492cd and modified in 5f91d07960adfc599a5ca69b4541a9297b307574.  Version 5f91d07960adfc599a5ca69b4541a9297b307574 of LoopKit Example/zh-Hans.lproj/Localizable.strings left in tree.\nAuto-merging LoopKit.xcodeproj/project.pbxproj\nAuto-merging LoopKit/InsulinKit/InsulinType.swift\nCONFLICT (modify/delete): LoopKit/Resources/Base.lproj/Localizable.strings deleted in a7b43f4d8e3cfcafe287c96303be13aff23492cd and modified in 5f91d07960adfc599a5ca69b4541a9297b307574.  Version 5f91d07960adfc599a5ca69b4541a9297b307574 of LoopKit/Resources/Base.lproj/Localizable.strings left in tree.\nCONFLICT (modify/delete): LoopKit/Resources/zh-Hans.lproj/Localizable.strings deleted in a7b43f4d8e3cfcafe287c96303be13aff23492cd and modified in 5f91d07960adfc599a5ca69b4541a9297b307574.  Version 5f91d07960adfc599a5ca69b4541a9297b307574 of LoopKit/Resources/zh-Hans.lproj/Localizable.strings left in tree.\nAuto-merging LoopKitUI/CarbKit/DatePickerRow.swift\nCONFLICT (content): Merge conflict in LoopKitUI/CarbKit/DatePickerRow.swift\nAuto-merging LoopKitUI/CarbKit/FoodTypeRow.swift\nCONFLICT (content): Merge conflict in LoopKitUI/CarbKit/FoodTypeRow.swift\nCONFLICT (modify/delete): LoopKitUI/Resources/Base.lproj/Localizable.strings deleted in a7b43f4d8e3cfcafe287c96303be13aff23492cd and modified in 5f91d07960adfc599a5ca69b4541a9297b307574.  Version 5f91d07960adfc599a5ca69b4541a9297b307574 of LoopKitUI/Resources/Base.lproj/Localizable.strings left in tree.\nCONFLICT (modify/delete): LoopKitUI/Resources/zh-Hans.lproj/InsulinKit.strings deleted in a7b43f4d8e3cfcafe287c96303be13aff23492cd and modified in 5f91d07960adfc599a5ca69b4541a9297b307574.  Version 5f91d07960adfc599a5ca69b4541a9297b307574 of LoopKitUI/Resources/zh-Hans.lproj/InsulinKit.strings left in tree.\nCONFLICT (modify/delete): LoopKitUI/Resources/zh-Hans.lproj/Localizable.strings deleted in a7b43f4d8e3cfcafe287c96303be13aff23492cd and modified in 5f91d07960adfc599a5ca69b4541a9297b307574.  Version 5f91d07960adfc599a5ca69b4541a9297b307574 of LoopKitUI/Resources/zh-Hans.lproj/Localizable.strings left in tree.\n",
+    "stderr": ""
+  },
+  {
+    "module": "LoopOnboarding",
+    "exit": 1,
+    "output": "281287581339d4e5ce9ee951200c1b34335a67ef\n100644 9007cfd88ef75a46a18a4a28434d23b23cac9044 1\tLoopOnboarding.xcodeproj/project.pbxproj\n100644 650b69936df7815cdf37a7c3291fd5692c48e2a4 2\tLoopOnboarding.xcodeproj/project.pbxproj\n100644 628fb1feee14fc0d3a7983660cf39c5d505113ab 3\tLoopOnboarding.xcodeproj/project.pbxproj\n\nAuto-merging LoopOnboarding.xcodeproj/project.pbxproj\nCONFLICT (content): Merge conflict in LoopOnboarding.xcodeproj/project.pbxproj\n",
+    "stderr": ""
+  },
+  {
+    "module": "LoopSupport",
+    "exit": 1,
+    "output": "a136e406a837fefa04c07350aa429d9ada5c0785\n100644 2208cd9850922e9ee64cb8d5fcfc30f6233e85ed 1\tLoopSupportKitUI/zh-Hans.lproj/Localizable.strings\n100644 9d7f6b8235fe69ec462642b5a76f93dfdd38c66c 2\tLoopSupportKitUI/zh-Hans.lproj/Localizable.strings\n\nCONFLICT (modify/delete): LoopSupportKitUI/zh-Hans.lproj/Localizable.strings deleted in aad2874e31151ccaa30b5dbcc96348e1191a24e4 and modified in b62b3da901bc5f0658a90ae2f06f549c847b0fda.  Version b62b3da901bc5f0658a90ae2f06f549c847b0fda of LoopSupportKitUI/zh-Hans.lproj/Localizable.strings left in tree.\n",
+    "stderr": ""
+  },
+  {
+    "module": "MinimedKit",
+    "exit": 0,
+    "output": "f8e7145bdaac30a0e233baf7237f25dde1660d83\n",
+    "stderr": ""
+  },
+  {
+    "module": "Minizip",
+    "exit": 0,
+    "output": "785fb83ffb6cfca9c583dabbe3752b2e7af970e1\n",
+    "stderr": ""
+  },
+  {
+    "module": "MixpanelService",
+    "exit": 0,
+    "output": "7132b88580c0240fc1afd8da5a0b0cee7f580809\n",
+    "stderr": ""
+  },
+  {
+    "module": "NightscoutRemoteCGM",
+    "exit": 0,
+    "output": "c8ed74ac443c639858f6c93aaa9566dae2b52860\n",
+    "stderr": ""
+  },
+  {
+    "module": "NightscoutService",
+    "exit": 1,
+    "output": "296f76f725911348503eb8e5c713fd13717fbb3a\n100644 d7a40a23f230f20940d2887e86e34252428b9e8c 1\tNightscoutService.xcodeproj/project.pbxproj\n100644 2265b0d17de8df298576d95d3f47d989d98ab915 2\tNightscoutService.xcodeproj/project.pbxproj\n100644 69f7a266b78814ef7fadd3cf6510b06acf116ca1 3\tNightscoutService.xcodeproj/project.pbxproj\n\nAuto-merging NightscoutService.xcodeproj/project.pbxproj\nCONFLICT (content): Merge conflict in NightscoutService.xcodeproj/project.pbxproj\n",
+    "stderr": ""
+  },
+  {
+    "module": "RileyLinkKit",
+    "exit": 0,
+    "output": "8a28e77c6f911cc2484753ad86b539972ac4e7d3\n",
+    "stderr": ""
+  },
+  {
+    "module": "TidepoolService",
+    "exit": 0,
+    "output": "9099ab80c4dafdf6fadd7e7aff50acd607c278da\n",
+    "stderr": ""
+  },
+  {
+    "module": "TrueTime.swift",
+    "exit": 0,
+    "output": "8df5d771264309c28fffb044f244e874829fe4b0\n",
+    "stderr": ""
+  },
+  {
+    "module": "dexcom-share-client-swift",
+    "exit": 0,
+    "output": "638c1d66a73df4ad2f18c76ada30b478c25cafe2\n",
+    "stderr": ""
+  }
+]

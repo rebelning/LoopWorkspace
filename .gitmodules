@@ -1,75 +1,112 @@
 [submodule "Loop"]
-	path = Loop
-	url = https://github.com/rebelning/Loop.git
+path = Loop
+url = https://github.com/rebelning/Loop.git
+
 [submodule "LoopKit"]
-	path = LoopKit
-	url = https://github.com/rebelning/LoopKit.git
+path = LoopKit
+url = https://github.com/rebelning/LoopKit.git
+
 [submodule "CGMBLEKit"]
-	path = CGMBLEKit
-	url = https://github.com/LoopKit/CGMBLEKit.git
+path = CGMBLEKit
+url = https://github.com/LoopKit/CGMBLEKit.git
+
 [submodule "dexcom-share-client-swift"]
-	path = dexcom-share-client-swift
-	url = https://github.com/LoopKit/dexcom-share-client-swift.git
+path = dexcom-share-client-swift
+url = https://github.com/LoopKit/dexcom-share-client-swift.git
+
 [submodule "RileyLinkKit"]
-	path = RileyLinkKit
-	url = https://github.com/LoopKit/RileyLinkKit
+path = RileyLinkKit
+url = https://github.com/LoopKit/RileyLinkKit
+
 [submodule "NightscoutService"]
-	path = NightscoutService
-	url = https://github.com/LoopKit/NightscoutService.git
+path = NightscoutService
+url = https://github.com/LoopKit/NightscoutService.git
+
 [submodule "Minizip"]
-	path = Minizip
-	url = https://github.com/LoopKit/Minizip.git
+path = Minizip
+url = https://github.com/LoopKit/Minizip.git
+
 [submodule "TrueTime.swift"]
-	path = TrueTime.swift
-	url = https://github.com/LoopKit/TrueTime.swift.git
+path = TrueTime.swift
+url = https://github.com/LoopKit/TrueTime.swift.git
+
 [submodule "LoopOnboarding"]
-	path = LoopOnboarding
-	url = https://github.com/rebelning/LoopOnboarding.git
+path = LoopOnboarding
+url = https://github.com/rebelning/LoopOnboarding.git
+
 [submodule "AmplitudeService"]
-	path = AmplitudeService
-	url = https://github.com/LoopKit/AmplitudeService.git
+path = AmplitudeService
+url = https://github.com/LoopKit/AmplitudeService.git
+
 [submodule "LogglyService"]
-	path = LogglyService
-	url = https://github.com/LoopKit/LogglyService.git
-[submodule "OmniBLE"]
-	path = OmniBLE
-	url = https://github.com/LoopKit/OmniBLE.git
+path = LogglyService
+url = https://github.com/LoopKit/LogglyService.git
+
 [submodule "NightscoutRemoteCGM"]
-	path = NightscoutRemoteCGM
-	url = https://github.com/LoopKit/NightscoutRemoteCGM.git
+path = NightscoutRemoteCGM
+url = https://github.com/LoopKit/NightscoutRemoteCGM.git
+
 [submodule "LoopSupport"]
-	path = LoopSupport
-	url = https://github.com/rebelning/LoopSupport.git
+path = LoopSupport
+url = https://github.com/rebelning/LoopSupport.git
+
 [submodule "G7SensorKit"]
-	path = G7SensorKit
-	url = https://github.com/LoopKit/G7SensorKit.git
+path = G7SensorKit
+url = https://github.com/LoopKit/G7SensorKit.git
+
 [submodule "TidepoolService"]
-	path = TidepoolService
-	url = https://github.com/LoopKit/TidepoolService.git
-[submodule "OmniKit"]
-	path = OmniKit
-	url = https://github.com/LoopKit/OmniKit.git
+path = TidepoolService
+url = https://github.com/LoopKit/TidepoolService.git
+
 [submodule "MinimedKit"]
-	path = MinimedKit
-	url = https://github.com/LoopKit/MinimedKit.git
+path = MinimedKit
+url = https://github.com/LoopKit/MinimedKit.git
+
 [submodule "MixpanelService"]
-	path = MixpanelService
-	url = https://github.com/LoopKit/MixpanelService
+path = MixpanelService
+url = https://github.com/LoopKit/MixpanelService
+
 [submodule "LibreTransmitter"]
-	path = LibreTransmitter
-	url = https://github.com/LoopKit/LibreTransmitter.git
+path = LibreTransmitter
+url = https://github.com/LoopKit/LibreTransmitter.git
+
+[submodule "OmnipodKit"]
+path = OmnipodKit
+url = https://github.com/loopandlearn/OmnipodKit
+
+[submodule "MedtrumKit"]
+path = MedtrumKit
+url = https://github.com/jbr7rr/MedtrumKit
+
+[submodule "EversenseKit"]
+path = EversenseKit
+url = https://github.com/bastiaanv/EversenseKit
+
+[submodule "OmniBLE"]
+path = OmniBLE
+url = https://github.com/LoopKit/OmniBLE.git
+
+[submodule "OmniKit"]
+path = OmniKit
+url = https://github.com/LoopKit/OmniKit.git
+
 [submodule "DanaKit"]
-	path = DanaKit
-	url = https://github.com/bastiaanv/DanaKit.git
+path = DanaKit
+url = https://github.com/bastiaanv/DanaKit.git
+
 [submodule "ApexKitBLE"]
-	path = ApexKitBLE
-	url = https://github.com/rebelning/ApexKitBLE
+path = ApexKitBLE
+url = https://github.com/rebelning/ApexKitBLE
+
 [submodule "WTScoutService"]
-	path = WTScoutService
-	url = https://github.com/rebelning/WTScoutService.git
+path = WTScoutService
+url = https://github.com/rebelning/WTScoutService.git
+
 [submodule "WTScoutRemoteCGM"]
-	path = WTScoutRemoteCGM
-	url = https://github.com/rebelning/WTScoutRemoteCGM.git
+path = WTScoutRemoteCGM
+url = https://github.com/rebelning/WTScoutRemoteCGM.git
+
 [submodule "EmbectaKitBLE"]
-	path = EmbectaKitBLE
-	url = https://github.com/rebelning/EmbectaKitBLE.git
+path = EmbectaKitBLE
+url = https://github.com/rebelning/EmbectaKitBLE.git
+

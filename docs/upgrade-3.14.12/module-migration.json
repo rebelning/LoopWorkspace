@@ -1,0 +1,195 @@
+[
+  {
+    "module": "AmplitudeService",
+    "target": "f786858870fde95ea558f766e94be790ef4c903b",
+    "commonAncestor": "98f9759b17e8716c65257c24a652564ead3c5183",
+    "localOnlyFiles": [],
+    "action": "fast-forward to official lock"
+  },
+  {
+    "module": "CGMBLEKit",
+    "target": "776543fca902ad74e3a068a3ec402d62d716a322",
+    "commonAncestor": "4eb3c940b0e99ae2715fc6462babd2597d46a845",
+    "localOnlyFiles": [],
+    "action": "fast-forward to official lock"
+  },
+  {
+    "module": "EversenseKit",
+    "target": "9a3f3ec6f5f707071d52d52ec1db975f0c2a390d",
+    "action": "add official module"
+  },
+  {
+    "module": "G7SensorKit",
+    "target": "dccdcfeea988c2b542cebb3bca91418f5d5a63da",
+    "commonAncestor": "83d8aafd7fc7630e51d7292bbb287d865aba72c7",
+    "localOnlyFiles": [],
+    "action": "fast-forward to official lock"
+  },
+  {
+    "module": "LibreTransmitter",
+    "target": "41105123c3c4fb5c55ce89a38630cea2f8f7a17a",
+    "commonAncestor": "c01eba63e94e9f6f2841a8835680c4e39c61b18d",
+    "localOnlyFiles": [],
+    "action": "fast-forward to official lock"
+  },
+  {
+    "module": "LogglyService",
+    "target": "d5f93ff356e8df247107bdd7456adab44ec343e9",
+    "commonAncestor": "1bb8223748003e51770875200489cce83f74c570",
+    "localOnlyFiles": [],
+    "action": "fast-forward to official lock"
+  },
+  {
+    "module": "Loop",
+    "target": "813f07cb18bf0d31c2dbd720b68703e454d9691e",
+    "commonAncestor": "6cf0285e13f6523339b6a4758558cd66d0153c2e",
+    "localOnlyFiles": [
+      "Common/Base.lproj/Localizable.strings",
+      "Common/zh-Hans.lproj/Localizable.strings",
+      "Loop.xcodeproj/project.pbxproj",
+      "Loop.xcodeproj/project.xcworkspace/xcshareddata/swiftpm/Package.resolved",
+      "Loop/AppDelegate.swift",
+      "Loop/Base.lproj/Localizable.strings",
+      "Loop/Extensions/ApplicationManager.swift",
+      "Loop/Extensions/DeviceDataManager+DeviceStatus.swift",
+      "Loop/Extensions/RepeatingTimer.swift",
+      "Loop/Extensions/UIAlertController.swift",
+      "Loop/Info.plist",
+      "Loop/Managers/DeviceDataManager.swift",
+      "Loop/Managers/LoopAppManager.swift",
+      "Loop/Resources/sounds/1-millisecond-of-silence.caf",
+      "Loop/Views/AddEditFavoriteFoodView.swift",
+      "Loop/Views/BolusEntryView.swift",
+      "Loop/Views/CarbEntryView.swift",
+      "Loop/Views/CriticalEventLogExportView.swift",
+      "Loop/Views/SettingsView.swift",
+      "Loop/Views/SimpleBolusView.swift",
+      "Loop/zh-Hans.lproj/InfoPlist.strings",
+      "Loop/zh-Hans.lproj/Localizable.strings",
+      "Loop/zh-Hans.lproj/Main.strings",
+      "LoopCore/zh-Hans.lproj/Localizable.strings",
+      "LoopUI/Base.lproj/Localizable.strings",
+      "LoopUI/Views/DeviceStatusHUDView.swift",
+      "LoopUI/zh-Hans.lproj/Localizable.strings",
+      "Version.xcconfig"
+    ],
+    "action": "merge preserving customizations"
+  },
+  {
+    "module": "LoopKit",
+    "target": "a7b43f4d8e3cfcafe287c96303be13aff23492cd",
+    "commonAncestor": "2f535b3ca46825e82e0dd1b5ef9daccd53a3f0ca",
+    "localOnlyFiles": [
+      "LoopKit Example/zh-Hans.lproj/Localizable.strings",
+      "LoopKit.xcodeproj/project.pbxproj",
+      "LoopKit/InsulinKit/InsulinType.swift",
+      "LoopKit/Resources/Base.lproj/Localizable.strings",
+      "LoopKit/Resources/zh-Hans.lproj/Localizable.strings",
+      "LoopKitUI/CarbKit/DatePickerRow.swift",
+      "LoopKitUI/CarbKit/FoodTypeRow.swift",
+      "LoopKitUI/Resources/Base.lproj/Localizable.strings",
+      "LoopKitUI/Resources/zh-Hans.lproj/InsulinKit.strings",
+      "LoopKitUI/Resources/zh-Hans.lproj/Localizable.strings",
+      "LoopKitUI/Views/InsulinTypeChooser.swift",
+      "LoopKitUI/Views/ScheduleEditor.swift",
+      "LoopKitUI/Views/ScheduleItemPicker.swift"
+    ],
+    "action": "merge preserving customizations"
+  },
+  {
+    "module": "LoopOnboarding",
+    "target": "22fac801b77b92158052613144894bf7a84385f0",
+    "commonAncestor": "4c5c1927999ae5dd3861e67ca9f10c14a59d1cc6",
+    "localOnlyFiles": [
+      "LoopOnboarding.xcodeproj/project.pbxproj",
+      "LoopOnboardingKitUI/zh-Hans.lproj/Localizable.strings"
+    ],
+    "action": "merge preserving customizations"
+  },
+  {
+    "module": "LoopSupport",
+    "target": "aad2874e31151ccaa30b5dbcc96348e1191a24e4",
+    "commonAncestor": "4728c67836e6a60118fcf6cc262010e9b3d14e68",
+    "localOnlyFiles": [
+      "LoopSupportKitUI/zh-Hans.lproj/Localizable.strings"
+    ],
+    "action": "merge preserving customizations"
+  },
+  {
+    "module": "MedtrumKit",
+    "target": "043bcec5b5656dddcd6273a85a1b4577703c631b",
+    "action": "add official module"
+  },
+  {
+    "module": "MinimedKit",
+    "target": "cce1a492f5d8e1501681b3ddf0c6383670e778fc",
+    "commonAncestor": "d29ee3611a31be1096c3886835e5fef081f8b211",
+    "localOnlyFiles": [],
+    "action": "fast-forward to official lock"
+  },
+  {
+    "module": "Minizip",
+    "target": "66483b42479a86d095ec642b2f6819e1abbe30d3",
+    "commonAncestor": "66483b42479a86d095ec642b2f6819e1abbe30d3",
+    "localOnlyFiles": [],
+    "action": "fast-forward to official lock"
+  },
+  {
+    "module": "MixpanelService",
+    "target": "b33debdac37d6ef3be955eebb0c42495a1f19232",
+    "commonAncestor": "b33debdac37d6ef3be955eebb0c42495a1f19232",
+    "localOnlyFiles": [],
+    "action": "fast-forward to official lock"
+  },
+  {
+    "module": "NightscoutRemoteCGM",
+    "target": "45b4efd3ffee943832dbeb608b4cb4baeb53fb12",
+    "commonAncestor": "3b220185d0bea9f5f49c2d8d99db95cfe4c636c0",
+    "localOnlyFiles": [],
+    "action": "fast-forward to official lock"
+  },
+  {
+    "module": "NightscoutService",
+    "target": "2cef4896f0704fb112575ab34b596ee7de78e48d",
+    "commonAncestor": "9b2f2ae747fcb6e846397dc02b954f641e934146",
+    "localOnlyFiles": [
+      "NightscoutService.xcodeproj/project.pbxproj"
+    ],
+    "action": "merge preserving customizations"
+  },
+  {
+    "module": "OmnipodKit",
+    "target": "8df3d7bea37dead538acba735901cebd29f0f668",
+    "action": "add official module"
+  },
+  {
+    "module": "RileyLinkKit",
+    "target": "049f0d51b2fb90fa5180f3f62555d8c661b55968",
+    "commonAncestor": "a0e419da314d0ad42b41ccb04af73cd1fbf41257",
+    "localOnlyFiles": [],
+    "action": "fast-forward to official lock"
+  },
+  {
+    "module": "TidepoolService",
+    "target": "99ac3544f8462973f6ea886d1a46c2954ad0cc0f",
+    "commonAncestor": "f7d46701f24356e8ff387087cb4f687268ae0f3d",
+    "localOnlyFiles": [],
+    "action": "fast-forward to official lock"
+  },
+  {
+    "module": "TrueTime.swift",
+    "target": "5dc1285f3ea85fed3d132fb226c969d6a06b1208",
+    "commonAncestor": "d140b0f08ab9fbcaeaf6e4eb7a3da3e3d05bae3c",
+    "localOnlyFiles": [
+      ".DS_Store"
+    ],
+    "action": "merge preserving customizations"
+  },
+  {
+    "module": "dexcom-share-client-swift",
+    "target": "ff0d71433447af3c93dac450d95c14b63f58f417",
+    "commonAncestor": "0f93513d5c306342c4d3ce85f5ab062da1e1b145",
+    "localOnlyFiles": [],
+    "action": "fast-forward to official lock"
+  }
+]

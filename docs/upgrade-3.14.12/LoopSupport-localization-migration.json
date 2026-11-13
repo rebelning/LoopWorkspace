@@ -1,0 +1,20 @@
+[
+  {
+    "oldFile": "LoopSupportKitUI/zh-Hans.lproj/Localizable.strings",
+    "catalog": "LoopSupportKitUI/Localizable.xcstrings",
+    "locale": "zh-Hans",
+    "keys": [
+      "In addition to version information, anonymously share data about how Loop is being used on your phone. Usage data includes events like opening loop, bolusing, adding carbs, and navigating between screens. It does not include health data like glucose values or dosing amounts.",
+      "Share Data",
+      "Do not share any data.",
+      "Usage Data Sharing",
+      "LoopKit Analytics",
+      "No Sharing",
+      "Share Version Only",
+      "Share Usage Data",
+      "Submit Bug Report",
+      "You can optionally choose to share usage data with Loop developers to improve Loop. Sharing is not required, and Loop will function fully no matter which option you choose. Usage data will not be shared with third parties.",
+      "Anonymously share minimal data about this Loop version, to help developers know how many people are using Loop. Which device, and operating system version will also be shared."
+    ]
+  }
+]
