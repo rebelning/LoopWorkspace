@@ -1,0 +1,52 @@
+[
+  {
+    "module": "ApexKitBLE",
+    "changedProductionSwiftFiles": [],
+    "productionSwiftUnchanged": true
+  },
+  {
+    "module": "EmbectaKitBLE",
+    "changedProductionSwiftFiles": [],
+    "productionSwiftUnchanged": true
+  },
+  {
+    "module": "WTScoutRemoteCGM",
+    "changedProductionSwiftFiles": [],
+    "productionSwiftUnchanged": true
+  },
+  {
+    "module": "WTScoutService",
+    "changedProductionSwiftFiles": [],
+    "productionSwiftUnchanged": true
+  },
+  {
+    "module": "DanaKit",
+    "changedProductionSwiftFiles": [],
+    "productionSwiftUnchanged": true
+  },
+  {
+    "module": "OmniBLE",
+    "changedProductionSwiftFiles": [],
+    "productionSwiftUnchanged": true
+  },
+  {
+    "module": "OmniKit",
+    "changedProductionSwiftFiles": [],
+    "productionSwiftUnchanged": true
+  },
+  {
+    "module": "LoopKit",
+    "path": "LoopKitUI/Views/ScheduleEditor.swift",
+    "unchanged": true
+  },
+  {
+    "module": "LoopKit",
+    "path": "LoopKitUI/Views/ScheduleItemPicker.swift",
+    "unchanged": true
+  },
+  {
+    "module": "LoopKit",
+    "path": "LoopKit/Persistence/Model.xcdatamodeld/Modelv4.xcdatamodel/contents",
+    "unchanged": true
+  }
+]

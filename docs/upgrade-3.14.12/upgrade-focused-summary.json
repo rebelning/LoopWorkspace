@@ -1,0 +1,36 @@
+{
+  "devicesAndConfigurations": [
+    {
+      "device": {
+        "architecture": "arm64",
+        "deviceId": "81D30A14-243F-47D7-9481-55E6DE42305D",
+        "deviceName": "iPhone 17 Pro Max",
+        "modelName": "iPhone 17 Pro Max",
+        "osBuildNumber": "23F77",
+        "osVersion": "26.5",
+        "platform": "iOS Simulator"
+      },
+      "expectedFailures": 0,
+      "failedTests": 0,
+      "passedTests": 5,
+      "skippedTests": 0,
+      "testPlanConfiguration": {
+        "configurationId": "1",
+        "configurationName": "Test Scheme Action"
+      }
+    }
+  ],
+  "environmentDescription": "LoopUpgradeVerification \u00b7 Built with macOS 26.5",
+  "expectedFailures": 0,
+  "failedTests": 0,
+  "finishTime": 1794612114.683,
+  "passedTests": 5,
+  "result": "Passed",
+  "skippedTests": 0,
+  "startTime": 1794611951.77,
+  "statistics": [],
+  "testFailures": [],
+  "title": "Test - LoopUpgradeVerification",
+  "topInsights": [],
+  "totalTestCount": 5
+}

@@ -1,0 +1,51 @@
+[
+  {
+    "module": "LoopKit",
+    "path": "LoopKit/LoopAlgorithm/DoseMath.swift",
+    "before": "f4b8d44ac6af37d5e4d14fa7a22b9c4d46be3330",
+    "after": "f4b8d44ac6af37d5e4d14fa7a22b9c4d46be3330",
+    "identical": true
+  },
+  {
+    "module": "LoopKit",
+    "path": "LoopKit/LoopAlgorithm/GlucosePredictionAlgorithm.swift",
+    "before": "d7be3ffacbb58afe6b16a31a7c1b2e972eedb9ac",
+    "after": "d7be3ffacbb58afe6b16a31a7c1b2e972eedb9ac",
+    "identical": true
+  },
+  {
+    "module": "LoopKit",
+    "path": "LoopKit/LoopAlgorithm/LoopAlgorithm.swift",
+    "before": "ea4f253c0bf481b1873edf6905cf5a641c1c5787",
+    "after": "ea4f253c0bf481b1873edf6905cf5a641c1c5787",
+    "identical": true
+  },
+  {
+    "module": "LoopKit",
+    "path": "LoopKit/LoopAlgorithm/LoopAlgorithmInput.swift",
+    "before": "3793f310ca5b15e76096ddaf18b8e5de2deb2f34",
+    "after": "3793f310ca5b15e76096ddaf18b8e5de2deb2f34",
+    "identical": true
+  },
+  {
+    "module": "LoopKit",
+    "path": "LoopKit/LoopAlgorithm/LoopAlgorithmSettings.swift",
+    "before": "539086a9886dccb8dbd84c779047d457a7cc33a4",
+    "after": "539086a9886dccb8dbd84c779047d457a7cc33a4",
+    "identical": true
+  },
+  {
+    "module": "LoopKit",
+    "path": "LoopKit/LoopAlgorithm/LoopPredictionInput.swift",
+    "before": "da4897215028cd9aef27f2ea97119dd3a00b8cce",
+    "after": "da4897215028cd9aef27f2ea97119dd3a00b8cce",
+    "identical": true
+  },
+  {
+    "module": "LoopKit",
+    "path": "LoopKit/LoopAlgorithm/LoopPredictionOutput.swift",
+    "before": "a46a0693da055a5886aa9a639eb082b4ba56daf9",
+    "after": "a483aff376ed06fcb075ab91d42b8c7fb8a3fb9e",
+    "identical": false
+  }
+]

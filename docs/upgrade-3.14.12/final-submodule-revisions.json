@@ -1,0 +1,198 @@
+[
+  {
+    "path": "Loop",
+    "head": "04ebe8c4410c2aea46a8490fb4c29c78cfb8a63f",
+    "baseline": "edb06fbdaf71dd715ffed4829aa4c93f80d4c3d0",
+    "officialTarget": "813f07cb18bf0d31c2dbd720b68703e454d9691e",
+    "url": "https://github.com/rebelning/Loop.git"
+  },
+  {
+    "path": "LoopKit",
+    "head": "2b58d1df6608bd444b804ab9edf3c4002982eca1",
+    "baseline": "5f91d07960adfc599a5ca69b4541a9297b307574",
+    "officialTarget": "a7b43f4d8e3cfcafe287c96303be13aff23492cd",
+    "url": "https://github.com/rebelning/LoopKit.git"
+  },
+  {
+    "path": "CGMBLEKit",
+    "head": "776543fca902ad74e3a068a3ec402d62d716a322",
+    "baseline": "4eb3c940b0e99ae2715fc6462babd2597d46a845",
+    "officialTarget": "776543fca902ad74e3a068a3ec402d62d716a322",
+    "url": "https://github.com/LoopKit/CGMBLEKit.git"
+  },
+  {
+    "path": "dexcom-share-client-swift",
+    "head": "ff0d71433447af3c93dac450d95c14b63f58f417",
+    "baseline": "0f93513d5c306342c4d3ce85f5ab062da1e1b145",
+    "officialTarget": "ff0d71433447af3c93dac450d95c14b63f58f417",
+    "url": "https://github.com/LoopKit/dexcom-share-client-swift.git"
+  },
+  {
+    "path": "RileyLinkKit",
+    "head": "049f0d51b2fb90fa5180f3f62555d8c661b55968",
+    "baseline": "a0e419da314d0ad42b41ccb04af73cd1fbf41257",
+    "officialTarget": "049f0d51b2fb90fa5180f3f62555d8c661b55968",
+    "url": "https://github.com/LoopKit/RileyLinkKit"
+  },
+  {
+    "path": "NightscoutService",
+    "head": "cdeec536d317fc82ac6844c43853df317ad8dcbf",
+    "baseline": "8b916d0ee00a95c472f3e6d2fd86f45c61df3011",
+    "officialTarget": "2cef4896f0704fb112575ab34b596ee7de78e48d",
+    "url": "https://github.com/LoopKit/NightscoutService.git"
+  },
+  {
+    "path": "Minizip",
+    "head": "66483b42479a86d095ec642b2f6819e1abbe30d3",
+    "baseline": "66483b42479a86d095ec642b2f6819e1abbe30d3",
+    "officialTarget": "66483b42479a86d095ec642b2f6819e1abbe30d3",
+    "url": "https://github.com/LoopKit/Minizip.git"
+  },
+  {
+    "path": "TrueTime.swift",
+    "head": "16a8537f335c61c4060cf5eef9d270a7a1c8af62",
+    "baseline": "47d5fe2f84f257af01d57f09de4702c152a623fa",
+    "officialTarget": "5dc1285f3ea85fed3d132fb226c969d6a06b1208",
+    "url": "https://github.com/LoopKit/TrueTime.swift.git"
+  },
+  {
+    "path": "LoopOnboarding",
+    "head": "510b8ed4784a828d458c5843a617e5f69f569309",
+    "baseline": "02af6677967ce18bfcbbba04d72dfb11498c7ad8",
+    "officialTarget": "22fac801b77b92158052613144894bf7a84385f0",
+    "url": "https://github.com/rebelning/LoopOnboarding.git"
+  },
+  {
+    "path": "AmplitudeService",
+    "head": "f786858870fde95ea558f766e94be790ef4c903b",
+    "baseline": "98f9759b17e8716c65257c24a652564ead3c5183",
+    "officialTarget": "f786858870fde95ea558f766e94be790ef4c903b",
+    "url": "https://github.com/LoopKit/AmplitudeService.git"
+  },
+  {
+    "path": "LogglyService",
+    "head": "d5f93ff356e8df247107bdd7456adab44ec343e9",
+    "baseline": "1bb8223748003e51770875200489cce83f74c570",
+    "officialTarget": "d5f93ff356e8df247107bdd7456adab44ec343e9",
+    "url": "https://github.com/LoopKit/LogglyService.git"
+  },
+  {
+    "path": "NightscoutRemoteCGM",
+    "head": "45b4efd3ffee943832dbeb608b4cb4baeb53fb12",
+    "baseline": "3b220185d0bea9f5f49c2d8d99db95cfe4c636c0",
+    "officialTarget": "45b4efd3ffee943832dbeb608b4cb4baeb53fb12",
+    "url": "https://github.com/LoopKit/NightscoutRemoteCGM.git"
+  },
+  {
+    "path": "LoopSupport",
+    "head": "a337e315826c8677857b0d537ce0ee5f8d90f6a9",
+    "baseline": "b62b3da901bc5f0658a90ae2f06f549c847b0fda",
+    "officialTarget": "aad2874e31151ccaa30b5dbcc96348e1191a24e4",
+    "url": "https://github.com/rebelning/LoopSupport.git"
+  },
+  {
+    "path": "G7SensorKit",
+    "head": "dccdcfeea988c2b542cebb3bca91418f5d5a63da",
+    "baseline": "83d8aafd7fc7630e51d7292bbb287d865aba72c7",
+    "officialTarget": "dccdcfeea988c2b542cebb3bca91418f5d5a63da",
+    "url": "https://github.com/LoopKit/G7SensorKit.git"
+  },
+  {
+    "path": "TidepoolService",
+    "head": "99ac3544f8462973f6ea886d1a46c2954ad0cc0f",
+    "baseline": "f7d46701f24356e8ff387087cb4f687268ae0f3d",
+    "officialTarget": "99ac3544f8462973f6ea886d1a46c2954ad0cc0f",
+    "url": "https://github.com/LoopKit/TidepoolService.git"
+  },
+  {
+    "path": "MinimedKit",
+    "head": "cce1a492f5d8e1501681b3ddf0c6383670e778fc",
+    "baseline": "d29ee3611a31be1096c3886835e5fef081f8b211",
+    "officialTarget": "cce1a492f5d8e1501681b3ddf0c6383670e778fc",
+    "url": "https://github.com/LoopKit/MinimedKit.git"
+  },
+  {
+    "path": "MixpanelService",
+    "head": "b33debdac37d6ef3be955eebb0c42495a1f19232",
+    "baseline": "b33debdac37d6ef3be955eebb0c42495a1f19232",
+    "officialTarget": "b33debdac37d6ef3be955eebb0c42495a1f19232",
+    "url": "https://github.com/LoopKit/MixpanelService"
+  },
+  {
+    "path": "LibreTransmitter",
+    "head": "41105123c3c4fb5c55ce89a38630cea2f8f7a17a",
+    "baseline": "c01eba63e94e9f6f2841a8835680c4e39c61b18d",
+    "officialTarget": "41105123c3c4fb5c55ce89a38630cea2f8f7a17a",
+    "url": "https://github.com/LoopKit/LibreTransmitter.git"
+  },
+  {
+    "path": "OmnipodKit",
+    "head": "8df3d7bea37dead538acba735901cebd29f0f668",
+    "baseline": null,
+    "officialTarget": "8df3d7bea37dead538acba735901cebd29f0f668",
+    "url": "https://github.com/loopandlearn/OmnipodKit"
+  },
+  {
+    "path": "MedtrumKit",
+    "head": "043bcec5b5656dddcd6273a85a1b4577703c631b",
+    "baseline": null,
+    "officialTarget": "043bcec5b5656dddcd6273a85a1b4577703c631b",
+    "url": "https://github.com/jbr7rr/MedtrumKit"
+  },
+  {
+    "path": "EversenseKit",
+    "head": "9a3f3ec6f5f707071d52d52ec1db975f0c2a390d",
+    "baseline": null,
+    "officialTarget": "9a3f3ec6f5f707071d52d52ec1db975f0c2a390d",
+    "url": "https://github.com/bastiaanv/EversenseKit"
+  },
+  {
+    "path": "OmniBLE",
+    "head": "d0ad03e13044d5cd67880866d796279db0dcbf99",
+    "baseline": "f584959365dde84e732e41ae7aace8871f1cd890",
+    "officialTarget": null,
+    "url": "https://github.com/LoopKit/OmniBLE.git"
+  },
+  {
+    "path": "OmniKit",
+    "head": "8f9b5174f644df8dcb166736118197f9579d9a68",
+    "baseline": "a78fdcd96deb22638f8a3451468b0b18b70fd1d9",
+    "officialTarget": null,
+    "url": "https://github.com/LoopKit/OmniKit.git"
+  },
+  {
+    "path": "DanaKit",
+    "head": "c13b4b9bdedd4841231f739151778e3c12caeb14",
+    "baseline": "489c3107f078432478beb15adcfc932fbfc20971",
+    "officialTarget": null,
+    "url": "https://github.com/bastiaanv/DanaKit.git"
+  },
+  {
+    "path": "ApexKitBLE",
+    "head": "93d981d3897554166d9ac7c50c4645417d1728af",
+    "baseline": "93d981d3897554166d9ac7c50c4645417d1728af",
+    "officialTarget": null,
+    "url": "https://github.com/rebelning/ApexKitBLE"
+  },
+  {
+    "path": "WTScoutService",
+    "head": "80cf8ab76d1b98012384bf69241ab088b57e772e",
+    "baseline": "067b574d8de4ce01ce00f61e645e1150be1b2a8c",
+    "officialTarget": null,
+    "url": "https://github.com/rebelning/WTScoutService.git"
+  },
+  {
+    "path": "WTScoutRemoteCGM",
+    "head": "ddd0ac95b635ee990b8e906bd766f99102b7d295",
+    "baseline": "492ce569bfe23641582df60e21c3b7128473923c",
+    "officialTarget": null,
+    "url": "https://github.com/rebelning/WTScoutRemoteCGM.git"
+  },
+  {
+    "path": "EmbectaKitBLE",
+    "head": "e29bc3ec30799d2136bf4b17342a446172f919ed",
+    "baseline": "e29bc3ec30799d2136bf4b17342a446172f919ed",
+    "officialTarget": null,
+    "url": "https://github.com/rebelning/EmbectaKitBLE.git"
+  }
+]

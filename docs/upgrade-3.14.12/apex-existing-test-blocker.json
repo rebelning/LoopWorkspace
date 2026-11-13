@@ -1,0 +1,14 @@
+[
+  {
+    "path": "ApexKitBLE/Encryption/Encrypt.swift",
+    "baselineBlob": "cfdc473c91029092a1bbec316501c856ea4fadb2",
+    "currentBlob": "cfdc473c91029092a1bbec316501c856ea4fadb2",
+    "unchanged": true
+  },
+  {
+    "path": "ApexKitBLETests/Encryption/EncryptTests.swift",
+    "baselineBlob": "72e1c475d201e806d44a7ddc794fa8768c0110a7",
+    "currentBlob": "72e1c475d201e806d44a7ddc794fa8768c0110a7",
+    "unchanged": true
+  }
+]

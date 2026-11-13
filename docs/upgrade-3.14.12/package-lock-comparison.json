@@ -1,0 +1,101 @@
+{
+  "amplitude-ios": {
+    "before": {
+      "branch": "main",
+      "revision": "7ec0f8971b68c1cb859028655fbff1bcde8170dd"
+    },
+    "after": {
+      "branch": "main",
+      "revision": "e818b182f5c3d5ce5035deab90bca108175b3561"
+    }
+  },
+  "bluecryptor": {
+    "before": null,
+    "after": {
+      "revision": "cec97c24b111351e70e448972a7d3fe68a756d6d",
+      "version": "2.0.2"
+    }
+  },
+  "blueecc": {
+    "before": null,
+    "after": {
+      "revision": "1485268a54f8135435a825a855e733f026fa6cc8",
+      "version": "1.2.201"
+    }
+  },
+  "bluersa": {
+    "before": null,
+    "after": {
+      "revision": "f40325520344a966523b214394aa350132a6af68",
+      "version": "1.0.203"
+    }
+  },
+  "cryptoswift": {
+    "before": {
+      "revision": "e45a26384239e028ec87fbcc788f513b67e10d8f",
+      "version": "1.9.0"
+    },
+    "after": {
+      "revision": "eee9ad754926c40a0f7e73f152357d37b119b7fa",
+      "version": "1.7.1"
+    }
+  },
+  "kituracontracts": {
+    "before": null,
+    "after": {
+      "revision": "6edf7ac3dd2b3a2c61284778d430bbad7d8a6f23",
+      "version": "2.0.1"
+    }
+  },
+  "loggerapi": {
+    "before": null,
+    "after": {
+      "revision": "4e6b45e850ffa275e8e26a24c6454fd709d5b6ac",
+      "version": "2.0.0"
+    }
+  },
+  "mixpanel-swift": {
+    "before": {
+      "branch": "master",
+      "revision": "e7869c433ee01cdc52aa14abf636fe0b412d72f8"
+    },
+    "after": {
+      "branch": "master",
+      "revision": "c676a9737c76e127e3ae5776247b226bc6d7652d"
+    }
+  },
+  "nightscoutkit": {
+    "before": {
+      "branch": "main",
+      "revision": "ca8e2cea82ab465282cd180ce01d64c1cf25478d"
+    },
+    "after": {
+      "branch": "main",
+      "revision": "4ec9fd12a16b5d6c2de4f11870511361d42e1b7f"
+    }
+  },
+  "swift-jwt": {
+    "before": null,
+    "after": {
+      "revision": "f68ec28fbd90a651597e9e825ea7f315f8d52a1f",
+      "version": "4.0.1"
+    }
+  },
+  "swift-log": {
+    "before": null,
+    "after": {
+      "revision": "2778fd4e5a12a8aaa30a3ee8285f4ce54c5f3181",
+      "version": "1.9.1"
+    }
+  },
+  "tidepoolkit": {
+    "before": {
+      "branch": "dev",
+      "revision": "5c92b4ffc29cabf07609b367e3f82d0f733a6bc1"
+    },
+    "after": {
+      "branch": "dev",
+      "revision": "54045c2e7d720dcd8a0909037772dcd6f54f0158"
+    }
+  }
+}

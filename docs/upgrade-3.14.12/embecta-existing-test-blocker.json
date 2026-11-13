@@ -1,0 +1,14 @@
+[
+  {
+    "path": "EmbectaKitBLE/Encryption/Encrypt.swift",
+    "baselineBlob": "33ea4ffa50c7d3e11a592b072b27eb1c2e6954b2",
+    "currentBlob": "33ea4ffa50c7d3e11a592b072b27eb1c2e6954b2",
+    "unchanged": true
+  },
+  {
+    "path": "EmbectaKitBLETests/Encryption/EncryptTests.swift",
+    "baselineBlob": "091f7fc3821ba8c80532ce99c7ec5f1756f6e150",
+    "currentBlob": "091f7fc3821ba8c80532ce99c7ec5f1756f6e150",
+    "unchanged": true
+  }
+]

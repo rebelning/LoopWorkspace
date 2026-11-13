@@ -1,0 +1,44 @@
+[
+  {
+    "bundle": "Info.plist",
+    "identifier": "com.8FA26U74B9.loopkit.Loop",
+    "version": "3.14.12",
+    "build": "132",
+    "minimumOS": "17.6"
+  },
+  {
+    "bundle": "PlugIns/Loop Status Extension.appex/Info.plist",
+    "identifier": "com.8FA26U74B9.loopkit.Loop.statuswidget",
+    "version": "3.14.12",
+    "build": "132",
+    "minimumOS": "17.6"
+  },
+  {
+    "bundle": "PlugIns/Loop Intent Extension.appex/Info.plist",
+    "identifier": "com.8FA26U74B9.loopkit.Loop.Loop-Intent-Extension",
+    "version": "3.14.12",
+    "build": "132",
+    "minimumOS": "17.6"
+  },
+  {
+    "bundle": "PlugIns/Loop Widget Extension.appex/Info.plist",
+    "identifier": "com.8FA26U74B9.loopkit.Loop.LoopWidgetExtension",
+    "version": "3.14.12",
+    "build": "132",
+    "minimumOS": "17.6"
+  },
+  {
+    "bundle": "Watch/WatchApp.app/Info.plist",
+    "identifier": "com.8FA26U74B9.loopkit.Loop.LoopWatch",
+    "version": "3.14.12",
+    "build": "132",
+    "minimumOS": "9.0"
+  },
+  {
+    "bundle": "Watch/WatchApp.app/PlugIns/WatchApp Extension.appex/Info.plist",
+    "identifier": "com.8FA26U74B9.loopkit.Loop.LoopWatch.watchkitextension",
+    "version": "3.14.12",
+    "build": "132",
+    "minimumOS": "9.0"
+  }
+]

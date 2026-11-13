@@ -1,0 +1,28 @@
+[
+  {
+    "check": "All 21 official locked commits are ancestors of migrated modules",
+    "passed": true
+  },
+  {
+    "check": "All original submodule revisions, including the nested dependency, retain baseline ancestry",
+    "passed": true
+  },
+  {
+    "check": "Original application configuration and feature flags unchanged",
+    "passed": true
+  },
+  {
+    "check": "Every migrated custom localization value matches preserved baseline",
+    "passed": true,
+    "counts": {
+      "Loop": 364,
+      "LoopKit": 254,
+      "LoopOnboarding": 15,
+      "LoopSupport": 11
+    }
+  },
+  {
+    "check": "All original target bundle identifiers unchanged",
+    "passed": true
+  }
+]

@@ -1,0 +1,401 @@
+{
+  "baseline": [
+    {
+      "framework": "AmplitudeServiceKitPlugin.framework",
+      "bundleIdentifier": "com.loopkit.AmplitudeServiceKitPlugin",
+      "principalClass": null,
+      "managerMetadata": {
+        "com.loopkit.Loop.ServiceDisplayName": "Amplitude Service",
+        "com.loopkit.Loop.ServiceIdentifier": "AmplitudeService"
+      }
+    },
+    {
+      "framework": "ApexKitBLEPlugin.framework",
+      "bundleIdentifier": "com.randallknutson.ApexKitBLEPlugin",
+      "principalClass": "ApexKitBLEPlugin.ApexKitBLEPlugin",
+      "managerMetadata": {
+        "com.loopkit.Loop.PumpManagerDisplayName": "Apex DASH",
+        "com.loopkit.Loop.PumpManagerIdentifier": "Apex"
+      }
+    },
+    {
+      "framework": "CGMBLEKitG5Plugin.framework",
+      "bundleIdentifier": "com.loopkit.CGMBLEKitG5Plugin",
+      "principalClass": "CGMBLEKitG5Plugin",
+      "managerMetadata": {
+        "com.loopkit.Loop.CGMManagerDisplayName": "Dexcom G5",
+        "com.loopkit.Loop.CGMManagerIdentifier": "DexG5Transmitter"
+      }
+    },
+    {
+      "framework": "CGMBLEKitG6Plugin.framework",
+      "bundleIdentifier": "com.loopkit.CGMBLEKitG6Plugin",
+      "principalClass": "CGMBLEKitG6Plugin",
+      "managerMetadata": {
+        "com.loopkit.Loop.CGMManagerDisplayName": "Dexcom G6",
+        "com.loopkit.Loop.CGMManagerIdentifier": "DexG6Transmitter"
+      }
+    },
+    {
+      "framework": "EmbectaKitBLEPlugin.framework",
+      "bundleIdentifier": "com.randallknutson.EmbectaKitBLEPlugin",
+      "principalClass": "EmbecetaKitBLEPlugin.EmbectaKitBLEPlugin",
+      "managerMetadata": {
+        "com.loopkit.Loop.PumpManagerDisplayName": "Embecta DASH",
+        "com.loopkit.Loop.PumpManagerIdentifier": "Embecta"
+      }
+    },
+    {
+      "framework": "G7SensorPlugin.framework",
+      "bundleIdentifier": "org.loopkit.G7SensorPlugin",
+      "principalClass": "G7SensorPlugin",
+      "managerMetadata": {
+        "com.loopkit.Loop.CGMManagerDisplayName": "Dexcom G7",
+        "com.loopkit.Loop.CGMManagerIdentifier": "G7CGMManager"
+      }
+    },
+    {
+      "framework": "LibreDemoPlugin.framework",
+      "bundleIdentifier": "com.loopkit.LibreDemoPlugin",
+      "principalClass": "LibreDemoPlugin.LibreDemoPlugin",
+      "managerMetadata": {
+        "com.loopkit.Loop.CGMManagerDisplayName": "FreeStyle Libre Demo",
+        "com.loopkit.Loop.CGMManagerIdentifier": "LibreDemoCGMManager"
+      }
+    },
+    {
+      "framework": "LibreTransmitterPlugin.framework",
+      "bundleIdentifier": "com.loopkit.LibreTransmitterPlugin",
+      "principalClass": "LibreTransmitterPlugin",
+      "managerMetadata": {
+        "com.loopkit.Loop.CGMManagerIdentifier": "LibreTransmitterManagerV3",
+        "com.loopkit.Loop.CGMManagerDisplayName": "FreeStyle Libre"
+      }
+    },
+    {
+      "framework": "LogglyServiceKitPlugin.framework",
+      "bundleIdentifier": "com.loopkit.LogglyServiceKitPlugin",
+      "principalClass": null,
+      "managerMetadata": {
+        "com.loopkit.Loop.ServiceDisplayName": "Loggly Service",
+        "com.loopkit.Loop.ServiceIdentifier": "LogglyService"
+      }
+    },
+    {
+      "framework": "LoopOnboardingPlugin.framework",
+      "bundleIdentifier": "com.loopkit.LoopOnboardingPlugin",
+      "principalClass": null,
+      "managerMetadata": {
+        "com.loopkit.Loop.OnboardingIdentifier": "LoopOnboarding"
+      }
+    },
+    {
+      "framework": "LoopSupportPlugin.framework",
+      "bundleIdentifier": "com.loopkit.LoopSupportPlugin",
+      "principalClass": null,
+      "managerMetadata": {
+        "com.loopkit.Loop.SupportIdentifier": "LoopSupport"
+      }
+    },
+    {
+      "framework": "MinimedKitPlugin.framework",
+      "bundleIdentifier": "org.loopkit.MinimedKitPlugin",
+      "principalClass": null,
+      "managerMetadata": {
+        "com.loopkit.Loop.PumpManagerDisplayName": "Minimed",
+        "com.loopkit.Loop.PumpManagerIdentifier": "Minimed500"
+      }
+    },
+    {
+      "framework": "MixpanelServiceKitPlugin.framework",
+      "bundleIdentifier": "com.loopkit.MixpanelServiceKitPlugin",
+      "principalClass": null,
+      "managerMetadata": {
+        "com.loopkit.Loop.ServiceDisplayName": "Mixpanel Service",
+        "com.loopkit.Loop.ServiceIdentifier": "MixpanelService"
+      }
+    },
+    {
+      "framework": "NightscoutRemoteCGMPlugin.framework",
+      "bundleIdentifier": "org.loopkit.NightscoutRemoteClientPlugin",
+      "principalClass": "NightscoutRemoteCGMPlugin",
+      "managerMetadata": {
+        "com.loopkit.Loop.CGMManagerDisplayName": "Nightscout Remote CGM",
+        "com.loopkit.Loop.CGMManagerIdentifier": "NightscoutRemoteCGM"
+      }
+    },
+    {
+      "framework": "NightscoutServiceKitPlugin.framework",
+      "bundleIdentifier": "com.loopkit.NightscoutServiceKitPlugin",
+      "principalClass": null,
+      "managerMetadata": {
+        "com.loopkit.Loop.ServiceDisplayName": "Nightscout Service",
+        "com.loopkit.Loop.ServiceIdentifier": "NightscoutService"
+      }
+    },
+    {
+      "framework": "OmniBLEPlugin.framework",
+      "bundleIdentifier": "com.randallknutson.OmniBLEPlugin",
+      "principalClass": "OmniBLEPlugin.OmnipodPlugin",
+      "managerMetadata": {
+        "com.loopkit.Loop.PumpManagerDisplayName": "Omnipod DASH",
+        "com.loopkit.Loop.PumpManagerIdentifier": "Omnipod-Dash"
+      }
+    },
+    {
+      "framework": "OmniKitPlugin.framework",
+      "bundleIdentifier": "org.loopkit.OmniKitPlugin",
+      "principalClass": null,
+      "managerMetadata": {
+        "com.loopkit.Loop.PumpManagerDisplayName": "Omnipod",
+        "com.loopkit.Loop.PumpManagerIdentifier": "Omnipod"
+      }
+    },
+    {
+      "framework": "ShareClientPlugin.framework",
+      "bundleIdentifier": "com.loopkit.ShareClientPlugin",
+      "principalClass": "ShareClientPlugin",
+      "managerMetadata": {
+        "com.loopkit.Loop.CGMManagerDisplayName": "Dexcom Share",
+        "com.loopkit.Loop.CGMManagerIdentifier": "DexShareClient"
+      }
+    },
+    {
+      "framework": "TidepoolServiceKitPlugin.framework",
+      "bundleIdentifier": "org.tidepool.TidepoolServiceKitPlugin",
+      "principalClass": null,
+      "managerMetadata": {
+        "com.loopkit.Loop.ServiceDisplayName": "Tidepool Service",
+        "com.loopkit.Loop.ServiceIdentifier": "TidepoolService"
+      }
+    },
+    {
+      "framework": "WTScoutRemoteCGMPlugin.framework",
+      "bundleIdentifier": "org.loopkit.WTScoutRemoteClientPlugin",
+      "principalClass": "WTScoutRemoteCGMPlugin",
+      "managerMetadata": {
+        "com.loopkit.Loop.CGMManagerDisplayName": "WTScout Remote CGM",
+        "com.loopkit.Loop.CGMManagerIdentifier": "WTScoutRemoteCGM"
+      }
+    }
+  ],
+  "release": [
+    {
+      "framework": "AmplitudeServiceKitPlugin.framework",
+      "bundleIdentifier": "com.loopkit.AmplitudeServiceKitPlugin",
+      "principalClass": null,
+      "managerMetadata": {
+        "com.loopkit.Loop.ServiceDisplayName": "Amplitude Service",
+        "com.loopkit.Loop.ServiceIdentifier": "AmplitudeService"
+      }
+    },
+    {
+      "framework": "ApexKitBLEPlugin.framework",
+      "bundleIdentifier": "com.randallknutson.ApexKitBLEPlugin",
+      "principalClass": "ApexKitBLEPlugin.ApexKitBLEPlugin",
+      "managerMetadata": {
+        "com.loopkit.Loop.PumpManagerDisplayName": "Apex DASH",
+        "com.loopkit.Loop.PumpManagerIdentifier": "Apex"
+      }
+    },
+    {
+      "framework": "CGMBLEKitG5Plugin.framework",
+      "bundleIdentifier": "com.loopkit.CGMBLEKitG5Plugin",
+      "principalClass": "CGMBLEKitG5Plugin",
+      "managerMetadata": {
+        "com.loopkit.Loop.CGMManagerDisplayName": "Dexcom G5",
+        "com.loopkit.Loop.CGMManagerIdentifier": "DexG5Transmitter"
+      }
+    },
+    {
+      "framework": "CGMBLEKitG6Plugin.framework",
+      "bundleIdentifier": "com.loopkit.CGMBLEKitG6Plugin",
+      "principalClass": "CGMBLEKitG6Plugin",
+      "managerMetadata": {
+        "com.loopkit.Loop.CGMManagerDisplayName": "Dexcom G6 / ONE",
+        "com.loopkit.Loop.CGMManagerIdentifier": "DexG6Transmitter"
+      }
+    },
+    {
+      "framework": "EmbectaKitBLEPlugin.framework",
+      "bundleIdentifier": "com.randallknutson.EmbectaKitBLEPlugin",
+      "principalClass": "EmbecetaKitBLEPlugin.EmbectaKitBLEPlugin",
+      "managerMetadata": {
+        "com.loopkit.Loop.PumpManagerDisplayName": "Embecta DASH",
+        "com.loopkit.Loop.PumpManagerIdentifier": "Embecta"
+      }
+    },
+    {
+      "framework": "EversenseKitPlugin.framework",
+      "bundleIdentifier": "com.bastiaanv.EversenseKitPlugin.EversenseKitPlugin",
+      "principalClass": "EversenseKitPlugin.EversenseKitPlugin",
+      "managerMetadata": {
+        "com.loopkit.Loop.CGMManagerDisplayName": "Eversense E3/365",
+        "com.loopkit.Loop.CGMManagerIdentifier": "EversenseKit"
+      }
+    },
+    {
+      "framework": "G7SensorPlugin.framework",
+      "bundleIdentifier": "org.loopkit.G7SensorPlugin",
+      "principalClass": "G7SensorPlugin",
+      "managerMetadata": {
+        "com.loopkit.Loop.CGMManagerDisplayName": "Dexcom G7 / ONE+",
+        "com.loopkit.Loop.CGMManagerIdentifier": "G7CGMManager"
+      }
+    },
+    {
+      "framework": "LibreDemoPlugin.framework",
+      "bundleIdentifier": "com.loopkit.LibreDemoPlugin",
+      "principalClass": "LibreDemoPlugin.LibreDemoPlugin",
+      "managerMetadata": {
+        "com.loopkit.Loop.CGMManagerDisplayName": "FreeStyle Libre Demo",
+        "com.loopkit.Loop.CGMManagerIdentifier": "LibreDemoCGMManager"
+      }
+    },
+    {
+      "framework": "LibreTransmitterPlugin.framework",
+      "bundleIdentifier": "com.loopkit.LibreTransmitterPlugin",
+      "principalClass": "LibreTransmitterPlugin",
+      "managerMetadata": {
+        "com.loopkit.Loop.CGMManagerDisplayName": "FreeStyle Libre",
+        "com.loopkit.Loop.CGMManagerIdentifier": "LibreTransmitterManagerV3"
+      }
+    },
+    {
+      "framework": "LogglyServiceKitPlugin.framework",
+      "bundleIdentifier": "com.loopkit.LogglyServiceKitPlugin",
+      "principalClass": null,
+      "managerMetadata": {
+        "com.loopkit.Loop.ServiceDisplayName": "Loggly Service",
+        "com.loopkit.Loop.ServiceIdentifier": "LogglyService"
+      }
+    },
+    {
+      "framework": "LoopOnboardingPlugin.framework",
+      "bundleIdentifier": "com.loopkit.LoopOnboardingPlugin",
+      "principalClass": null,
+      "managerMetadata": {
+        "com.loopkit.Loop.OnboardingIdentifier": "LoopOnboarding"
+      }
+    },
+    {
+      "framework": "LoopSupportPlugin.framework",
+      "bundleIdentifier": "com.loopkit.LoopSupportPlugin",
+      "principalClass": null,
+      "managerMetadata": {
+        "com.loopkit.Loop.SupportIdentifier": "LoopSupport"
+      }
+    },
+    {
+      "framework": "MedtrumKitPlugin.framework",
+      "bundleIdentifier": "org.nightscout.MedtrumKitPlugin",
+      "principalClass": "MedtrumKitPlugin.MedtrumKitPlugin",
+      "managerMetadata": {
+        "com.loopkit.Loop.PumpManagerDisplayName": "Medtrum Nano",
+        "com.loopkit.Loop.PumpManagerIdentifier": "Medtrum"
+      }
+    },
+    {
+      "framework": "MinimedKitPlugin.framework",
+      "bundleIdentifier": "org.loopkit.MinimedKitPlugin",
+      "principalClass": null,
+      "managerMetadata": {
+        "com.loopkit.Loop.PumpManagerDisplayName": "Minimed",
+        "com.loopkit.Loop.PumpManagerIdentifier": "Minimed500"
+      }
+    },
+    {
+      "framework": "MixpanelServiceKitPlugin.framework",
+      "bundleIdentifier": "com.loopkit.MixpanelServiceKitPlugin",
+      "principalClass": null,
+      "managerMetadata": {
+        "com.loopkit.Loop.ServiceDisplayName": "Mixpanel Service",
+        "com.loopkit.Loop.ServiceIdentifier": "MixpanelService"
+      }
+    },
+    {
+      "framework": "NightscoutRemoteCGMPlugin.framework",
+      "bundleIdentifier": "org.loopkit.NightscoutRemoteClientPlugin",
+      "principalClass": "NightscoutRemoteCGMPlugin",
+      "managerMetadata": {
+        "com.loopkit.Loop.CGMManagerDisplayName": "Nightscout Remote CGM",
+        "com.loopkit.Loop.CGMManagerIdentifier": "NightscoutRemoteCGM"
+      }
+    },
+    {
+      "framework": "NightscoutServiceKitPlugin.framework",
+      "bundleIdentifier": "com.loopkit.NightscoutServiceKitPlugin",
+      "principalClass": null,
+      "managerMetadata": {
+        "com.loopkit.Loop.ServiceDisplayName": "Nightscout Service",
+        "com.loopkit.Loop.ServiceIdentifier": "NightscoutService"
+      }
+    },
+    {
+      "framework": "OmniBLEPlugin.framework",
+      "bundleIdentifier": "com.randallknutson.OmniBLEPlugin",
+      "principalClass": "OmniBLEPlugin.OmnipodPlugin",
+      "managerMetadata": {
+        "com.loopkit.Loop.PumpManagerDisplayName": "Omnipod DASH",
+        "com.loopkit.Loop.PumpManagerIdentifier": "Omnipod-Dash"
+      }
+    },
+    {
+      "framework": "OmniKitPlugin.framework",
+      "bundleIdentifier": "org.loopkit.OmniKitPlugin",
+      "principalClass": null,
+      "managerMetadata": {
+        "com.loopkit.Loop.PumpManagerDisplayName": "Omnipod",
+        "com.loopkit.Loop.PumpManagerIdentifier": "Omnipod"
+      }
+    },
+    {
+      "framework": "OmnipodKitPlugin.framework",
+      "bundleIdentifier": "org.loopkit.OmnipodKitPlugin",
+      "principalClass": "OmnipodKitPlugin.OmnipodPlugin",
+      "managerMetadata": {
+        "com.loopkit.Loop.PumpManagerDisplayName": "Omnipod",
+        "com.loopkit.Loop.PumpManagerIdentifier": "Omni"
+      }
+    },
+    {
+      "framework": "ShareClientPlugin.framework",
+      "bundleIdentifier": "com.loopkit.ShareClientPlugin",
+      "principalClass": "ShareClientPlugin",
+      "managerMetadata": {
+        "com.loopkit.Loop.CGMManagerDisplayName": "Dexcom Share",
+        "com.loopkit.Loop.CGMManagerIdentifier": "DexShareClient"
+      }
+    },
+    {
+      "framework": "TidepoolServiceKitPlugin.framework",
+      "bundleIdentifier": "org.tidepool.TidepoolServiceKitPlugin",
+      "principalClass": null,
+      "managerMetadata": {
+        "com.loopkit.Loop.ServiceDisplayName": "Tidepool Service",
+        "com.loopkit.Loop.ServiceIdentifier": "TidepoolService"
+      }
+    },
+    {
+      "framework": "WTScoutRemoteCGMPlugin.framework",
+      "bundleIdentifier": "org.loopkit.WTScoutRemoteClientPlugin",
+      "principalClass": "WTScoutRemoteCGMPlugin",
+      "managerMetadata": {
+        "com.loopkit.Loop.CGMManagerDisplayName": "WTScout Remote CGM",
+        "com.loopkit.Loop.CGMManagerIdentifier": "WTScoutRemoteCGM"
+      }
+    }
+  ],
+  "missing": [],
+  "added": [
+    "EversenseKitPlugin.framework",
+    "MedtrumKitPlugin.framework",
+    "OmnipodKitPlugin.framework"
+  ],
+  "preservedDisabledTargets": [
+    {
+      "target": "WTScoutServiceKitPlugin",
+      "reason": "All original LoopWorkspace build flags were NO and remain NO; the source module and test target are retained."
+    }
+  ]
+}
