@@ -20,7 +20,7 @@ url = https://github.com/LoopKit/RileyLinkKit
 
 [submodule "NightscoutService"]
 path = NightscoutService
-url = https://github.com/LoopKit/NightscoutService.git
+url = https://github.com/rebelning/NightscoutService.git
 
 [submodule "Minizip"]
 path = Minizip
@@ -28,7 +28,7 @@ url = https://github.com/LoopKit/Minizip.git
 
 [submodule "TrueTime.swift"]
 path = TrueTime.swift
-url = https://github.com/LoopKit/TrueTime.swift.git
+url = https://github.com/rebelning/TrueTime.swift.git
 
 [submodule "LoopOnboarding"]
 path = LoopOnboarding
@@ -84,15 +84,15 @@ url = https://github.com/bastiaanv/EversenseKit
 
 [submodule "OmniBLE"]
 path = OmniBLE
-url = https://github.com/LoopKit/OmniBLE.git
+url = https://github.com/rebelning/ApexBLE.git
 
 [submodule "OmniKit"]
 path = OmniKit
-url = https://github.com/LoopKit/OmniKit.git
+url = https://github.com/rebelning/OmniKit.git
 
 [submodule "DanaKit"]
 path = DanaKit
-url = https://github.com/bastiaanv/DanaKit.git
+url = https://github.com/rebelning/DanaKit.git
 
 [submodule "ApexKitBLE"]
 path = ApexKitBLE

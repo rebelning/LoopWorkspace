@@ -1,0 +1,198 @@
+{
+  "date": "2026-11-14",
+  "branch": "codex/upgrade-loop-3.14.12",
+  "customDependencies": [
+    {
+      "path": "Loop",
+      "url": "https://github.com/rebelning/Loop.git",
+      "head": "ca88b84abd63148c3bf2698edc8a050e2b22070e",
+      "branch": "codex/upgrade-loop-3.14.12"
+    },
+    {
+      "path": "LoopKit",
+      "url": "https://github.com/rebelning/LoopKit.git",
+      "head": "2b58d1df6608bd444b804ab9edf3c4002982eca1",
+      "branch": "codex/upgrade-loop-3.14.12"
+    },
+    {
+      "path": "NightscoutService",
+      "url": "https://github.com/rebelning/NightscoutService.git",
+      "head": "cdeec536d317fc82ac6844c43853df317ad8dcbf",
+      "branch": "codex/upgrade-loop-3.14.12"
+    },
+    {
+      "path": "TrueTime.swift",
+      "url": "https://github.com/rebelning/TrueTime.swift.git",
+      "head": "16a8537f335c61c4060cf5eef9d270a7a1c8af62",
+      "branch": "codex/upgrade-loop-3.14.12"
+    },
+    {
+      "path": "LoopOnboarding",
+      "url": "https://github.com/rebelning/LoopOnboarding.git",
+      "head": "510b8ed4784a828d458c5843a617e5f69f569309",
+      "branch": "codex/upgrade-loop-3.14.12"
+    },
+    {
+      "path": "LoopSupport",
+      "url": "https://github.com/rebelning/LoopSupport.git",
+      "head": "a337e315826c8677857b0d537ce0ee5f8d90f6a9",
+      "branch": "codex/upgrade-loop-3.14.12"
+    },
+    {
+      "path": "OmniBLE",
+      "url": "https://github.com/rebelning/ApexBLE.git",
+      "head": "d0ad03e13044d5cd67880866d796279db0dcbf99",
+      "branch": "codex/upgrade-loop-3.14.12"
+    },
+    {
+      "path": "OmniKit",
+      "url": "https://github.com/rebelning/OmniKit.git",
+      "head": "8f9b5174f644df8dcb166736118197f9579d9a68",
+      "branch": "codex/upgrade-loop-3.14.12"
+    },
+    {
+      "path": "DanaKit",
+      "url": "https://github.com/rebelning/DanaKit.git",
+      "head": "c13b4b9bdedd4841231f739151778e3c12caeb14",
+      "branch": "codex/upgrade-loop-3.14.12"
+    },
+    {
+      "path": "ApexKitBLE",
+      "url": "https://github.com/rebelning/ApexKitBLE.git",
+      "head": "dc2f729190075eb3363a5b9d6165c4492f8a464f",
+      "branch": "codex/upgrade-loop-3.14.12"
+    },
+    {
+      "path": "WTScoutService",
+      "url": "https://github.com/rebelning/WTScoutService.git",
+      "head": "80cf8ab76d1b98012384bf69241ab088b57e772e",
+      "branch": "codex/upgrade-loop-3.14.12"
+    },
+    {
+      "path": "WTScoutRemoteCGM",
+      "url": "https://github.com/rebelning/WTScoutRemoteCGM.git",
+      "head": "ddd0ac95b635ee990b8e906bd766f99102b7d295",
+      "branch": "codex/upgrade-loop-3.14.12"
+    },
+    {
+      "path": "EmbectaKitBLE",
+      "url": "https://github.com/rebelning/EmbectaKitBLE.git",
+      "head": "2a10fd636c94ad5dffb5b63fd30949551c78fd12",
+      "branch": "codex/upgrade-loop-3.14.12"
+    }
+  ],
+  "upstreamDependencies": [
+    {
+      "path": "CGMBLEKit",
+      "url": "https://github.com/LoopKit/CGMBLEKit.git",
+      "head": "776543fca902ad74e3a068a3ec402d62d716a322",
+      "verified": true,
+      "method": "GitHub commit API"
+    },
+    {
+      "path": "dexcom-share-client-swift",
+      "url": "https://github.com/LoopKit/dexcom-share-client-swift.git",
+      "head": "ff0d71433447af3c93dac450d95c14b63f58f417",
+      "verified": true,
+      "method": "GitHub commit API"
+    },
+    {
+      "path": "RileyLinkKit",
+      "url": "https://github.com/LoopKit/RileyLinkKit",
+      "head": "049f0d51b2fb90fa5180f3f62555d8c661b55968",
+      "verified": true,
+      "method": "GitHub commit API"
+    },
+    {
+      "path": "Minizip",
+      "url": "https://github.com/LoopKit/Minizip.git",
+      "head": "66483b42479a86d095ec642b2f6819e1abbe30d3",
+      "verified": true,
+      "method": "GitHub commit API"
+    },
+    {
+      "path": "AmplitudeService",
+      "url": "https://github.com/LoopKit/AmplitudeService.git",
+      "head": "f786858870fde95ea558f766e94be790ef4c903b",
+      "verified": true,
+      "method": "GitHub commit API"
+    },
+    {
+      "path": "LogglyService",
+      "url": "https://github.com/LoopKit/LogglyService.git",
+      "head": "d5f93ff356e8df247107bdd7456adab44ec343e9",
+      "verified": true,
+      "method": "GitHub commit API"
+    },
+    {
+      "path": "NightscoutRemoteCGM",
+      "url": "https://github.com/LoopKit/NightscoutRemoteCGM.git",
+      "head": "45b4efd3ffee943832dbeb608b4cb4baeb53fb12",
+      "verified": true,
+      "method": "GitHub commit API"
+    },
+    {
+      "path": "G7SensorKit",
+      "url": "https://github.com/LoopKit/G7SensorKit.git",
+      "head": "dccdcfeea988c2b542cebb3bca91418f5d5a63da",
+      "verified": true,
+      "method": "GitHub commit API"
+    },
+    {
+      "path": "TidepoolService",
+      "url": "https://github.com/LoopKit/TidepoolService.git",
+      "head": "99ac3544f8462973f6ea886d1a46c2954ad0cc0f",
+      "verified": true,
+      "method": "GitHub commit API"
+    },
+    {
+      "path": "MinimedKit",
+      "url": "https://github.com/LoopKit/MinimedKit.git",
+      "head": "cce1a492f5d8e1501681b3ddf0c6383670e778fc",
+      "verified": true,
+      "method": "GitHub commit API"
+    },
+    {
+      "path": "MixpanelService",
+      "url": "https://github.com/LoopKit/MixpanelService",
+      "head": "b33debdac37d6ef3be955eebb0c42495a1f19232",
+      "verified": true,
+      "method": "GitHub commit API"
+    },
+    {
+      "path": "LibreTransmitter",
+      "url": "https://github.com/LoopKit/LibreTransmitter.git",
+      "head": "41105123c3c4fb5c55ce89a38630cea2f8f7a17a",
+      "verified": true,
+      "method": "GitHub commit API"
+    },
+    {
+      "path": "OmnipodKit",
+      "url": "https://github.com/loopandlearn/OmnipodKit",
+      "head": "8df3d7bea37dead538acba735901cebd29f0f668",
+      "verified": true,
+      "method": "GitHub commit API"
+    },
+    {
+      "path": "MedtrumKit",
+      "url": "https://github.com/jbr7rr/MedtrumKit",
+      "head": "043bcec5b5656dddcd6273a85a1b4577703c631b",
+      "verified": true,
+      "method": "GitHub commit API"
+    },
+    {
+      "path": "EversenseKit",
+      "url": "https://github.com/bastiaanv/EversenseKit",
+      "head": "9a3f3ec6f5f707071d52d52ec1db975f0c2a390d",
+      "verified": true,
+      "method": "GitHub commit API"
+    },
+    {
+      "path": "TrueTime.swift/External/xcconfigs",
+      "url": "https://github.com/jspahrsummers/xcconfigs.git",
+      "head": "d78854b22b9567e7f30d748bdd4966c86bcc93a5",
+      "verified": true,
+      "method": "GitHub commit API"
+    }
+  ]
+}

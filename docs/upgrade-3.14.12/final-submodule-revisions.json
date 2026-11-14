@@ -39,7 +39,7 @@
     "head": "cdeec536d317fc82ac6844c43853df317ad8dcbf",
     "baseline": "8b916d0ee00a95c472f3e6d2fd86f45c61df3011",
     "officialTarget": "2cef4896f0704fb112575ab34b596ee7de78e48d",
-    "url": "https://github.com/LoopKit/NightscoutService.git"
+    "url": "https://github.com/rebelning/NightscoutService.git"
   },
   {
     "path": "Minizip",
@@ -53,7 +53,7 @@
     "head": "16a8537f335c61c4060cf5eef9d270a7a1c8af62",
     "baseline": "47d5fe2f84f257af01d57f09de4702c152a623fa",
     "officialTarget": "5dc1285f3ea85fed3d132fb226c969d6a06b1208",
-    "url": "https://github.com/LoopKit/TrueTime.swift.git"
+    "url": "https://github.com/rebelning/TrueTime.swift.git"
   },
   {
     "path": "LoopOnboarding",
@@ -151,21 +151,21 @@
     "head": "d0ad03e13044d5cd67880866d796279db0dcbf99",
     "baseline": "f584959365dde84e732e41ae7aace8871f1cd890",
     "officialTarget": null,
-    "url": "https://github.com/LoopKit/OmniBLE.git"
+    "url": "https://github.com/rebelning/ApexBLE.git"
   },
   {
     "path": "OmniKit",
     "head": "8f9b5174f644df8dcb166736118197f9579d9a68",
     "baseline": "a78fdcd96deb22638f8a3451468b0b18b70fd1d9",
     "officialTarget": null,
-    "url": "https://github.com/LoopKit/OmniKit.git"
+    "url": "https://github.com/rebelning/OmniKit.git"
   },
   {
     "path": "DanaKit",
     "head": "c13b4b9bdedd4841231f739151778e3c12caeb14",
     "baseline": "489c3107f078432478beb15adcfc932fbfc20971",
     "officialTarget": null,
-    "url": "https://github.com/bastiaanv/DanaKit.git"
+    "url": "https://github.com/rebelning/DanaKit.git"
   },
   {
     "path": "ApexKitBLE",
