@@ -1,7 +1,7 @@
 [
   {
     "path": "Loop",
-    "head": "04ebe8c4410c2aea46a8490fb4c29c78cfb8a63f",
+    "head": "ca88b84abd63148c3bf2698edc8a050e2b22070e",
     "baseline": "edb06fbdaf71dd715ffed4829aa4c93f80d4c3d0",
     "officialTarget": "813f07cb18bf0d31c2dbd720b68703e454d9691e",
     "url": "https://github.com/rebelning/Loop.git"
@@ -190,7 +190,7 @@
   },
   {
     "path": "EmbectaKitBLE",
-    "head": "e29bc3ec30799d2136bf4b17342a446172f919ed",
+    "head": "2a10fd636c94ad5dffb5b63fd30949551c78fd12",
     "baseline": "e29bc3ec30799d2136bf4b17342a446172f919ed",
     "officialTarget": null,
     "url": "https://github.com/rebelning/EmbectaKitBLE.git"

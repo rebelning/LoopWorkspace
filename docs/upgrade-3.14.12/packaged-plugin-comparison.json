@@ -219,7 +219,7 @@
     {
       "framework": "EmbectaKitBLEPlugin.framework",
       "bundleIdentifier": "com.randallknutson.EmbectaKitBLEPlugin",
-      "principalClass": "EmbecetaKitBLEPlugin.EmbectaKitBLEPlugin",
+      "principalClass": "EmbectaKitBLEPlugin.EmbectaKitBLEPlugin",
       "managerMetadata": {
         "com.loopkit.Loop.PumpManagerDisplayName": "Embecta DASH",
         "com.loopkit.Loop.PumpManagerIdentifier": "Embecta"
