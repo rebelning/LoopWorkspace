@@ -1,8 +1,11 @@
 [
   {
     "module": "ApexKitBLE",
-    "changedProductionSwiftFiles": [],
-    "productionSwiftUnchanged": true
+    "changedProductionSwiftFiles": [
+      "ApexKitBLE/Packets/ApexHistoryBase.swift",
+      "ApexKitBLE/PumpManager/PeripheralManager.swift"
+    ],
+    "productionSwiftUnchanged": false
   },
   {
     "module": "EmbectaKitBLE",

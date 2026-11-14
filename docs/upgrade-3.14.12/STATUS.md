@@ -76,3 +76,9 @@
 上述 1757 项诊断通过记录属于修正前的批量验证；修正后新增的 2 项接口加载测试单独记录于 pump-plugin-interface-summary.json，不混称为重新跑过全部测试。详情见 PUMP_INTERFACE_REVIEW.md。
 
 最新接口修正的独立备份位于 `.upgrade-backups/upgrade-git-bundles-interface/`；原 `upgrade-git-bundles/` 仍保留上一候选版备份。接口加载完成不代表真实泵输注、重连及后台恢复已验收。
+
+## 后续 Apex 短历史包兼容
+
+根据用户提供的 10 字节真实结束帧，修改 Apex 历史解析与批次完成路径，解决移除 CRC 后只有 8 字节仍按普通记录读取的问题。新增 9 项真实报文回归全部通过，真机平台 Release 再次构建通过。结束标记不会写入历史事件；普通记录的解析保持原结果。
+
+本次是用户明确要求的 Apex 生产逻辑变更，初次升级阶段“旧设备模块生产 Swift 未改变”的描述不适用于此后续补丁。详情见 APEX_SHORT_HISTORY.md。
