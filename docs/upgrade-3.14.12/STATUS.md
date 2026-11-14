@@ -1,11 +1,11 @@
 # Loop 3.14.12 升级执行记录
 
-日期：2026-11-14（Asia/Shanghai）。**已完成 3.14.12 / Build 132 升级候选代码及可执行的软件验证；完整协议和实际设备验收尚未完成。** 没有推送、发布或安装到实际设备。
+日期：2026-11-14（Asia/Shanghai）。**已完成 3.14.12 / Build 132 升级候选代码及可执行的软件验证；完整协议和实际设备验收尚未完成。** 初版升级代码已推送；未发布安装包或安装到实际设备。
 
 ## 工作副本与基线
 
-- 原目录 `/Volumes/SAMSUNG/APS/newLoop/LoopWorkspace` 保留在 `dev`，基线 `3a7e678`，源码仍为 3.3.0 / Build 131，工作树保持干净。
-- 升级目录 `/Volumes/SAMSUNG/APS/newLoop/LoopWorkspace/.upgrade-backups/worktree-3.14.12`，分支 `codex/upgrade-loop-3.14.12`。
+- 升级前基线保存在 `dev` / `3a7e678`。当前主目录已切换到 `codex/upgrade-loop-3.14.12`；旧版需要按基线与对应子模块提交在独立副本中恢复。
+- 先前隔离目录 `/Volumes/SAMSUNG/APS/newLoop/LoopWorkspace/.upgrade-backups/worktree-3.14.12` 保留在 `9413831` detached HEAD；当前继续开发使用主目录。
 - `baseline.json` 记录保存前状态，`baseline-after-snapshot.json` 记录保存后完整 SHA；`final-submodule-revisions.json` 记录升级后的依赖组合。
 - `.upgrade-backups/pre-3.14.12/` 保存本地改动归档、全部构建日志与 xcresult。旧版已提交状态及原工作副本仍可用于重新构建。
 - `.upgrade-backups/upgrade-git-bundles/` 保存已校验的自包含 Git bundle，含全部 28 个顶层子模块及 1 个嵌套依赖；主仓库 bundle 在报告提交后生成。
@@ -27,7 +27,7 @@
 - 官方 tag `v3.14.12` 对象 `9f1d5cbc688cb5d8011b913c5ed1575796a2961e`，实际 workspace 提交 `913a8254202369d6c54e48f24801d79a7ecfc0dc`。
 - Loop 官方基线 `813f07cb18bf0d31c2dbd720b68703e454d9691e`，LoopKit 官方基线 `a7b43f4d8e3cfcafe287c96303be13aff23492cd`。所有官方目标 SHA 均为相应迁移分支祖先。
 - annotated tag 对象未签名；不声称完成了 tag 的密码学签名验证。Git 下载后的提交已与 API 锁定值核对。
-- 旧版实际打包的 **20 个插件全部保留**，新增 EversenseKitPlugin、MedtrumKitPlugin、OmnipodKitPlugin，总计 23 个。保留 Apex、Embecta、WTScoutRemoteCGM、OmniBLE、OmniKit、Dana 等能力。
+- 旧版实际打包的 **20 个插件全部保留**，新增 EversenseKitPlugin、MedtrumKitPlugin、OmnipodKitPlugin，总计 23 个。保留 Apex、Embecta、WTScoutRemoteCGM、OmniBLE、OmniKit 插件；Dana 源码与测试保留，但插件与 WTScoutService 插件一样原本停用，本次未启用。
 - WTScoutService 源码及测试保留；其服务插件在原 Scheme 中全部构建标志为 NO，本次保持停用，没有擅自开启服务。
 - 保留原 Bundle ID、签名 Team 配置、功能开关、整点基础率编辑、胰岛素图标映射；644 个定制翻译值逐项与旧版核对一致。
 - 主程序、Watch、Widget、状态及意图扩展的实际产物版本均为 **3.14.12 / 132**。
@@ -59,15 +59,15 @@
 
 ## 使用与回退
 
-打开升级目录中的 `LoopWorkspace.xcworkspace`，构建使用 `LoopWorkspace` Scheme；诊断验证使用上述独立 Scheme。实际命令和原始结果位于日志目录。
+打开当前主目录中的 `LoopWorkspace.xcworkspace`，构建使用 `LoopWorkspace` Scheme；诊断验证使用上述独立 Scheme。实际命令和原始结果位于日志目录。
 
 本机 Xcode 26.5 已完成上述验证；官方 GitHub 工作流指定 Xcode 27.1。最低要求 **iOS 17.6、watchOS 9.0**，实际设备版本尚待确认。
 
 网络重试使用系统已启用的 `127.0.0.1:7897` 代理，仅对命令传入参数，没有更改全局 Git 或系统代理配置。
 
-原目录可重新构建旧版；恢复其他副本需同时恢复主仓库和全部子模块 SHA。升级缓存由 Modelv4 迁至 Modelv8，代码回退不等于数据库可降级。实际覆盖安装前，需保留设备数据备份并验证恢复路径；本次没有操作手机数据，不以卸载应用作为默认回退方式。
+`dev` 基线可在独立副本恢复并重新构建旧版；恢复其他副本需同时恢复主仓库和全部子模块 SHA。升级缓存由 Modelv4 迁至 Modelv8，代码回退不等于数据库可降级。实际覆盖安装前，需保留设备数据备份并验证恢复路径；本次没有操作手机数据，不以卸载应用作为默认回退方式。
 
-所有本地新提交尚未推送，远程克隆目前无法取得这些未发布 gitlink。协议缺口、真实设备验收与最终发布是剩余工作，不包含在“构建通过”的结论中。
+初版升级代码及依赖已发布到远程升级分支，详见 REMOTE_PUBLICATION.md。协议缺口、真实设备验收与最终安装包发布不包含在“构建通过”的结论中。
 
 ## 后续泵接口专项核查
 
@@ -86,3 +86,9 @@
 ## 远程发布准备（2026-11-14）
 
 当前主工作目录已切换到升级分支，13 个定制子模块已推送并核验，16 个上游依赖（含嵌套）锁定提交可访问。五个子模块 URL 改为可承载本地修改的 rebelning fork。详见 `REMOTE_PUBLICATION.md` 与 `remote-publication-manifest.json`。
+
+## 后续分阶段心跳适配
+
+Apex、Embecta 已增加显式新版心跳接口、共用调度器及观测日志，默认保留旧通知时机；对时模式为测试配置可选。后台管理器启动与界面启动分离，后台任务增加实际刷新和一次性完成保护。软件检查与实机边界见 STAGED_HEARTBEAT.md。此前批量测试结果不代表这批新代码已重新执行全部测试。
+
+本轮最终软件验证：Release 全工作区通过；诊断集 1769 项中 1766 通过、3 个上游已有跳过、0 失败；独立心跳/启动回归 21 项与 Apex 报文回归 9 项通过。两款泵实际数据源已确认是 Nightscout，默认仅观测，实机验收尚未进行。

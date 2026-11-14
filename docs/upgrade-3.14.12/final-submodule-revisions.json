@@ -1,14 +1,14 @@
 [
   {
     "path": "Loop",
-    "head": "ca88b84abd63148c3bf2698edc8a050e2b22070e",
+    "head": "b32e4e91dee1b66bc72b31d2dc8942b6e5f24cce",
     "baseline": "edb06fbdaf71dd715ffed4829aa4c93f80d4c3d0",
     "officialTarget": "813f07cb18bf0d31c2dbd720b68703e454d9691e",
     "url": "https://github.com/rebelning/Loop.git"
   },
   {
     "path": "LoopKit",
-    "head": "2b58d1df6608bd444b804ab9edf3c4002982eca1",
+    "head": "9e40862d24d14af2850c30fb7338505ec3ead5d8",
     "baseline": "5f91d07960adfc599a5ca69b4541a9297b307574",
     "officialTarget": "a7b43f4d8e3cfcafe287c96303be13aff23492cd",
     "url": "https://github.com/rebelning/LoopKit.git"
@@ -169,7 +169,7 @@
   },
   {
     "path": "ApexKitBLE",
-    "head": "dc2f729190075eb3363a5b9d6165c4492f8a464f",
+    "head": "1e3396e3fa2a8c9629da62698cedfb43afc1de00",
     "baseline": "93d981d3897554166d9ac7c50c4645417d1728af",
     "officialTarget": null,
     "url": "https://github.com/rebelning/ApexKitBLE"
@@ -190,7 +190,7 @@
   },
   {
     "path": "EmbectaKitBLE",
-    "head": "2a10fd636c94ad5dffb5b63fd30949551c78fd12",
+    "head": "767c37add95a0a9e3d4c8e87f272b3fb1608a3d9",
     "baseline": "e29bc3ec30799d2136bf4b17342a446172f919ed",
     "officialTarget": null,
     "url": "https://github.com/rebelning/EmbectaKitBLE.git"

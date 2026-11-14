@@ -1,0 +1,8 @@
+{
+  "initialAttempt": "staged-heartbeat-diagnostic-tests.log",
+  "initialFailure": "OmniBLE linker used stale LoopKit EagerLinkingTBDs interface",
+  "oldInterfaceContainsNewHeartbeatAPI": false,
+  "currentBinaryContainsNewHeartbeatAPI": true,
+  "currentBinaryContainsScheduler": true,
+  "resolution": "quarantined generated Debug simulator EagerLinkingTBDs only; no source changes"
+}

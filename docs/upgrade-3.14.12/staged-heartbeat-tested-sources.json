@@ -1,0 +1,62 @@
+[
+  {
+    "path": "Loop/Loop.xcodeproj/project.pbxproj",
+    "sha256": "a014bccf8c8e20929b4e42f4a8f0d94417f52d9b8c5d6dcf004874a069c310e7"
+  },
+  {
+    "path": "Loop/Loop/AppDelegate.swift",
+    "sha256": "c9c50929630e52f4cfe38a5dda1cffb1838159dab005167ea97c31e7a84aec5d"
+  },
+  {
+    "path": "Loop/Loop/Managers/DeviceDataManager.swift",
+    "sha256": "208edc1b2f88698ba86634c223347be5ba6ab71e9e08b3d72d121c6aa145e4c0"
+  },
+  {
+    "path": "Loop/Loop/Managers/LoopAppManager.swift",
+    "sha256": "388c5fcd581e4723fefc4caab82f5a5ca8a44b7d1be196e7d848c322a9616464"
+  },
+  {
+    "path": "Loop/Loop/SceneDelegate.swift",
+    "sha256": "0b07361d0e3534dadfd0f60ab4cca424d52293b47a94016ffe193b48e1f34283"
+  },
+  {
+    "path": "Loop/Loop/Managers/LoopAppLaunchState.swift",
+    "sha256": "9850ffe343da4256b4c0e00e79bfb1db4b3c81ead214f8a5cbb4086b689eb493"
+  },
+  {
+    "path": "Loop/LoopTests/Managers/BackgroundLaunchTests.swift",
+    "sha256": "9e66f9a0ad8499374d5762fd432c735259219791668f64176c718f2cbc42e0cf"
+  },
+  {
+    "path": "LoopKit/LoopKit.xcodeproj/project.pbxproj",
+    "sha256": "64ec36d97e153997203a74923500ab10996cee109dbb51c1d07993b0779c4073"
+  },
+  {
+    "path": "LoopKit/LoopKit/DeviceManager/CGMHeartbeatScheduler.swift",
+    "sha256": "ec2a1b6e50d1e20881c01ca9842a6f009b228f662e8957dc16bdb75dbcd33ebb"
+  },
+  {
+    "path": "ApexKitBLE/ApexKitBLE/PumpManager/ApexKitPumpManager.swift",
+    "sha256": "0ecc9c34871691cb8aac11be3cfad25e10f6ddf625d70b420d948b08fd817d5c"
+  },
+  {
+    "path": "ApexKitBLE/ApexKitBLE/PumpManager/BluetoothManager.swift",
+    "sha256": "3ea4fef5ea646ecda24b27fcbd2c3bf30b1a451ab6a9b7b6e773e52ec695340b"
+  },
+  {
+    "path": "EmbectaKitBLE/EmbectaKitBLE/PumpManager/BluetoothManager.swift",
+    "sha256": "89c2ff14f6822db7b01fe6e38502d5ed83768c5e3ff2968836e803df7a2558b1"
+  },
+  {
+    "path": "EmbectaKitBLE/EmbectaKitBLE/PumpManager/EmbectaKitPumpManager.swift",
+    "sha256": "16c7e1265f390043c7fd850bece6ccb5039795ab24cc3482292f9deeb11e0c12"
+  },
+  {
+    "path": "Scripts/test_cgm_heartbeat.py",
+    "sha256": "b0df5c54b4ca9d8829d8f1e8397a5726810e8e51c7757d7b78c28e2f6eac9fc5"
+  },
+  {
+    "path": "Tests/CGMHeartbeat/main.swift",
+    "sha256": "0d4c5406b04a02d5cf22fb13016a55abb61494e31390bdd423d8f2e752cc6444"
+  }
+]

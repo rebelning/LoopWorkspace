@@ -5,13 +5,13 @@
     {
       "path": "Loop",
       "url": "https://github.com/rebelning/Loop.git",
-      "head": "ca88b84abd63148c3bf2698edc8a050e2b22070e",
+      "head": "b32e4e91dee1b66bc72b31d2dc8942b6e5f24cce",
       "branch": "codex/upgrade-loop-3.14.12"
     },
     {
       "path": "LoopKit",
       "url": "https://github.com/rebelning/LoopKit.git",
-      "head": "2b58d1df6608bd444b804ab9edf3c4002982eca1",
+      "head": "9e40862d24d14af2850c30fb7338505ec3ead5d8",
       "branch": "codex/upgrade-loop-3.14.12"
     },
     {
@@ -59,7 +59,7 @@
     {
       "path": "ApexKitBLE",
       "url": "https://github.com/rebelning/ApexKitBLE.git",
-      "head": "dc2f729190075eb3363a5b9d6165c4492f8a464f",
+      "head": "1e3396e3fa2a8c9629da62698cedfb43afc1de00",
       "branch": "codex/upgrade-loop-3.14.12"
     },
     {
@@ -77,7 +77,7 @@
     {
       "path": "EmbectaKitBLE",
       "url": "https://github.com/rebelning/EmbectaKitBLE.git",
-      "head": "2a10fd636c94ad5dffb5b63fd30949551c78fd12",
+      "head": "767c37add95a0a9e3d4c8e87f272b3fb1608a3d9",
       "branch": "codex/upgrade-loop-3.14.12"
     }
   ],
@@ -194,5 +194,6 @@
       "verified": true,
       "method": "GitHub commit API"
     }
-  ]
+  ],
+  "followUp": "Staged heartbeat and background startup adaptation; see staged-heartbeat-validation.json"
 }

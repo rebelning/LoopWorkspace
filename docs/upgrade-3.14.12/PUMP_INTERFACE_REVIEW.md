@@ -19,7 +19,7 @@ Embecta 的 NSPrincipalClass 原为 `EmbecetaKitBLEPlugin.EmbectaKitBLEPlugin`�
 - 指令入口：ensureCurrentPumpData、enactBolus、cancelBolus、enactTempBasal、suspendDelivery、resumeDelivery 均保留原实现和接口。
 - 回传入口：状态、储药量、NewPumpEvent、输注不确定性及心跳通知的 delegate 调用保持原实现。
 - 新心跳接口：Loop 调用 setBLEHeartbeatRequest；LoopKit 的默认实现桥接到 setMustProvideBLEHeartbeat(request != nil)，两款泵继续使用原有布尔开关。
-- 两款泵没有自行实现 setBLEHeartbeatRequest，尚未利用 lastCGMReadingDate / expectedCGMReadingInterval 做精确对时调度。保留的是原心跳行为，不应描述为已实现所有新版心跳特性。
+- 初次接口核查时，两款泵只使用默认桥接。后续分阶段适配已增加显式 setBLEHeartbeatRequest 和共用调度器，默认仍保留旧通知时机并记录观测日志；可选对时尚未经过实机验收，详见 STAGED_HEARTBEAT.md。
 - 标识保持 Apex / Embecta，未更改现有泵状态保存键或通信 Swift 实现。
 
 “插件可加载、协议可调用”与“真实泵端到端已验收”是不同结论。本次补足前者的验证，后者仍需有效协议向量和实际设备验收。

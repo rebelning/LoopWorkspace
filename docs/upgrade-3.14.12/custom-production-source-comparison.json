@@ -3,14 +3,19 @@
     "module": "ApexKitBLE",
     "changedProductionSwiftFiles": [
       "ApexKitBLE/Packets/ApexHistoryBase.swift",
+      "ApexKitBLE/PumpManager/ApexKitPumpManager.swift",
+      "ApexKitBLE/PumpManager/BluetoothManager.swift",
       "ApexKitBLE/PumpManager/PeripheralManager.swift"
     ],
     "productionSwiftUnchanged": false
   },
   {
     "module": "EmbectaKitBLE",
-    "changedProductionSwiftFiles": [],
-    "productionSwiftUnchanged": true
+    "changedProductionSwiftFiles": [
+      "EmbectaKitBLE/PumpManager/BluetoothManager.swift",
+      "EmbectaKitBLE/PumpManager/EmbectaKitPumpManager.swift"
+    ],
+    "productionSwiftUnchanged": false
   },
   {
     "module": "WTScoutRemoteCGM",

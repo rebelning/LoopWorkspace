@@ -1,0 +1,52 @@
+{
+  "base": "7c7c5a0",
+  "stage1WorkspaceCommit": "ceabe99a94ac16f5ba09a50ba1fdfedb76028c4f",
+  "subprojects": [
+    {
+      "path": "Loop",
+      "head": "b32e4e91dee1b66bc72b31d2dc8942b6e5f24cce"
+    },
+    {
+      "path": "LoopKit",
+      "head": "9e40862d24d14af2850c30fb7338505ec3ead5d8"
+    },
+    {
+      "path": "ApexKitBLE",
+      "head": "1e3396e3fa2a8c9629da62698cedfb43afc1de00"
+    },
+    {
+      "path": "EmbectaKitBLE",
+      "head": "767c37add95a0a9e3d4c8e87f272b3fb1608a3d9"
+    }
+  ],
+  "releaseBuild": "Passed (generic iOS, unsigned)",
+  "nativeHeartbeatCases": 21,
+  "nativeHistoryCases": 9,
+  "diagnosticTests": {
+    "totalTestCount": 1769,
+    "passedTests": 1766,
+    "failedTests": 0,
+    "skippedTests": 3
+  },
+  "startupAndPluginCases": [
+    "Test Case '-[LoopTests.BackgroundLaunchTests testCompletedTaskIgnoresLateExpiration]' passed (0.001 seconds).",
+    "Test Case '-[LoopTests.BackgroundLaunchTests testEarlyForegroundResetCheckDoesNotAccessUninitializedManagers]' passed (0.002 seconds).",
+    "Test Case '-[LoopTests.BackgroundLaunchTests testExpiredTaskIgnoresLateCompletion]' passed (0.001 seconds).",
+    "Test Case '-[LoopTests.BackgroundLaunchTests testFetchBeforeInitializationFailsWithoutAccessingManagers]' passed (0.001 seconds).",
+    "Test Case '-[LoopTests.BackgroundLaunchTests testHeadlessBackgroundWorkDoesNotRequireUICompletion]' passed (0.001 seconds).",
+    "Test Case '-[LoopTests.BackgroundLaunchTests testProtectedDataAndManagersMustBeReady]' passed (0.001 seconds).",
+    "Test Case '-[LoopTests.BackgroundLaunchTests testSceneAttachmentDoesNotRepeatOnboarding]' passed (0.001 seconds).",
+    "Test Case '-[LoopTests.PumpPluginCompatibilityTests testApexPluginLoadsAndProvidesPumpManager]' passed (0.144 seconds).",
+    "Test Case '-[LoopTests.PumpPluginCompatibilityTests testEmbectaPluginLoadsAndProvidesPumpManager]' passed (0.131 seconds)."
+  ],
+  "skippedCases": [
+    "Test Case '-[OmniTests.O5VersionResponseAndMessageTests testAssignAddress_fullMessageWrapper]' skipped (0.010 seconds).",
+    "Test Case '-[OmniTests.O5VersionResponseAndMessageTests testMessageTests_versionResponse_o5ProductId]' skipped (0.001 seconds).",
+    "Test Case '-[OmniTests.O5VersionResponseAndMessageTests testSetupPod_fullMessageWrapper]' skipped (0.001 seconds)."
+  ],
+  "cgm": "NightscoutRemoteCGM (both pumps)",
+  "defaultMode": "observe",
+  "alignedEnabledByDefault": false,
+  "realPumpValidation": false,
+  "initialDiagnosticAttempt": "Build failed on a stale generated linker interface; see staged-heartbeat-cache-analysis.json. No tests counted from that attempt."
+}

@@ -26,3 +26,7 @@ git submodule update --init --recursive
 ```
 
 本次发布准备仅修改子模块远程地址与核验文档，没有再次修改生产 Swift 源码；此前的报文回归和 Release 构建结果见 `APEX_SHORT_HISTORY.md`。
+
+## 后续后台与心跳适配
+
+Loop、LoopKit、ApexKitBLE、EmbectaKitBLE 的后续适配提交已推送至同名升级分支并重新核对远程 SHA；remote-publication-manifest.json 已同步当前依赖。后台与心跳分阶段的验证结果及默认观测策略见 STAGED_HEARTBEAT.md。
